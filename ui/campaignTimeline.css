@@ -1,0 +1,266 @@
+.campaign-timeline-root,
+.campaign-timeline-root * {
+  box-sizing: border-box;
+}
+
+.campaign-timeline {
+  display: grid;
+  gap: 18px;
+}
+
+.campaign-timeline__hero,
+.campaign-timeline__rail,
+.campaign-timeline__detail,
+.campaign-timeline__campaign-card,
+.campaign-timeline__stat,
+.campaign-timeline__summary-card,
+.campaign-timeline__timeline-panel,
+.campaign-timeline__week-cell,
+.campaign-timeline__support-card,
+.campaign-timeline__preset-card,
+.campaign-timeline__empty,
+.campaign-timeline__chip,
+.campaign-timeline__button {
+  border-radius: 24px;
+  border: 1px solid rgba(23, 31, 45, 0.08);
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: 0 18px 38px rgba(23, 31, 45, 0.08);
+}
+
+.campaign-timeline__hero,
+.campaign-timeline__rail,
+.campaign-timeline__detail,
+.campaign-timeline__campaign-card,
+.campaign-timeline__timeline-panel,
+.campaign-timeline__support-card,
+.campaign-timeline__preset-card,
+.campaign-timeline__empty {
+  padding: 18px;
+}
+
+.campaign-timeline__eyebrow,
+.campaign-timeline__hero p,
+.campaign-timeline__campaign-card p,
+.campaign-timeline__rail-copy,
+.campaign-timeline__stat span,
+.campaign-timeline__summary-card span,
+.campaign-timeline__week-cell span,
+.campaign-timeline__support-card p,
+.campaign-timeline__preset-card p,
+.campaign-timeline__empty p {
+  margin: 0;
+  color: rgba(23, 31, 45, 0.68);
+  font: 500 0.88rem/1.55 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+.campaign-timeline__hero h2,
+.campaign-timeline__section-head h3,
+.campaign-timeline__campaign-card h3,
+.campaign-timeline__detail-head h3,
+.campaign-timeline__timeline-panel h4,
+.campaign-timeline__support-card h4,
+.campaign-timeline__preset-card strong,
+.campaign-timeline__empty strong {
+  margin: 0;
+  color: #171f2d;
+}
+
+.campaign-timeline__eyebrow {
+  display: inline-flex;
+  width: fit-content;
+  padding: 7px 11px;
+  border-radius: 999px;
+  background: rgba(191, 148, 64, 0.14);
+  font: 700 0.72rem/1 "IBM Plex Mono", Consolas, monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.campaign-timeline__hero-grid,
+.campaign-timeline__summary-grid,
+.campaign-timeline__layout,
+.campaign-timeline__campaign-list,
+.campaign-timeline__mini-grid,
+.campaign-timeline__allocator-grid,
+.campaign-timeline__allocator-column,
+.campaign-timeline__preset-grid,
+.campaign-timeline__week-strip,
+.campaign-timeline__support-stack,
+.campaign-timeline__detail-shell,
+.campaign-timeline__button-row {
+  display: grid;
+  gap: 12px;
+}
+
+.campaign-timeline__hero-grid,
+.campaign-timeline__summary-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.campaign-timeline__mini-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.campaign-timeline__allocator-grid {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+
+.campaign-timeline__preset-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.campaign-timeline__week-strip {
+  grid-template-columns: repeat(auto-fit, minmax(132px, 1fr));
+}
+
+.campaign-timeline__layout {
+  grid-template-columns: 360px minmax(0, 1fr);
+}
+
+.campaign-timeline__section-head,
+.campaign-timeline__card-top,
+.campaign-timeline__detail-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.campaign-timeline__pill-row,
+.campaign-timeline__chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.campaign-timeline__badge,
+.campaign-timeline__pill,
+.campaign-timeline__chip {
+  display: inline-flex;
+  width: fit-content;
+  padding: 7px 10px;
+  border-radius: 999px;
+  background: rgba(23, 31, 45, 0.08);
+  color: #171f2d;
+  font: 700 0.72rem/1 "IBM Plex Mono", Consolas, monospace;
+  text-transform: uppercase;
+}
+
+.campaign-timeline__chip.is-empty {
+  color: rgba(23, 31, 45, 0.56);
+}
+
+.campaign-timeline__campaign-card {
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+}
+
+.campaign-timeline__campaign-card.is-active {
+  background: linear-gradient(135deg, rgba(191, 148, 64, 0.12), rgba(255, 255, 255, 0.96));
+}
+
+.campaign-timeline__rail-copy {
+  margin-top: 10px;
+}
+
+.campaign-timeline__stat,
+.campaign-timeline__summary-card,
+.campaign-timeline__week-cell {
+  padding: 14px;
+}
+
+.campaign-timeline__stat strong,
+.campaign-timeline__summary-card strong,
+.campaign-timeline__week-cell strong,
+.campaign-timeline__preset-card span {
+  color: #171f2d;
+  font: 800 1rem/1.1 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+.campaign-timeline__timeline-panel--allocator {
+  background: linear-gradient(135deg, rgba(191, 148, 64, 0.1), rgba(255, 255, 255, 0.98));
+}
+
+.campaign-timeline__week-cell.is-1 {
+  background: rgba(191, 148, 64, 0.06);
+}
+
+.campaign-timeline__week-cell.is-2,
+.campaign-timeline__week-cell.is-3,
+.campaign-timeline__week-cell.is-4 {
+  background: rgba(191, 148, 64, 0.14);
+}
+
+.campaign-timeline__support-card.is-completed {
+  background: rgba(43, 154, 122, 0.08);
+}
+
+.campaign-timeline__support-card.is-inbox {
+  background: rgba(191, 148, 64, 0.08);
+}
+
+.campaign-timeline__support-card.is-scheduled {
+  background: rgba(123, 95, 212, 0.08);
+}
+
+.campaign-timeline__preset-card {
+  display: grid;
+  gap: 10px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.campaign-timeline__preset-card.is-active {
+  border-color: rgba(191, 148, 64, 0.4);
+  box-shadow: 0 18px 38px rgba(191, 148, 64, 0.14);
+}
+
+.campaign-timeline__button-row {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.campaign-timeline__button {
+  min-height: 42px;
+  padding: 10px 14px;
+  cursor: pointer;
+  color: #171f2d;
+  font: 700 0.82rem/1 "IBM Plex Mono", Consolas, monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  background: linear-gradient(135deg, rgba(191, 148, 64, 0.14), rgba(255, 255, 255, 0.96));
+}
+
+.campaign-timeline__button[data-tone="secondary"] {
+  background: linear-gradient(135deg, rgba(123, 95, 212, 0.12), rgba(255, 255, 255, 0.96));
+}
+
+@media (max-width: 1080px) {
+  .campaign-timeline__hero-grid,
+  .campaign-timeline__summary-grid,
+  .campaign-timeline__layout,
+  .campaign-timeline__mini-grid,
+  .campaign-timeline__allocator-grid,
+  .campaign-timeline__preset-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .campaign-timeline__hero-grid,
+  .campaign-timeline__summary-grid,
+  .campaign-timeline__layout,
+  .campaign-timeline__mini-grid,
+  .campaign-timeline__allocator-grid,
+  .campaign-timeline__preset-grid,
+  .campaign-timeline__button-row,
+  .campaign-timeline__week-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .campaign-timeline__section-head,
+  .campaign-timeline__card-top,
+  .campaign-timeline__detail-head {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "version": "1.0.0",
+  "memberId": "1",
+  "reaction": "worried",
+  "sourceSheet": "C:\\Users\\User\\OneDrive\\桌面\\AKB PRODUCER\\Phrase 2 - chatgpt\\assets\\v3\\avatars\\1\\production\\sheets\\member-1-worried-outfits-extracted-v1.png",
+  "registration": {
+    "canvas": [
+      384,
+      768
+    ],
+    "pivot": [
+      0.5,
+      0.94
+    ],
+    "fit": "contain"
+  },
+  "alphaPolicy": {
+    "corners": 0,
+    "normalizeOpaqueAtOrAbove": 250,
+    "clearAtOrBelow": 2
+  },
+  "sprites": [
+    {
+      "reaction": "worried",
+      "outfitId": "handshake_tv",
+      "pngPath": "assets\\v3\\avatars\\1\\production\\pilot\\worried\\member-1-worried-handshake_tv-v2.png",
+      "webpPath": "assets\\v3\\avatars\\1\\production\\pilot\\worried\\member-1-worried-handshake_tv-v2.webp",
+      "width": 384,
+      "height": 768,
+      "alpha": {
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparentRatio": 0.677734375,
+        "partialRatio": 0.012708875868055556,
+        "opaqueRatio": 0.3095567491319444,
+        "maximum": 255
+      }
+    },
+    {
+      "reaction": "worried",
+      "outfitId": "training",
+      "pngPath": "assets\\v3\\avatars\\1\\production\\pilot\\worried\\member-1-worried-training-v2.png",
+      "webpPath": "assets\\v3\\avatars\\1\\production\\pilot\\worried\\member-1-worried-training-v2.webp",
+      "width": 384,
+      "height": 768,
+      "alpha": {
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparentRatio": 0.6944139268663194,
+        "partialRatio": 0.013227674696180556,
+        "opaqueRatio": 0.2923583984375,
+        "maximum": 255
+      }
+    },
+    {
+      "reaction": "worried",
+      "outfitId": "concert_music",
+      "pngPath": "assets\\v3\\avatars\\1\\production\\pilot\\worried\\member-1-worried-concert_music-v2.png",
+      "webpPath": "assets\\v3\\avatars\\1\\production\\pilot\\worried\\member-1-worried-concert_music-v2.webp",
+      "width": 384,
+      "height": 768,
+      "alpha": {
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparentRatio": 0.6334940592447916,
+        "partialRatio": 0.012715657552083334,
+        "opaqueRatio": 0.353790283203125,
+        "maximum": 255
+      }
+    },
+    {
+      "reaction": "worried",
+      "outfitId": "theater",
+      "pngPath": "assets\\v3\\avatars\\1\\production\\pilot\\worried\\member-1-worried-theater-v2.png",
+      "webpPath": "assets\\v3\\avatars\\1\\production\\pilot\\worried\\member-1-worried-theater-v2.webp",
+      "width": 384,
+      "height": 768,
+      "alpha": {
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparentRatio": 0.6962822808159722,
+        "partialRatio": 0.013281928168402778,
+        "opaqueRatio": 0.290435791015625,
+        "maximum": 255
+      }
+    },
+    {
+      "reaction": "worried",
+      "outfitId": "mv_other",
+      "pngPath": "assets\\v3\\avatars\\1\\production\\pilot\\worried\\member-1-worried-mv_other-v2.png",
+      "webpPath": "assets\\v3\\avatars\\1\\production\\pilot\\worried\\member-1-worried-mv_other-v2.webp",
+      "width": 384,
+      "height": 768,
+      "alpha": {
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparentRatio": 0.7028740776909722,
+        "partialRatio": 0.013722737630208334,
+        "opaqueRatio": 0.2834031846788194,
+        "maximum": 255
+      }
+    }
+  ]
+}

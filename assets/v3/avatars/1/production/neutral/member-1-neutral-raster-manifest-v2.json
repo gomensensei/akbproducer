@@ -1,0 +1,124 @@
+{
+  "version": "1.0.0",
+  "memberId": "1",
+  "reaction": "neutral",
+  "sourceSheet": "C:\\Users\\User\\OneDrive\\桌面\\AKB PRODUCER\\Phrase 2 - chatgpt\\assets\\v3\\avatars\\1\\production\\sheets\\member-1-neutral-outfits-extracted-v2.png",
+  "registration": {
+    "canvas": [
+      384,
+      768
+    ],
+    "pivot": [
+      0.5,
+      0.94
+    ],
+    "fit": "contain"
+  },
+  "alphaPolicy": {
+    "corners": 0,
+    "normalizeOpaqueAtOrAbove": 250,
+    "clearAtOrBelow": 2
+  },
+  "sprites": [
+    {
+      "reaction": "neutral",
+      "outfitId": "handshake_tv",
+      "pngPath": "assets\\v3\\avatars\\1\\production\\neutral\\member-1-neutral-handshake_tv-v2.png",
+      "webpPath": "assets\\v3\\avatars\\1\\production\\neutral\\member-1-neutral-handshake_tv-v2.webp",
+      "width": 384,
+      "height": 768,
+      "alpha": {
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparentRatio": 0.6538526746961806,
+        "partialRatio": 0.016682942708333332,
+        "opaqueRatio": 0.3294643825954861,
+        "maximum": 255
+      }
+    },
+    {
+      "reaction": "neutral",
+      "outfitId": "training",
+      "pngPath": "assets\\v3\\avatars\\1\\production\\neutral\\member-1-neutral-training-v2.png",
+      "webpPath": "assets\\v3\\avatars\\1\\production\\neutral\\member-1-neutral-training-v2.webp",
+      "width": 384,
+      "height": 768,
+      "alpha": {
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparentRatio": 0.6690639919704862,
+        "partialRatio": 0.016852484809027776,
+        "opaqueRatio": 0.3140835232204861,
+        "maximum": 255
+      }
+    },
+    {
+      "reaction": "neutral",
+      "outfitId": "concert_music",
+      "pngPath": "assets\\v3\\avatars\\1\\production\\neutral\\member-1-neutral-concert_music-v2.png",
+      "webpPath": "assets\\v3\\avatars\\1\\production\\neutral\\member-1-neutral-concert_music-v2.webp",
+      "width": 384,
+      "height": 768,
+      "alpha": {
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparentRatio": 0.6096055772569444,
+        "partialRatio": 0.016879611545138888,
+        "opaqueRatio": 0.3735148111979167,
+        "maximum": 255
+      }
+    },
+    {
+      "reaction": "neutral",
+      "outfitId": "theater",
+      "pngPath": "assets\\v3\\avatars\\1\\production\\neutral\\member-1-neutral-theater-v2.png",
+      "webpPath": "assets\\v3\\avatars\\1\\production\\neutral\\member-1-neutral-theater-v2.webp",
+      "width": 384,
+      "height": 768,
+      "alpha": {
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparentRatio": 0.6631028917100694,
+        "partialRatio": 0.015231662326388888,
+        "opaqueRatio": 0.3216654459635417,
+        "maximum": 255
+      }
+    },
+    {
+      "reaction": "neutral",
+      "outfitId": "mv_other",
+      "pngPath": "assets\\v3\\avatars\\1\\production\\neutral\\member-1-neutral-mv_other-v2.png",
+      "webpPath": "assets\\v3\\avatars\\1\\production\\neutral\\member-1-neutral-mv_other-v2.webp",
+      "width": 384,
+      "height": 768,
+      "alpha": {
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparentRatio": 0.6776089138454862,
+        "partialRatio": 0.017635769314236112,
+        "opaqueRatio": 0.3047553168402778,
+        "maximum": 255
+      }
+    }
+  ]
+}

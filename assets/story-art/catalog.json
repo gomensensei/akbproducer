@@ -1,0 +1,285 @@
+{
+  "sheets": {
+    "takeaway": [
+      {
+        "id": "croquettes",
+        "label": "可樂餅與醬包"
+      },
+      {
+        "id": "taiyaki",
+        "label": "鯛魚燒"
+      },
+      {
+        "id": "taiyaki-bitten",
+        "label": "缺尾的鯛魚燒"
+      },
+      {
+        "id": "egg-sandwich",
+        "label": "半份蛋沙律三文治"
+      }
+    ],
+    "lunch": [
+      {
+        "id": "curry",
+        "label": "芝士咖喱飯"
+      },
+      {
+        "id": "pudding",
+        "label": "焦糖布甸"
+      },
+      {
+        "id": "soba",
+        "label": "薑蓉蕎麥麵"
+      },
+      {
+        "id": "oden",
+        "label": "關東煮蘿蔔"
+      }
+    ],
+    "drinks": [
+      {
+        "id": "ramune",
+        "label": "波子汽水"
+      },
+      {
+        "id": "tea-pair",
+        "label": "兩杯茶"
+      },
+      {
+        "id": "ice-cup",
+        "label": "最後一粒冰"
+      },
+      {
+        "id": "cup-sleeve",
+        "label": "反摺杯套"
+      }
+    ],
+    "shop": [
+      {
+        "id": "bread-tongs",
+        "label": "麵包鉗與餐包"
+      },
+      {
+        "id": "onigiri",
+        "label": "紫菜飯糰"
+      },
+      {
+        "id": "bread-bag",
+        "label": "早餐麵包紙袋"
+      },
+      {
+        "id": "mint",
+        "label": "琴鍵上的薄荷糖"
+      }
+    ],
+    "rehearsal": [
+      {
+        "id": "bottle",
+        "label": "樽水"
+      },
+      {
+        "id": "tape",
+        "label": "走位膠紙"
+      },
+      {
+        "id": "trainers",
+        "label": "排練鞋"
+      },
+      {
+        "id": "watch",
+        "label": "鬧鐘手錶"
+      }
+    ],
+    "stationery": [
+      {
+        "id": "practice-book",
+        "label": "圈星練習簿"
+      },
+      {
+        "id": "pencil",
+        "label": "鉛筆與擦膠"
+      },
+      {
+        "id": "markers",
+        "label": "調錯筆蓋的兩支筆"
+      },
+      {
+        "id": "cue-cards",
+        "label": "主持提示卡"
+      }
+    ],
+    "staff": [
+      {
+        "id": "microphone",
+        "label": "謝幕手咪"
+      },
+      {
+        "id": "keyring",
+        "label": "星形匙扣與鎖匙"
+      },
+      {
+        "id": "schedule-board",
+        "label": "成員更表"
+      },
+      {
+        "id": "merch-box",
+        "label": "物販開箱"
+      }
+    ],
+    "backroom": [
+      {
+        "id": "kettle",
+        "label": "水煲同杯"
+      },
+      {
+        "id": "radio",
+        "label": "午飯收音機"
+      },
+      {
+        "id": "socks",
+        "label": "一對訓練襪"
+      },
+      {
+        "id": "earphones",
+        "label": "試聽耳筒"
+      }
+    ],
+    "personal": [
+      {
+        "id": "wallet",
+        "label": "銀包與班次表"
+      },
+      {
+        "id": "duffel",
+        "label": "頭繩記號的練習袋"
+      },
+      {
+        "id": "zipper",
+        "label": "咬住衫線的拉鏈"
+      },
+      {
+        "id": "cold-pads",
+        "label": "淺藍盒與敷眼冰墊"
+      }
+    ],
+    "rain-and-retail": [
+      {
+        "id": "umbrella",
+        "label": "摺遮"
+      },
+      {
+        "id": "umbrella-watch",
+        "label": "遮柄上的手錶"
+      },
+      {
+        "id": "capsule",
+        "label": "扭蛋枕頭"
+      },
+      {
+        "id": "stamp",
+        "label": "紀念印仔"
+      }
+    ],
+    "reflections": [
+      {
+        "id": "diary",
+        "label": "私人的手帳"
+      },
+      {
+        "id": "stool",
+        "label": "吱吱聲的圓櫈"
+      },
+      {
+        "id": "bento",
+        "label": "飯盒"
+      },
+      {
+        "id": "ticket-wallet",
+        "label": "車飛手機套"
+      }
+    ],
+    "followups": [
+      {
+        "id": "taiyaki-pair",
+        "label": "兩個完整鯛魚燒"
+      },
+      {
+        "id": "oden-halves",
+        "label": "切開兩件的蘿蔔"
+      },
+      {
+        "id": "capsule-stand",
+        "label": "枕頭扭蛋電話架"
+      },
+      {
+        "id": "soba-spoon",
+        "label": "半羹薑湯"
+      }
+    ],
+    "day-kit": [
+      {
+        "id": "bag-list",
+        "label": "袋口的清單"
+      },
+      {
+        "id": "lyrics",
+        "label": "歌詞紙"
+      },
+      {
+        "id": "note",
+        "label": "留位紙仔"
+      },
+      {
+        "id": "cinema-ticket",
+        "label": "舊戲飛"
+      }
+    ],
+    "encores": [
+      {
+        "id": "tofu",
+        "label": "豆腐"
+      },
+      {
+        "id": "yuba-udon",
+        "label": "腐皮烏冬"
+      },
+      {
+        "id": "century-egg",
+        "label": "皮蛋"
+      },
+      {
+        "id": "bare-keys",
+        "label": "沒有薄荷糖的琴鍵"
+      }
+    ],
+    "keepsakes": [
+      {
+        "id": "cold-box",
+        "label": "未打開的淺藍盒"
+      },
+      {
+        "id": "zipper-cord",
+        "label": "穿上短繩的拉鏈"
+      },
+      {
+        "id": "star-fish",
+        "label": "劇場燈陣金魚草圖"
+      },
+      {
+        "id": "train-note-noodles",
+        "label": "車次表上的麵碗"
+      }
+    ]
+  },
+  "places": {
+    "fried-stall": "收工後的炸物舖",
+    "fish-stall": "鯛魚燒檔",
+    "curry-shop": "咖喱店對面",
+    "station": "尾班車月台",
+    "bakery": "麵包店",
+    "soba-counter": "蕎麥麵店",
+    "convenience": "便利店門口",
+    "drinks-stand": "街角飲品店",
+    "capsule-arcade": "扭蛋機角落"
+  }
+}

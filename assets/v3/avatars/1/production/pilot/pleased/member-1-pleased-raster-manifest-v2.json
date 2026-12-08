@@ -1,0 +1,124 @@
+{
+  "version": "1.0.0",
+  "memberId": "1",
+  "reaction": "pleased",
+  "sourceSheet": "C:\\Users\\User\\OneDrive\\桌面\\AKB PRODUCER\\Phrase 2 - chatgpt\\assets\\v3\\avatars\\1\\production\\sheets\\member-1-pleased-outfits-extracted-v1.png",
+  "registration": {
+    "canvas": [
+      384,
+      768
+    ],
+    "pivot": [
+      0.5,
+      0.94
+    ],
+    "fit": "contain"
+  },
+  "alphaPolicy": {
+    "corners": 0,
+    "normalizeOpaqueAtOrAbove": 250,
+    "clearAtOrBelow": 2
+  },
+  "sprites": [
+    {
+      "reaction": "pleased",
+      "outfitId": "handshake_tv",
+      "pngPath": "assets\\v3\\avatars\\1\\production\\pilot\\pleased\\member-1-pleased-handshake_tv-v2.png",
+      "webpPath": "assets\\v3\\avatars\\1\\production\\pilot\\pleased\\member-1-pleased-handshake_tv-v2.webp",
+      "width": 384,
+      "height": 768,
+      "alpha": {
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparentRatio": 0.6765238444010416,
+        "partialRatio": 0.013156467013888888,
+        "opaqueRatio": 0.3103196885850694,
+        "maximum": 255
+      }
+    },
+    {
+      "reaction": "pleased",
+      "outfitId": "training",
+      "pngPath": "assets\\v3\\avatars\\1\\production\\pilot\\pleased\\member-1-pleased-training-v2.png",
+      "webpPath": "assets\\v3\\avatars\\1\\production\\pilot\\pleased\\member-1-pleased-training-v2.webp",
+      "width": 384,
+      "height": 768,
+      "alpha": {
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparentRatio": 0.689788818359375,
+        "partialRatio": 0.013936360677083334,
+        "opaqueRatio": 0.2962748209635417,
+        "maximum": 255
+      }
+    },
+    {
+      "reaction": "pleased",
+      "outfitId": "concert_music",
+      "pngPath": "assets\\v3\\avatars\\1\\production\\pilot\\pleased\\member-1-pleased-concert_music-v2.png",
+      "webpPath": "assets\\v3\\avatars\\1\\production\\pilot\\pleased\\member-1-pleased-concert_music-v2.webp",
+      "width": 384,
+      "height": 768,
+      "alpha": {
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparentRatio": 0.6352708604600694,
+        "partialRatio": 0.013203938802083334,
+        "opaqueRatio": 0.3515252007378472,
+        "maximum": 255
+      }
+    },
+    {
+      "reaction": "pleased",
+      "outfitId": "theater",
+      "pngPath": "assets\\v3\\avatars\\1\\production\\pilot\\pleased\\member-1-pleased-theater-v2.png",
+      "webpPath": "assets\\v3\\avatars\\1\\production\\pilot\\pleased\\member-1-pleased-theater-v2.webp",
+      "width": 384,
+      "height": 768,
+      "alpha": {
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparentRatio": 0.6908365885416666,
+        "partialRatio": 0.013916015625,
+        "opaqueRatio": 0.2952473958333333,
+        "maximum": 255
+      }
+    },
+    {
+      "reaction": "pleased",
+      "outfitId": "mv_other",
+      "pngPath": "assets\\v3\\avatars\\1\\production\\pilot\\pleased\\member-1-pleased-mv_other-v2.png",
+      "webpPath": "assets\\v3\\avatars\\1\\production\\pilot\\pleased\\member-1-pleased-mv_other-v2.webp",
+      "width": 384,
+      "height": 768,
+      "alpha": {
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparentRatio": 0.7029622395833334,
+        "partialRatio": 0.013522677951388888,
+        "opaqueRatio": 0.2835150824652778,
+        "maximum": 255
+      }
+    }
+  ]
+}

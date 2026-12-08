@@ -1,0 +1,368 @@
+.records-hall-root {
+  width: 100%;
+}
+
+.records-hall {
+  display: grid;
+  gap: 1rem;
+  color: #f8edcf;
+}
+
+.records-hall__hero,
+.records-hall__nav,
+.records-hall__monument,
+.records-hall__panel,
+.records-hall__stat,
+.records-hall__seal {
+  border: 1px solid rgba(231, 194, 112, 0.18);
+  background:
+    radial-gradient(circle at 8% 0%, rgba(231, 194, 112, 0.18), transparent 34%),
+    radial-gradient(circle at 100% 0%, rgba(132, 45, 50, 0.24), transparent 38%),
+    linear-gradient(180deg, rgba(34, 25, 18, 0.96), rgba(13, 16, 20, 0.97));
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28);
+}
+
+.records-hall__hero,
+.records-hall__nav,
+.records-hall__monument,
+.records-hall__panel {
+  border-radius: 24px;
+  padding: 1rem;
+}
+
+.records-hall__hero {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: minmax(0, 1.35fr) minmax(180px, 0.45fr);
+  align-items: stretch;
+}
+
+.records-hall__hero-copy {
+  display: grid;
+  align-content: center;
+  gap: 0.55rem;
+}
+
+.records-hall__eyebrow {
+  display: inline-flex;
+  width: fit-content;
+  color: #f5d28b;
+  font-size: 0.73rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.records-hall h2,
+.records-hall h3 {
+  margin: 0;
+  font-family: "Georgia", "Yu Mincho", "Hiragino Mincho ProN", serif;
+  letter-spacing: 0.02em;
+}
+
+.records-hall h2 {
+  font-size: clamp(1.7rem, 3vw, 3.1rem);
+}
+
+.records-hall p {
+  margin: 0;
+  color: rgba(248, 237, 207, 0.72);
+  line-height: 1.55;
+}
+
+.records-hall__seal {
+  position: relative;
+  display: grid;
+  place-items: center;
+  gap: 0.28rem;
+  min-height: 180px;
+  border-radius: 50%;
+  padding: 1rem;
+  text-align: center;
+  background:
+    radial-gradient(circle, rgba(246, 211, 137, 0.2), rgba(51, 25, 22, 0.9) 58%, rgba(12, 13, 17, 0.96));
+}
+
+.records-hall__seal::before {
+  content: "";
+  position: absolute;
+  inset: 12px;
+  border: 1px solid rgba(245, 210, 139, 0.34);
+  border-radius: inherit;
+}
+
+.records-hall__seal span {
+  color: #f5d28b;
+  font: 900 1.5rem/1 "Georgia", serif;
+  letter-spacing: 0.16em;
+}
+
+.records-hall__seal strong {
+  max-width: 140px;
+  color: #fff7df;
+  font-size: 0.95rem;
+}
+
+.records-hall__seal small,
+.records-hall__stat small,
+.records-hall__monument p,
+.records-hall__single-row p,
+.records-hall__center-row p,
+.records-hall__graduate-card p,
+.records-hall__award-row p,
+.records-hall__moment-row p,
+.records-hall__dynasty-row p,
+.records-hall__empty p {
+  color: rgba(248, 237, 207, 0.62);
+}
+
+.records-hall__stats {
+  grid-column: 1 / -1;
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.records-hall__stat {
+  display: grid;
+  gap: 0.28rem;
+  padding: 0.82rem 0.9rem;
+  border-radius: 17px;
+  background: rgba(255, 255, 255, 0.055);
+}
+
+.records-hall__stat span,
+.records-hall__monument span,
+.records-hall__graduate-card span,
+.records-hall__award-row span,
+.records-hall__moment-row span {
+  color: #f5d28b;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.records-hall__stat strong,
+.records-hall__monument strong,
+.records-hall__single-row strong,
+.records-hall__center-row strong,
+.records-hall__graduate-card strong,
+.records-hall__award-row strong,
+.records-hall__moment-row strong,
+.records-hall__dynasty-row strong,
+.records-hall__empty strong {
+  color: #fff8e6;
+}
+
+.records-hall__nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.records-hall__nav button,
+.records-hall__section-head button {
+  border: 1px solid rgba(245, 210, 139, 0.16);
+  border-radius: 999px;
+  padding: 0.58rem 0.82rem;
+  color: #f8edcf;
+  background: rgba(255, 255, 255, 0.055);
+  cursor: pointer;
+}
+
+.records-hall__nav button.is-active,
+.records-hall__section-head button:hover {
+  color: #211811;
+  background: linear-gradient(135deg, #f5d28b, #8dd4b2);
+}
+
+.records-hall__monuments,
+.records-hall__layout {
+  display: grid;
+  gap: 1rem;
+}
+
+.records-hall__monuments {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.records-hall__monument {
+  display: grid;
+  gap: 0.38rem;
+}
+
+.records-hall__monument em,
+.records-hall__center-row em,
+.records-hall__graduate-card em,
+.records-hall__award-row em,
+.records-hall__moment-row em {
+  color: #8dd4b2;
+  font-style: normal;
+  font-weight: 800;
+}
+
+.records-hall__layout {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.records-hall__panel {
+  display: grid;
+  align-content: start;
+  gap: 0.75rem;
+}
+
+.records-hall__panel--wide {
+  grid-column: 1 / -1;
+}
+
+.records-hall__section-head,
+.records-hall__single-row,
+.records-hall__center-row,
+.records-hall__award-row,
+.records-hall__moment-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.85rem;
+}
+
+.records-hall__sales {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: minmax(220px, 0.58fr) minmax(0, 1fr);
+  align-items: center;
+}
+
+.records-hall__spark {
+  width: 100%;
+  min-height: 170px;
+  border-radius: 20px;
+  padding: 0.4rem;
+  background:
+    linear-gradient(rgba(245, 210, 139, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(245, 210, 139, 0.08) 1px, transparent 1px),
+    rgba(0, 0, 0, 0.14);
+  background-size: 36px 36px;
+}
+
+.records-hall__bar-list {
+  display: grid;
+  gap: 0.6rem;
+}
+
+.records-hall__single-row {
+  position: relative;
+  overflow: hidden;
+  padding: 0.75rem 0.82rem;
+  border-radius: 16px;
+  border: 1px solid rgba(245, 210, 139, 0.12);
+  background: rgba(255, 255, 255, 0.045);
+}
+
+.records-hall__single-row i {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: var(--bar);
+  height: 4px;
+  background: linear-gradient(90deg, #f5d28b, #8dd4b2);
+}
+
+.records-hall__center-row,
+.records-hall__award-row,
+.records-hall__moment-row,
+.records-hall__dynasty-row,
+.records-hall__graduate-card,
+.records-hall__empty {
+  padding: 0.82rem;
+  border-radius: 16px;
+  border: 1px solid rgba(245, 210, 139, 0.1);
+  background: rgba(255, 255, 255, 0.045);
+}
+
+.records-hall__center-row > span {
+  display: grid;
+  place-items: center;
+  flex: 0 0 42px;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  color: #211811;
+  background: #f5d28b;
+  font-weight: 900;
+}
+
+.records-hall__graduate-card {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.records-hall__graduate-card.is-controversial {
+  border-color: rgba(246, 114, 114, 0.28);
+  background: rgba(129, 42, 42, 0.16);
+}
+
+.records-hall__graduate-card.is-warm {
+  border-color: rgba(141, 212, 178, 0.24);
+}
+
+.records-hall__graduate-card div,
+.records-hall__dynasty-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.records-hall__award-row span,
+.records-hall__moment-row span {
+  min-width: 76px;
+}
+
+.records-hall__empty {
+  display: grid;
+  gap: 0.28rem;
+}
+
+@media (max-width: 1080px) {
+  .records-hall__hero,
+  .records-hall__layout,
+  .records-hall__sales {
+    grid-template-columns: 1fr;
+  }
+
+  .records-hall__seal {
+    max-width: 220px;
+    justify-self: center;
+  }
+
+  .records-hall__stats,
+  .records-hall__monuments {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .records-hall__hero,
+  .records-hall__nav,
+  .records-hall__monument,
+  .records-hall__panel {
+    border-radius: 16px;
+    padding: 0.82rem;
+  }
+
+  .records-hall__stats,
+  .records-hall__monuments {
+    grid-template-columns: 1fr;
+  }
+
+  .records-hall__section-head,
+  .records-hall__single-row,
+  .records-hall__center-row,
+  .records-hall__award-row,
+  .records-hall__moment-row {
+    flex-direction: column;
+  }
+}

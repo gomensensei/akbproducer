@@ -1,0 +1,406 @@
+.producer-profile-root,
+.producer-profile-root * {
+  box-sizing: border-box;
+}
+
+.producer-profile {
+  display: grid;
+  gap: 18px;
+  color: #f4f7ff;
+}
+
+.producer-profile__hero,
+.producer-profile__backgrounds,
+.producer-profile__allocation,
+.producer-profile__summary,
+.producer-profile__panel,
+.producer-profile__stat-card,
+.producer-profile__background-card {
+  border-radius: 26px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: linear-gradient(160deg, rgba(18, 21, 31, 0.94), rgba(11, 13, 19, 0.98));
+  box-shadow: 0 20px 40px rgba(6, 8, 16, 0.28);
+}
+
+.producer-profile__hero,
+.producer-profile__backgrounds,
+.producer-profile__allocation,
+.producer-profile__summary,
+.producer-profile__panel {
+  padding: 20px;
+}
+
+.producer-profile__hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(320px, 0.85fr);
+  gap: 18px;
+}
+
+.producer-profile__hero-copy,
+.producer-profile__hero-side,
+.producer-profile__layout,
+.producer-profile__setup-stack,
+.producer-profile__summary-stack,
+.producer-profile__stat-grid,
+.producer-profile__facet-grid,
+.producer-profile__line-grid,
+.producer-profile__background-grid,
+.producer-profile__stat-list {
+  display: grid;
+  gap: 14px;
+}
+
+.producer-profile__layout {
+  grid-template-columns: minmax(0, 1.15fr) minmax(320px, 0.85fr);
+  align-items: start;
+}
+
+.producer-profile__eyebrow {
+  display: inline-flex;
+  width: fit-content;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: rgba(255, 255, 255, 0.72);
+  font: 700 0.74rem/1 "IBM Plex Mono", Consolas, monospace;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.producer-profile__hero h2,
+.producer-profile__section-title,
+.producer-profile__background-card h3,
+.producer-profile__panel h3,
+.producer-profile__stat-card h4,
+.producer-profile__summary-title {
+  margin: 0;
+}
+
+.producer-profile__hero h2,
+.producer-profile__summary-title {
+  font: 800 clamp(1.8rem, 1.45rem + 1vw, 2.6rem)/1.04 "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif JP", serif;
+}
+
+.producer-profile__hero p,
+.producer-profile__section-copy,
+.producer-profile__background-card p,
+.producer-profile__helper,
+.producer-profile__stat-copy,
+.producer-profile__line-copy {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.72);
+  font: 500 0.94rem/1.6 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+.producer-profile__hero-metrics,
+.producer-profile__chip-row,
+.producer-profile__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.producer-profile__metric,
+.producer-profile__chip {
+  min-width: 120px;
+  padding: 12px 14px;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.producer-profile__metric span,
+.producer-profile__chip span,
+.producer-profile__line-copy strong {
+  display: block;
+  color: rgba(255, 255, 255, 0.7);
+  font: 700 0.72rem/1.2 "IBM Plex Mono", Consolas, monospace;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.producer-profile__metric strong,
+.producer-profile__chip strong {
+  display: block;
+  margin-top: 6px;
+  color: #fff;
+  font: 800 1.18rem/1.1 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+.producer-profile__visual {
+  min-height: 280px;
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+  background: radial-gradient(circle at center, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02));
+}
+
+.producer-profile__visual canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.producer-profile__background-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.producer-profile__background-card {
+  padding: 16px;
+  display: grid;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.producer-profile__background-card.is-active {
+  border-color: rgba(0, 229, 255, 0.38);
+  box-shadow: 0 0 0 1px rgba(0, 229, 255, 0.14), 0 18px 36px rgba(0, 229, 255, 0.12);
+}
+
+.producer-profile__background-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: start;
+}
+
+.producer-profile__badge {
+  display: inline-flex;
+  width: fit-content;
+  padding: 7px 10px;
+  border-radius: 999px;
+  background: rgba(255, 64, 129, 0.12);
+  border: 1px solid rgba(255, 64, 129, 0.18);
+  color: #ffd6e6;
+  font: 700 0.72rem/1 "IBM Plex Mono", Consolas, monospace;
+  text-transform: uppercase;
+}
+
+.producer-profile__facet-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.producer-profile__facet {
+  padding: 12px 14px;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.producer-profile__facet strong {
+  display: block;
+  color: #fff;
+  font: 800 1rem/1.1 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+.producer-profile__facet span {
+  display: block;
+  margin-top: 6px;
+  color: rgba(255, 255, 255, 0.68);
+  font: 500 0.84rem/1.4 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+.producer-profile__field-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.producer-profile__field {
+  display: grid;
+  gap: 8px;
+}
+
+.producer-profile__field label {
+  color: rgba(255, 255, 255, 0.72);
+  font: 700 0.76rem/1.2 "IBM Plex Mono", Consolas, monospace;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.producer-profile__input {
+  min-height: 44px;
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.06);
+  color: #fff;
+  font: 600 0.94rem/1.2 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+.producer-profile__stat-list {
+  gap: 12px;
+}
+
+.producer-profile__stat-card {
+  padding: 16px;
+}
+
+.producer-profile__stat-top,
+.producer-profile__stat-controls,
+.producer-profile__line-copy {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+}
+
+.producer-profile__stat-top strong,
+.producer-profile__stat-value {
+  color: #fff;
+  font: 800 1rem/1.15 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+.producer-profile__stat-controls {
+  margin-top: 12px;
+}
+
+.producer-profile__stepper {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.producer-profile__stepper button,
+.producer-profile__action {
+  appearance: none;
+  border: 0;
+  cursor: pointer;
+  border-radius: 999px;
+  font: 700 0.82rem/1 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+.producer-profile__stepper button {
+  width: 34px;
+  height: 34px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.producer-profile__stepper button:disabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+.producer-profile__progress {
+  position: relative;
+  margin-top: 12px;
+  height: 10px;
+  border-radius: 999px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.producer-profile__progress > span {
+  position: absolute;
+  inset: 0 auto 0 0;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #ff4081, #00e5ff);
+}
+
+.producer-profile__line-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.producer-profile__panel {
+  display: grid;
+  gap: 14px;
+}
+
+.producer-profile__actions {
+  justify-content: flex-start;
+}
+
+.producer-profile__action {
+  padding: 12px 16px;
+  color: #fff;
+  background: linear-gradient(135deg, #ff4081, #9b2de3);
+  box-shadow: 0 14px 26px rgba(155, 45, 227, 0.2);
+}
+
+.producer-profile__action[data-tone="secondary"] {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: none;
+}
+
+.producer-profile__summary-stack {
+  gap: 18px;
+}
+
+.producer-profile__stat-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.producer-profile__summary-card {
+  padding: 16px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.producer-profile__summary-card strong {
+  display: block;
+  color: #fff;
+  font: 800 1.1rem/1.1 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+.producer-profile__summary-card span {
+  display: block;
+  margin-top: 6px;
+  color: rgba(255, 255, 255, 0.7);
+  font: 500 0.84rem/1.45 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+@media (max-width: 1120px) {
+  .producer-profile__hero,
+  .producer-profile__layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .producer-profile__background-grid,
+  .producer-profile__facet-grid,
+  .producer-profile__field-grid,
+  .producer-profile__line-grid,
+  .producer-profile__stat-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .producer-profile__hero-metrics,
+  .producer-profile__chip-row,
+  .producer-profile__actions {
+    flex-direction: column;
+  }
+
+  .producer-profile__action {
+    width: 100%;
+  }
+}
+
+body.native-feel .producer-profile__background-card.core-ui-card-button,
+body.native-feel .producer-profile__background-card {
+  min-height: unset !important;
+  color: var(--nook-brown, #6b5b4b) !important;
+  background: linear-gradient(135deg, rgba(255, 253, 247, 0.98), rgba(255, 250, 240, 0.94)) !important;
+  border: 3px solid var(--border-wood, #d8c8ba) !important;
+  border-radius: 20px !important;
+  box-shadow: 0 4px 0 rgba(168, 132, 100, 0.22) !important;
+  text-align: left !important;
+}
+
+body.native-feel .producer-profile__background-card.is-active {
+  background: linear-gradient(135deg, rgba(232, 245, 233, 0.98), rgba(240, 248, 252, 0.98)) !important;
+  border-color: var(--nook-green, #67c2a3) !important;
+  box-shadow: 0 5px 0 rgba(103, 194, 163, 0.48) !important;
+}
+
+body.native-feel .producer-profile__background-card :where(h3, p, span, strong) {
+  color: inherit !important;
+  text-shadow: none !important;
+}

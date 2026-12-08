@@ -1,0 +1,182 @@
+.trend-intel-desk-root,
+.trend-intel-desk-root * {
+  box-sizing: border-box;
+}
+
+.trend-intel-desk {
+  display: grid;
+  gap: 18px;
+}
+
+.trend-intel-desk__hero,
+.trend-intel-desk__card,
+.trend-intel-desk__stat,
+.trend-intel-desk__lane-card,
+.trend-intel-desk__signal-card,
+.trend-intel-desk__history-row,
+.trend-intel-desk__report-card,
+.trend-intel-desk__empty,
+.trend-intel-desk__bullet {
+  border-radius: 24px;
+  border: 1px solid rgba(23, 31, 45, 0.08);
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: 0 18px 38px rgba(23, 31, 45, 0.08);
+}
+
+.trend-intel-desk__hero,
+.trend-intel-desk__card,
+.trend-intel-desk__lane-card,
+.trend-intel-desk__signal-card,
+.trend-intel-desk__history-row,
+.trend-intel-desk__report-card,
+.trend-intel-desk__empty {
+  padding: 18px;
+}
+
+.trend-intel-desk__hero h2,
+.trend-intel-desk__card h3,
+.trend-intel-desk__lane-head strong,
+.trend-intel-desk__signal-top strong,
+.trend-intel-desk__history-row strong,
+.trend-intel-desk__empty strong {
+  margin: 0;
+  color: #171f2d;
+}
+
+.trend-intel-desk__eyebrow,
+.trend-intel-desk__hero p,
+.trend-intel-desk__card-head p,
+.trend-intel-desk__lane-head p,
+.trend-intel-desk__lane-note,
+.trend-intel-desk__signal-card p,
+.trend-intel-desk__signal-card span,
+.trend-intel-desk__history-row span,
+.trend-intel-desk__history-row p,
+.trend-intel-desk__report-card p,
+.trend-intel-desk__report-card span,
+.trend-intel-desk__stat span,
+.trend-intel-desk__empty p,
+.trend-intel-desk__bullet {
+  margin: 0;
+  color: rgba(23, 31, 45, 0.68);
+  font: 500 0.9rem/1.55 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+.trend-intel-desk__eyebrow,
+.trend-intel-desk__pill,
+.trend-intel-desk__chip {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  padding: 7px 11px;
+  border-radius: 999px;
+  background: rgba(43, 154, 122, 0.12);
+  color: #171f2d;
+  font: 800 0.76rem/1 "M PLUS Rounded 1c", "Zen Maru Gothic", "BIZ UDPGothic", "Yu Gothic", sans-serif;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.trend-intel-desk__hero-grid,
+.trend-intel-desk__grid,
+.trend-intel-desk__axis-grid,
+.trend-intel-desk__signal-list,
+.trend-intel-desk__history-list,
+.trend-intel-desk__report-list,
+.trend-intel-desk__bullet-list {
+  display: grid;
+  gap: 12px;
+}
+
+.trend-intel-desk__hero-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.trend-intel-desk__grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.trend-intel-desk__card-head,
+.trend-intel-desk__lane-head,
+.trend-intel-desk__signal-top,
+.trend-intel-desk__axis-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.trend-intel-desk__stat {
+  padding: 14px;
+  display: grid;
+  gap: 6px;
+}
+
+.trend-intel-desk__stat strong,
+.trend-intel-desk__axis-top strong {
+  color: #171f2d;
+  font: 800 1rem/1.1 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+.trend-intel-desk__axis-row {
+  display: grid;
+  gap: 8px;
+}
+
+.trend-intel-desk__axis-bar {
+  min-height: 10px;
+  border-radius: 999px;
+  overflow: hidden;
+  background: rgba(23, 31, 45, 0.08);
+}
+
+.trend-intel-desk__axis-bar span {
+  display: block;
+  min-height: 10px;
+  border-radius: inherit;
+  background: linear-gradient(90deg, rgba(211, 67, 116, 0.95), rgba(43, 154, 122, 0.88));
+}
+
+.trend-intel-desk__signal-card,
+.trend-intel-desk__history-row,
+.trend-intel-desk__report-card,
+.trend-intel-desk__bullet-list,
+.trend-intel-desk__chip-row {
+  display: grid;
+  gap: 10px;
+}
+
+.trend-intel-desk__chip-row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.trend-intel-desk__chip {
+  background: rgba(123, 95, 212, 0.12);
+}
+
+.trend-intel-desk__bullet {
+  padding: 12px 14px;
+  background: rgba(248, 249, 252, 0.88);
+}
+
+@media (max-width: 1080px) {
+  .trend-intel-desk__hero-grid,
+  .trend-intel-desk__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .trend-intel-desk__hero-grid,
+  .trend-intel-desk__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .trend-intel-desk__card-head,
+  .trend-intel-desk__lane-head,
+  .trend-intel-desk__signal-top,
+  .trend-intel-desk__axis-top {
+    flex-direction: column;
+  }
+}

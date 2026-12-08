@@ -1,0 +1,311 @@
+.contract-negotiation-root {
+  width: 100%;
+}
+
+.contract-negotiation {
+  display: grid;
+  gap: 1rem;
+  color: var(--text-brown, #6b5b4b);
+}
+
+.contract-negotiation,
+.contract-negotiation * {
+  box-sizing: border-box;
+}
+
+.contract-negotiation__hero,
+.contract-negotiation__notice,
+.contract-negotiation__panel,
+.contract-negotiation__stat,
+.contract-negotiation__mini-stat,
+.contract-negotiation__member-card,
+.contract-negotiation__offer-card,
+.contract-negotiation__promise,
+.contract-negotiation__ledger-row,
+.contract-negotiation__empty {
+  color: var(--text-brown, #6b5b4b);
+  border: 4px solid var(--border-wood, #d4c4b7);
+  background:
+    radial-gradient(circle at 96% 16%, rgba(248, 168, 168, 0.18) 0 12px, transparent 13px),
+    linear-gradient(135deg, rgba(255, 253, 247, 0.98), rgba(255, 250, 240, 0.96));
+  box-shadow: 0 6px 0 rgba(188, 168, 150, 0.28);
+}
+
+.contract-negotiation__hero,
+.contract-negotiation__notice,
+.contract-negotiation__panel {
+  border-radius: 28px;
+  padding: 1rem;
+}
+
+.contract-negotiation__hero {
+  display: grid;
+  gap: 1rem;
+}
+
+.contract-negotiation__eyebrow {
+  display: inline-flex;
+  width: fit-content;
+  margin-bottom: 0.42rem;
+  padding: 0.32rem 0.62rem;
+  border: 2px solid rgba(103, 194, 163, 0.42);
+  border-radius: 999px;
+  color: var(--nook-green-dark, #4a9e82);
+  background: rgba(232, 245, 233, 0.84);
+  font-size: 0.74rem;
+  font-weight: 900;
+}
+
+.contract-negotiation h2,
+.contract-negotiation h3,
+.contract-negotiation h4 {
+  margin: 0;
+  color: var(--text-brown, #6b5b4b);
+  font-weight: 900;
+  line-height: 1.18;
+}
+
+.contract-negotiation p {
+  margin: 0;
+  color: var(--text-soft, #9d8c7c);
+  line-height: 1.56;
+  font-weight: 700;
+}
+
+.contract-negotiation__hero-grid,
+.contract-negotiation__detail-grid,
+.contract-negotiation__offer-grid {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 148px), 1fr));
+}
+
+.contract-negotiation__stat,
+.contract-negotiation__mini-stat,
+.contract-negotiation__empty {
+  display: grid;
+  gap: 0.3rem;
+  padding: 0.82rem 0.9rem;
+  border-width: 3px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.72);
+  box-shadow: 0 4px 0 rgba(188, 168, 150, 0.18);
+}
+
+.contract-negotiation__stat span,
+.contract-negotiation__mini-stat span,
+.contract-negotiation__member-card span,
+.contract-negotiation__offer-card span,
+.contract-negotiation__promise span {
+  color: var(--nook-green-dark, #4a9e82);
+  font-size: 0.78rem;
+  font-weight: 900;
+}
+
+.contract-negotiation__stat strong,
+.contract-negotiation__mini-stat strong,
+.contract-negotiation__member-card strong,
+.contract-negotiation__offer-card strong,
+.contract-negotiation__promise strong,
+.contract-negotiation__ledger-row strong,
+.contract-negotiation__empty strong,
+.contract-negotiation__notice strong {
+  color: var(--text-brown, #6b5b4b);
+  font-weight: 900;
+}
+
+.contract-negotiation__stat small,
+.contract-negotiation__mini-stat small,
+.contract-negotiation__member-card small {
+  color: var(--text-soft, #9d8c7c);
+  font-weight: 800;
+}
+
+.contract-negotiation__notice {
+  display: grid;
+  gap: 0.45rem;
+  border-color: var(--sky-blue, #7ac1e4);
+  background:
+    radial-gradient(circle at 96% 22%, rgba(122, 193, 228, 0.22) 0 14px, transparent 15px),
+    linear-gradient(135deg, rgba(248, 255, 247, 0.98), rgba(255, 253, 247, 0.96));
+}
+
+.contract-negotiation__layout {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: minmax(240px, 0.82fr) minmax(360px, 1.25fr) minmax(260px, 0.86fr);
+  align-items: start;
+}
+
+.contract-negotiation__panel,
+.contract-negotiation__member-list,
+.contract-negotiation__offers,
+.contract-negotiation__promise-list,
+.contract-negotiation__ledger {
+  display: grid;
+  align-content: start;
+  gap: 0.75rem;
+}
+
+.contract-negotiation__member-list {
+  max-height: none;
+  overflow: visible;
+}
+
+.contract-negotiation__section-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.contract-negotiation__member-card {
+  --risk: 0%;
+  appearance: none;
+  display: grid;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 0.9rem;
+  border-width: 3px;
+  border-radius: 20px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.contract-negotiation__member-card:hover,
+.contract-negotiation__member-card.is-selected {
+  border-color: var(--nook-green, #67c2a3);
+  background:
+    radial-gradient(circle at 96% 16%, rgba(103, 194, 163, 0.18) 0 12px, transparent 13px),
+    linear-gradient(135deg, rgba(232, 245, 233, 0.98), rgba(255, 253, 247, 0.96));
+  box-shadow: 0 6px 0 rgba(103, 194, 163, 0.32);
+}
+
+.contract-negotiation__member-card.is-expired,
+.contract-negotiation__member-card.is-expiring {
+  border-color: var(--peach-pink, #f8a8a8);
+}
+
+.contract-negotiation__meter {
+  overflow: hidden;
+  height: 0.52rem;
+  border-radius: 999px;
+  background: rgba(212, 196, 183, 0.46);
+}
+
+.contract-negotiation__meter i {
+  display: block;
+  width: var(--risk);
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--nook-green, #67c2a3), var(--warning-orange, #f4c05f), var(--peach-pink, #f8a8a8));
+}
+
+.contract-negotiation__profile,
+.contract-negotiation__offer-card,
+.contract-negotiation__promise,
+.contract-negotiation__ledger-row {
+  display: grid;
+  gap: 0.75rem;
+  padding: 0.95rem;
+  border-width: 3px;
+  border-radius: 20px;
+}
+
+.contract-negotiation__offer-card.is-safe {
+  border-color: rgba(103, 194, 163, 0.62);
+}
+
+.contract-negotiation__offer-card.is-risky,
+.contract-negotiation__offer-card.is-balanced {
+  border-color: rgba(244, 192, 95, 0.68);
+}
+
+.contract-negotiation__offer-card.is-danger {
+  border-color: rgba(248, 168, 168, 0.82);
+  background:
+    radial-gradient(circle at 96% 16%, rgba(248, 168, 168, 0.24) 0 12px, transparent 13px),
+    linear-gradient(135deg, rgba(255, 248, 248, 0.98), rgba(255, 253, 247, 0.96));
+}
+
+.contract-negotiation__warning {
+  padding: 0.64rem 0.72rem;
+  border: 2px solid rgba(244, 192, 95, 0.56);
+  border-radius: 16px;
+  color: #8b6422 !important;
+  background: rgba(244, 192, 95, 0.18);
+}
+
+.contract-negotiation__offer-card button,
+.contract-negotiation__shortcut-row button,
+.contract-negotiation__section-head button {
+  min-height: 42px;
+  border: 0;
+  border-radius: 18px;
+  padding: 0.78rem 0.95rem;
+  color: #fffdf7;
+  background: var(--nook-green, #67c2a3);
+  box-shadow: 0 5px 0 var(--nook-green-dark, #4a9e82);
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.contract-negotiation__offer-card button:hover,
+.contract-negotiation__shortcut-row button:hover,
+.contract-negotiation__section-head button:hover {
+  transform: translateY(-2px);
+}
+
+.contract-negotiation__offer-card button:active,
+.contract-negotiation__shortcut-row button:active,
+.contract-negotiation__section-head button:active {
+  transform: translateY(4px);
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.14);
+}
+
+.contract-negotiation__shortcut-row {
+  display: grid;
+  gap: 0.55rem;
+  grid-template-columns: repeat(auto-fit, minmax(118px, 1fr));
+}
+
+.contract-negotiation__shortcut-row button,
+.contract-negotiation__section-head button {
+  color: var(--text-brown, #6b5b4b);
+  background: var(--panel-paper, #fbf4e8);
+  border: 3px solid var(--border-wood, #d4c4b7);
+  box-shadow: 0 4px 0 rgba(188, 168, 150, 0.34);
+}
+
+.contract-negotiation__ledger-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.contract-negotiation__ledger-row span {
+  color: var(--nook-green-dark, #4a9e82);
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+@media (max-width: 1120px) {
+  .contract-negotiation__layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .contract-negotiation__hero,
+  .contract-negotiation__notice,
+  .contract-negotiation__panel {
+    border-radius: 22px;
+    padding: 0.82rem;
+  }
+
+  .contract-negotiation__section-head,
+  .contract-negotiation__ledger-row {
+    flex-direction: column;
+  }
+}

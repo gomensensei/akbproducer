@@ -1,0 +1,312 @@
+﻿.jobs-execution-page-root,
+.jobs-execution-page-root * {
+  box-sizing: border-box;
+}
+
+.jobs-execution-page {
+  display: grid;
+  gap: 18px;
+}
+
+.jobs-execution-page__hero,
+.jobs-execution-page__toolbar,
+.jobs-execution-page__rail,
+.jobs-execution-page__detail,
+.jobs-execution-page__entry-card,
+.jobs-execution-page__stat,
+.jobs-execution-page__summary-card,
+.jobs-execution-page__trace-panel,
+.jobs-execution-page__trace-step,
+.jobs-execution-page__empty,
+.jobs-execution-page__chip,
+.jobs-execution-page__recommend-card,
+.jobs-execution-page__booking-card,
+.jobs-execution-page__button {
+  border-radius: 24px;
+  border: 1px solid rgba(23, 31, 45, 0.08);
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: 0 18px 38px rgba(23, 31, 45, 0.08);
+}
+
+.jobs-execution-page__hero,
+.jobs-execution-page__toolbar,
+.jobs-execution-page__rail,
+.jobs-execution-page__detail,
+.jobs-execution-page__entry-card,
+.jobs-execution-page__trace-panel,
+.jobs-execution-page__empty,
+.jobs-execution-page__recommend-card,
+.jobs-execution-page__booking-card {
+  padding: 18px;
+}
+
+.jobs-execution-page__eyebrow,
+.jobs-execution-page__hero p,
+.jobs-execution-page__field span,
+.jobs-execution-page__stat span,
+.jobs-execution-page__summary-card span,
+.jobs-execution-page__entry-card p,
+.jobs-execution-page__trace-step p,
+.jobs-execution-page__empty p,
+.jobs-execution-page__chip.is-empty,
+.jobs-execution-page__planner-copy,
+.jobs-execution-page__planner-top p {
+  margin: 0;
+  color: rgba(23, 31, 45, 0.68);
+  font: 500 0.88rem/1.55 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+.jobs-execution-page__hero h2,
+.jobs-execution-page__section-head h3,
+.jobs-execution-page__entry-card h3,
+.jobs-execution-page__detail-head h3,
+.jobs-execution-page__trace-panel h4,
+.jobs-execution-page__empty strong,
+.jobs-execution-page__planner-top strong {
+  margin: 0;
+  color: #171f2d;
+}
+
+.jobs-execution-page__eyebrow {
+  display: inline-flex;
+  width: fit-content;
+  padding: 7px 11px;
+  border-radius: 999px;
+  background: rgba(123, 95, 212, 0.12);
+  font: 700 0.72rem/1 "IBM Plex Mono", Consolas, monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.jobs-execution-page__hero-grid,
+.jobs-execution-page__summary-grid,
+.jobs-execution-page__mini-grid,
+.jobs-execution-page__layout,
+.jobs-execution-page__entry-list,
+.jobs-execution-page__trace-list,
+.jobs-execution-page__recommend-grid,
+.jobs-execution-page__booking-columns,
+.jobs-execution-page__booking-grid {
+  display: grid;
+  gap: 12px;
+}
+
+.jobs-execution-page__hero-grid,
+.jobs-execution-page__summary-grid,
+.jobs-execution-page__mini-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.jobs-execution-page__recommend-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.jobs-execution-page__booking-columns {
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+}
+
+.jobs-execution-page__layout {
+  grid-template-columns: 360px minmax(0, 1fr);
+}
+
+.jobs-execution-page__section-head,
+.jobs-execution-page__entry-top,
+.jobs-execution-page__detail-head,
+.jobs-execution-page__planner-head,
+.jobs-execution-page__planner-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.jobs-execution-page__toolbar {
+  display: grid;
+  gap: 14px;
+}
+
+.jobs-execution-page__field {
+  display: grid;
+  gap: 8px;
+  max-width: 240px;
+}
+
+.jobs-execution-page__select {
+  min-height: 44px;
+  padding: 10px 12px;
+  border-radius: 16px;
+  border: 1px solid rgba(23, 31, 45, 0.12);
+  background: rgba(250, 250, 252, 0.94);
+  color: #171f2d;
+  font: 600 0.94rem/1.2 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+.jobs-execution-page__entry-card {
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+}
+
+.jobs-execution-page__entry-card.is-active {
+  background: linear-gradient(135deg, rgba(123, 95, 212, 0.12), rgba(255, 255, 255, 0.94));
+}
+
+.jobs-execution-page__badge,
+.jobs-execution-page__chip {
+  display: inline-flex;
+  width: fit-content;
+  padding: 7px 10px;
+  border-radius: 999px;
+  background: rgba(23, 31, 45, 0.08);
+  color: #171f2d;
+  font: 700 0.72rem/1 "IBM Plex Mono", Consolas, monospace;
+  text-transform: uppercase;
+}
+
+.jobs-execution-page__badge.is-invite {
+  background: rgba(191, 148, 64, 0.16);
+}
+
+.jobs-execution-page__badge.is-scheduled,
+.jobs-execution-page__badge.is-current {
+  background: rgba(43, 154, 122, 0.14);
+}
+
+.jobs-execution-page__badge.is-settled,
+.jobs-execution-page__badge.is-forecast {
+  background: rgba(123, 95, 212, 0.14);
+}
+
+.jobs-execution-page__stat,
+.jobs-execution-page__summary-card,
+.jobs-execution-page__trace-step {
+  padding: 14px;
+  display: grid;
+  gap: 6px;
+}
+
+.jobs-execution-page__stat strong,
+.jobs-execution-page__summary-card strong,
+.jobs-execution-page__trace-step strong {
+  color: #171f2d;
+  font: 800 1rem/1.1 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+.jobs-execution-page__summary-grid--detail {
+  margin-bottom: 12px;
+}
+
+.jobs-execution-page__detail-shell,
+.jobs-execution-page__chip-row,
+.jobs-execution-page__planner-actions,
+.jobs-execution-page__recommend-card,
+.jobs-execution-page__booking-card {
+  display: grid;
+  gap: 14px;
+}
+
+.jobs-execution-page__booking-column {
+  display: grid;
+  gap: 12px;
+}
+
+.jobs-execution-page__planner-actions {
+  grid-auto-flow: column;
+  grid-auto-columns: max-content;
+  justify-content: end;
+}
+
+.jobs-execution-page__chip-row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.jobs-execution-page__trace-panel--planner {
+  background: linear-gradient(135deg, rgba(123, 95, 212, 0.08), rgba(255, 255, 255, 0.95));
+}
+
+.jobs-execution-page__trace-panel--scene {
+  background: linear-gradient(135deg, rgba(255, 246, 250, 0.9), rgba(243, 249, 255, 0.96));
+}
+
+.jobs-execution-page__trace-panel--booking {
+  background: linear-gradient(135deg, rgba(232, 242, 255, 0.72), rgba(255, 255, 255, 0.98));
+}
+
+.jobs-execution-page__recommend-card.is-current {
+  background: linear-gradient(135deg, rgba(43, 154, 122, 0.1), rgba(255, 255, 255, 0.96));
+}
+
+.jobs-execution-page__recommend-card.is-forecast {
+  background: linear-gradient(135deg, rgba(123, 95, 212, 0.1), rgba(255, 255, 255, 0.96));
+}
+
+.jobs-execution-page__booking-card {
+  background: rgba(255, 255, 255, 0.88);
+}
+
+.jobs-execution-page__booking-card.is-risk {
+  background: linear-gradient(135deg, rgba(211, 63, 113, 0.08), rgba(255, 255, 255, 0.96));
+}
+
+.jobs-execution-page__button {
+  min-height: 42px;
+  padding: 10px 14px;
+  cursor: pointer;
+  color: #171f2d;
+  font: 700 0.82rem/1 "IBM Plex Mono", Consolas, monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  background: linear-gradient(135deg, rgba(43, 154, 122, 0.14), rgba(255, 255, 255, 0.96));
+}
+
+.jobs-execution-page__button[data-tone="secondary"] {
+  background: linear-gradient(135deg, rgba(123, 95, 212, 0.12), rgba(255, 255, 255, 0.96));
+}
+
+.jobs-execution-page__trace-step.is-positive {
+  background: rgba(43, 154, 122, 0.08);
+}
+
+.jobs-execution-page__trace-step.is-negative {
+  background: rgba(211, 63, 113, 0.08);
+}
+
+@media (max-width: 1080px) {
+  .jobs-execution-page__hero-grid,
+  .jobs-execution-page__summary-grid,
+  .jobs-execution-page__layout,
+  .jobs-execution-page__mini-grid,
+  .jobs-execution-page__recommend-grid,
+  .jobs-execution-page__booking-columns {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .jobs-execution-page__planner-actions {
+    grid-auto-flow: row;
+    justify-content: stretch;
+  }
+}
+
+@media (max-width: 760px) {
+  .jobs-execution-page__hero-grid,
+  .jobs-execution-page__summary-grid,
+  .jobs-execution-page__layout,
+  .jobs-execution-page__mini-grid,
+  .jobs-execution-page__recommend-grid,
+  .jobs-execution-page__booking-columns {
+    grid-template-columns: 1fr;
+  }
+
+  .jobs-execution-page__section-head,
+  .jobs-execution-page__entry-top,
+  .jobs-execution-page__detail-head,
+  .jobs-execution-page__planner-head,
+  .jobs-execution-page__planner-top {
+    flex-direction: column;
+  }
+
+  .jobs-execution-page__planner-actions {
+    grid-auto-flow: row;
+  }
+}

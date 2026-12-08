@@ -1,0 +1,169 @@
+{
+  "version": "1.0.0",
+  "memberId": "1",
+  "reaction": "worried",
+  "sourceSheet": "C:\\Users\\User\\OneDrive\\桌面\\AKB PRODUCER\\Phrase 2 - chatgpt\\assets\\v3\\avatars\\1\\production\\sheets\\member-1-worried-outfits-extracted-v1.png",
+  "registration": {
+    "canvas": [
+      384,
+      768
+    ],
+    "pivot": [
+      0.5,
+      0.94
+    ],
+    "fit": "contain"
+  },
+  "alphaPolicy": {
+    "corners": 0,
+    "normalizeOpaqueAtOrAbove": 250,
+    "clearAtOrBelow": 2
+  },
+  "sprites": [
+    {
+      "reaction": "worried",
+      "outfitId": "handshake_tv",
+      "pngPath": "assets\\v3\\avatars\\1\\production\\pilot\\worried\\member-1-worried-handshake_tv-v3.png",
+      "webpPath": "assets\\v3\\avatars\\1\\production\\pilot\\worried\\member-1-worried-handshake_tv-v3.webp",
+      "width": 384,
+      "height": 768,
+      "sourceComponent": {
+        "pixels": 103213,
+        "minX": 36,
+        "minY": 156,
+        "maxX": 285,
+        "maxY": 790,
+        "width": 250,
+        "height": 635
+      },
+      "alpha": {
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparentRatio": 0.5834452311197916,
+        "partialRatio": 0.008636474609375,
+        "opaqueRatio": 0.4079182942708333,
+        "maximum": 255
+      }
+    },
+    {
+      "reaction": "worried",
+      "outfitId": "training",
+      "pngPath": "assets\\v3\\avatars\\1\\production\\pilot\\worried\\member-1-worried-training-v3.png",
+      "webpPath": "assets\\v3\\avatars\\1\\production\\pilot\\worried\\member-1-worried-training-v3.webp",
+      "width": 384,
+      "height": 768,
+      "sourceComponent": {
+        "pixels": 97566,
+        "minX": 343,
+        "minY": 158,
+        "maxX": 578,
+        "maxY": 793,
+        "width": 236,
+        "height": 636
+      },
+      "alpha": {
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparentRatio": 0.6071506076388888,
+        "partialRatio": 0.008717854817708334,
+        "opaqueRatio": 0.3841315375434028,
+        "maximum": 255
+      }
+    },
+    {
+      "reaction": "worried",
+      "outfitId": "concert_music",
+      "pngPath": "assets\\v3\\avatars\\1\\production\\pilot\\worried\\member-1-worried-concert_music-v3.png",
+      "webpPath": "assets\\v3\\avatars\\1\\production\\pilot\\worried\\member-1-worried-concert_music-v3.webp",
+      "width": 384,
+      "height": 768,
+      "sourceComponent": {
+        "pixels": 117687,
+        "minX": 630,
+        "minY": 153,
+        "maxX": 899,
+        "maxY": 793,
+        "width": 270,
+        "height": 641
+      },
+      "alpha": {
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparentRatio": 0.534515380859375,
+        "partialRatio": 0.008195665147569444,
+        "opaqueRatio": 0.4572889539930556,
+        "maximum": 255
+      }
+    },
+    {
+      "reaction": "worried",
+      "outfitId": "theater",
+      "pngPath": "assets\\v3\\avatars\\1\\production\\pilot\\worried\\member-1-worried-theater-v3.png",
+      "webpPath": "assets\\v3\\avatars\\1\\production\\pilot\\worried\\member-1-worried-theater-v3.webp",
+      "width": 384,
+      "height": 768,
+      "sourceComponent": {
+        "pixels": 97077,
+        "minX": 951,
+        "minY": 159,
+        "maxX": 1186,
+        "maxY": 795,
+        "width": 236,
+        "height": 637
+      },
+      "alpha": {
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparentRatio": 0.6099378797743056,
+        "partialRatio": 0.008921305338541666,
+        "opaqueRatio": 0.3811408148871528,
+        "maximum": 255
+      }
+    },
+    {
+      "reaction": "worried",
+      "outfitId": "mv_other",
+      "pngPath": "assets\\v3\\avatars\\1\\production\\pilot\\worried\\member-1-worried-mv_other-v3.png",
+      "webpPath": "assets\\v3\\avatars\\1\\production\\pilot\\worried\\member-1-worried-mv_other-v3.webp",
+      "width": 384,
+      "height": 768,
+      "sourceComponent": {
+        "pixels": 94811,
+        "minX": 1247,
+        "minY": 160,
+        "maxX": 1482,
+        "maxY": 795,
+        "width": 236,
+        "height": 636
+      },
+      "alpha": {
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparentRatio": 0.6180386013454862,
+        "partialRatio": 0.009121365017361112,
+        "opaqueRatio": 0.3728400336371528,
+        "maximum": 255
+      }
+    }
+  ]
+}

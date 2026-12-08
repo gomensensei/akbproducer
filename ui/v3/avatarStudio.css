@@ -1,0 +1,17 @@
+.studio{max-width:1120px;margin:auto;padding:24px;color:#283c38;font-family:"Yu Gothic","Microsoft JhengHei",system-ui,sans-serif}
+.studio header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 18px}.studio h1{font-size:clamp(24px,4vw,38px);margin:0;letter-spacing:.04em}.studio a{color:#41675a}
+.studio-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(320px,1fr);gap:24px}
+.studio-stage{min-width:0;position:relative;display:grid;align-content:center;justify-items:center;border-radius:24px;background:linear-gradient(#fbf5e8 0 80%,#e4d5bd 80%);border:1px solid #bfb8a7;overflow:hidden}
+.studio-stage svg{display:block;width:100%;height:clamp(430px,64vh,650px)}.studio-caption{width:100%;padding:12px 20px 16px;display:flex;gap:14px;align-items:baseline}
+.studio-caption strong{font-size:22px}.studio-caption span{font-size:14px;color:#4b5550}
+.studio-controls{display:grid;gap:14px;align-content:start}.studio-controls fieldset{border:0;border-bottom:1px solid #c1d5cb;margin:0;padding:0 0 10px}
+.studio-controls legend,.studio-controls>label{font-size:15px;font-weight:700}.studio-controls legend{margin-bottom:6px;padding:0}
+.studio-controls select{display:block;width:100%;padding:8px;font:inherit;border:1px solid #8ba69b;border-radius:8px;background:white;color:inherit}.studio-controls button{font:inherit;color:inherit;cursor:pointer}
+.studio-controls fieldset button,.studio-controls>button{background:#fffaf0;border:1px solid #b7c6ba;border-radius:9px;padding:6px 11px;margin:2px 4px 3px 0;min-height:36px}
+.studio-controls button[aria-pressed=true]{background:#345e51;border-color:#345e51;color:white}
+.studio-wardrobe{max-height:13rem;overflow-y:auto;overscroll-behavior:contain;margin-top:8px;border-block:1px solid #cedad4}
+.studio-wardrobe section{padding-bottom:5px}.studio-wardrobe h2{background:#edf3ea;color:#345448;font-size:14px;font-weight:700;line-height:1.6;margin:0 0 4px;padding:3px 7px}
+.studio-controls output{display:block;font-size:14px;margin-top:6px}
+.studio-accessory{display:block;margin-top:7px;font-size:14px}.studio-controls input[type=range]{display:block;width:100%;accent-color:#345e51}.studio-controls>button{justify-self:start}
+@media(max-width:740px){.studio{padding:10px}.studio-grid{grid-template-columns:1fr;gap:14px}.studio-stage svg{height:clamp(280px,45svh,460px)}.studio header{margin-bottom:10px}.studio header a{font-size:12px}.studio-caption{padding:5px 12px 10px}}
+ .studio-show-label{display:block;margin-top:8px;font-weight:700;font-size:14px}.studio-show-label select{margin-top:3px}

@@ -1,0 +1,247 @@
+.single-project-studio-root,
+.single-project-studio-root * {
+  box-sizing: border-box;
+}
+
+.single-project-studio {
+  display: grid;
+  gap: 18px;
+}
+
+.single-project-studio__hero,
+.single-project-studio__brief,
+.single-project-studio__queue,
+.single-project-studio__selection,
+.single-project-studio__empty,
+.single-project-studio__project-card,
+.single-project-studio__readout-card,
+.single-project-studio__stat {
+  border-radius: 24px;
+  border: 1px solid rgba(23, 31, 45, 0.08);
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: 0 18px 38px rgba(23, 31, 45, 0.08);
+}
+
+.single-project-studio__hero,
+.single-project-studio__brief,
+.single-project-studio__queue,
+.single-project-studio__selection {
+  padding: 18px;
+}
+
+.single-project-studio__eyebrow,
+.single-project-studio__section-head p,
+.single-project-studio__field span,
+.single-project-studio__readout-card span,
+.single-project-studio__stat span,
+.single-project-studio__project-card p,
+.single-project-studio__message,
+.single-project-studio__empty p {
+  color: rgba(23, 31, 45, 0.68);
+  font: 500 0.88rem/1.55 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+.single-project-studio__hero h2,
+.single-project-studio__section-head h3,
+.single-project-studio__project-card h4,
+.single-project-studio__empty strong {
+  margin: 0;
+  color: #171f2d;
+}
+
+.single-project-studio__hero {
+  display: grid;
+  gap: 18px;
+}
+
+.single-project-studio__eyebrow {
+  display: inline-flex;
+  width: fit-content;
+  padding: 7px 11px;
+  border-radius: 999px;
+  background: rgba(211, 63, 113, 0.12);
+  font: 700 0.72rem/1 "IBM Plex Mono", Consolas, monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.single-project-studio__hero-grid,
+.single-project-studio__mini-grid,
+.single-project-studio__readout,
+.single-project-studio__field-grid {
+  display: grid;
+  gap: 12px;
+}
+
+.single-project-studio__hero-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.single-project-studio__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: 18px;
+}
+
+.single-project-studio__brief,
+.single-project-studio__rail {
+  min-width: 0;
+}
+
+.single-project-studio__rail {
+  display: grid;
+  gap: 18px;
+  align-content: start;
+}
+
+.single-project-studio__section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.single-project-studio__section-head p,
+.single-project-studio__project-card p,
+.single-project-studio__message,
+.single-project-studio__empty strong,
+.single-project-studio__empty p {
+  margin: 0;
+}
+
+.single-project-studio__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.single-project-studio__field-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-bottom: 18px;
+}
+
+.single-project-studio__field {
+  display: grid;
+  gap: 8px;
+}
+
+.single-project-studio__input,
+.single-project-studio__select,
+.single-project-studio__field input[type="range"] {
+  width: 100%;
+}
+
+.single-project-studio__input,
+.single-project-studio__select {
+  min-height: 44px;
+  border-radius: 16px;
+  border: 1px solid rgba(23, 31, 45, 0.12);
+  padding: 10px 12px;
+  background: rgba(250, 250, 252, 0.92);
+  font: 600 0.95rem/1.2 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+  color: #171f2d;
+}
+
+.single-project-studio__field input[type="range"] {
+  accent-color: #d33f71;
+}
+
+.single-project-studio__readout {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.single-project-studio__readout-card,
+.single-project-studio__stat {
+  padding: 14px;
+  display: grid;
+  gap: 6px;
+}
+
+.single-project-studio__readout-card strong,
+.single-project-studio__stat strong {
+  color: #171f2d;
+  font: 800 1rem/1.1 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+.single-project-studio__readout-card p {
+  margin: 0;
+  color: rgba(23, 31, 45, 0.66);
+  font: 500 0.82rem/1.45 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+.single-project-studio__queue-list {
+  display: grid;
+  gap: 12px;
+}
+
+.single-project-studio__project-card {
+  padding: 14px;
+}
+
+.single-project-studio__project-card.is-current {
+  background: linear-gradient(135deg, rgba(211, 63, 113, 0.12), rgba(255, 255, 255, 0.92));
+}
+
+.single-project-studio__project-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.single-project-studio__button {
+  appearance: none;
+  border: 0;
+  cursor: pointer;
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(23, 31, 45, 0.1);
+  color: #171f2d;
+  font: 700 0.84rem/1 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+.single-project-studio__button.is-accent {
+  color: #fff;
+  border-color: transparent;
+  background: linear-gradient(135deg, #d33f71, #7b5fd4);
+}
+
+.single-project-studio__message {
+  min-height: 20px;
+}
+
+.single-project-studio__empty {
+  padding: 20px;
+  display: grid;
+  gap: 8px;
+}
+
+@media (max-width: 1100px) {
+  .single-project-studio__layout,
+  .single-project-studio__hero-grid,
+  .single-project-studio__readout {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .single-project-studio__layout,
+  .single-project-studio__hero-grid,
+  .single-project-studio__field-grid,
+  .single-project-studio__readout {
+    grid-template-columns: 1fr;
+  }
+
+  .single-project-studio__section-head,
+  .single-project-studio__project-top {
+    flex-direction: column;
+  }
+
+  .single-project-studio__actions,
+  .single-project-studio__button {
+    width: 100%;
+  }
+}

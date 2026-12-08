@@ -1,0 +1,399 @@
+﻿.live-replay-panel-root,
+.live-replay-panel-root * {
+  box-sizing: border-box;
+}
+
+.live-replay-panel {
+  display: grid;
+  gap: 18px;
+}
+
+.live-replay-panel__hero,
+.live-replay-panel__toolbar,
+.live-replay-panel__rail,
+.live-replay-panel__detail,
+.live-replay-panel__event-card,
+.live-replay-panel__stat,
+.live-replay-panel__summary-card,
+.live-replay-panel__incident-card,
+.live-replay-panel__empty,
+.live-replay-panel__timeline-panel,
+.live-replay-panel__trace-step,
+.live-replay-panel__recommend-card,
+.live-replay-panel__booking-card,
+.live-replay-panel__button {
+  border-radius: 24px;
+  border: 1px solid rgba(23, 31, 45, 0.08);
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: 0 18px 38px rgba(23, 31, 45, 0.08);
+}
+
+.live-replay-panel__hero,
+.live-replay-panel__toolbar,
+.live-replay-panel__rail,
+.live-replay-panel__detail,
+.live-replay-panel__event-card,
+.live-replay-panel__summary-card,
+.live-replay-panel__stat,
+.live-replay-panel__incident-card,
+.live-replay-panel__empty,
+.live-replay-panel__timeline-panel,
+.live-replay-panel__recommend-card,
+.live-replay-panel__booking-card,
+.live-replay-panel__trace-step {
+  padding: 14px;
+}
+
+.live-replay-panel__hero h2,
+.live-replay-panel__section-head h3,
+.live-replay-panel__event-card h3,
+.live-replay-panel__detail-head h3,
+.live-replay-panel__incident-card h4,
+.live-replay-panel__empty strong,
+.live-replay-panel__timeline-panel h4,
+.live-replay-panel__planner-top strong {
+  margin: 0;
+  color: #171f2d;
+}
+
+.live-replay-panel__eyebrow,
+.live-replay-panel__hero p,
+.live-replay-panel__section-head p,
+.live-replay-panel__event-card p,
+.live-replay-panel__detail-head p,
+.live-replay-panel__stat span,
+.live-replay-panel__summary-card span,
+.live-replay-panel__incident-card p,
+.live-replay-panel__empty p,
+.live-replay-panel__planner-copy,
+.live-replay-panel__planner-top p,
+.live-replay-panel__field span,
+.live-replay-panel__trace-step p {
+  margin: 0;
+  color: rgba(23, 31, 45, 0.68);
+  font: 500 0.88rem/1.55 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+.live-replay-panel__eyebrow {
+  display: inline-flex;
+  width: fit-content;
+  padding: 7px 11px;
+  border-radius: 999px;
+  background: rgba(43, 154, 122, 0.12);
+  font: 700 0.72rem/1 "IBM Plex Mono", Consolas, monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.live-replay-panel__hero-grid,
+.live-replay-panel__mini-grid,
+.live-replay-panel__stat-grid,
+.live-replay-panel__summary-grid,
+.live-replay-panel__recommend-grid,
+.live-replay-panel__trace-list,
+.live-replay-panel__booking-columns,
+.live-replay-panel__booking-grid {
+  display: grid;
+  gap: 12px;
+}
+
+.live-replay-panel__hero-grid,
+.live-replay-panel__summary-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.live-replay-panel__mini-grid,
+.live-replay-panel__recommend-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.live-replay-panel__recommend-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.live-replay-panel__booking-columns {
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+}
+
+.live-replay-panel__layout {
+  display: grid;
+  grid-template-columns: 340px minmax(0, 1fr);
+  gap: 18px;
+}
+
+.live-replay-panel__event-list,
+.live-replay-panel__incident-stack,
+.live-replay-panel__pill-row,
+.live-replay-panel__timeline-strip,
+.live-replay-panel__diff-grid,
+.live-replay-panel__chip-row,
+.live-replay-panel__planner-actions,
+.live-replay-panel__detail-shell,
+.live-replay-panel__recommend-card {
+  display: grid;
+  gap: 12px;
+}
+
+.live-replay-panel__booking-column {
+  display: grid;
+  gap: 12px;
+}
+
+.live-replay-panel__toolbar {
+  display: grid;
+  gap: 14px;
+}
+
+.live-replay-panel__field {
+  display: grid;
+  gap: 8px;
+  max-width: 240px;
+}
+
+.live-replay-panel__select {
+  min-height: 44px;
+  padding: 10px 12px;
+  border-radius: 16px;
+  border: 1px solid rgba(23, 31, 45, 0.12);
+  background: rgba(250, 250, 252, 0.94);
+  color: #171f2d;
+  font: 600 0.94rem/1.2 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+.live-replay-panel__event-card {
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+}
+
+.live-replay-panel__event-card.is-active {
+  background: linear-gradient(135deg, rgba(43, 154, 122, 0.12), rgba(255, 255, 255, 0.94));
+}
+
+.live-replay-panel__event-top,
+.live-replay-panel__detail-head,
+.live-replay-panel__incident-head,
+.live-replay-panel__section-head,
+.live-replay-panel__timeline-top,
+.live-replay-panel__diff-row,
+.live-replay-panel__planner-head,
+.live-replay-panel__planner-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.live-replay-panel__badge,
+.live-replay-panel__pill,
+.live-replay-panel__chip {
+  display: inline-flex;
+  width: fit-content;
+  padding: 7px 10px;
+  border-radius: 999px;
+  background: rgba(23, 31, 45, 0.08);
+  color: #171f2d;
+  font: 700 0.72rem/1 "IBM Plex Mono", Consolas, monospace;
+  text-transform: uppercase;
+}
+
+.live-replay-panel__badge.is-upcoming,
+.live-replay-panel__badge.is-current {
+  background: rgba(43, 154, 122, 0.14);
+}
+
+.live-replay-panel__badge.is-settled,
+.live-replay-panel__badge.is-forecast {
+  background: rgba(123, 95, 212, 0.14);
+}
+
+.live-replay-panel__badge.is-legendary,
+.live-replay-panel__pill {
+  background: rgba(191, 148, 64, 0.16);
+}
+
+.live-replay-panel__stat strong,
+.live-replay-panel__summary-card strong,
+.live-replay-panel__trace-step strong,
+.live-replay-panel__timeline-top strong,
+.live-replay-panel__diff-row strong {
+  color: #171f2d;
+  font: 800 0.98rem/1.1 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+.live-replay-panel__stat-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.live-replay-panel__summary-grid--detail {
+  margin-bottom: 6px;
+}
+
+.live-replay-panel__planner-actions {
+  grid-auto-flow: column;
+  grid-auto-columns: max-content;
+  justify-content: end;
+}
+
+.live-replay-panel__timeline-panel--planner {
+  background: linear-gradient(135deg, rgba(43, 154, 122, 0.08), rgba(255, 255, 255, 0.96));
+}
+
+.live-replay-panel__timeline-panel--booking {
+  background: linear-gradient(135deg, rgba(232, 242, 255, 0.72), rgba(255, 255, 255, 0.98));
+}
+
+.live-replay-panel__timeline-panel--scene {
+  background: linear-gradient(135deg, rgba(255, 245, 250, 0.88), rgba(244, 249, 255, 0.96));
+}
+
+.live-replay-panel__recommend-card.is-current {
+  background: linear-gradient(135deg, rgba(43, 154, 122, 0.1), rgba(255, 255, 255, 0.96));
+}
+
+.live-replay-panel__recommend-card.is-forecast {
+  background: linear-gradient(135deg, rgba(123, 95, 212, 0.1), rgba(255, 255, 255, 0.96));
+}
+
+.live-replay-panel__booking-card {
+  display: grid;
+  gap: 12px;
+  background: rgba(255, 255, 255, 0.88);
+}
+
+.live-replay-panel__booking-card.is-risk {
+  background: linear-gradient(135deg, rgba(211, 63, 113, 0.08), rgba(255, 255, 255, 0.96));
+}
+
+.live-replay-panel__booking-card.is-center {
+  border-color: rgba(191, 148, 64, 0.4);
+  box-shadow: 0 18px 38px rgba(191, 148, 64, 0.12);
+}
+
+.live-replay-panel__button {
+  min-height: 42px;
+  padding: 10px 14px;
+  cursor: pointer;
+  color: #171f2d;
+  font: 700 0.82rem/1 "IBM Plex Mono", Consolas, monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  background: linear-gradient(135deg, rgba(43, 154, 122, 0.14), rgba(255, 255, 255, 0.96));
+}
+
+.live-replay-panel__button[data-tone="secondary"] {
+  background: linear-gradient(135deg, rgba(123, 95, 212, 0.12), rgba(255, 255, 255, 0.96));
+}
+
+.live-replay-panel__incident-card.is-positive,
+.live-replay-panel__timeline-step.is-positive,
+.live-replay-panel__diff-row.is-positive,
+.live-replay-panel__trace-step.is-positive {
+  background: rgba(43, 154, 122, 0.08);
+}
+
+.live-replay-panel__incident-card.is-negative,
+.live-replay-panel__timeline-step.is-negative,
+.live-replay-panel__diff-row.is-negative,
+.live-replay-panel__trace-step.is-negative {
+  background: rgba(211, 63, 113, 0.08);
+}
+
+.live-replay-panel__timeline-step,
+.live-replay-panel__diff-row,
+.live-replay-panel__chip,
+.live-replay-panel__trace-step {
+  border-radius: 18px;
+  border: 1px solid rgba(23, 31, 45, 0.08);
+  background: rgba(248, 249, 252, 0.86);
+}
+
+.live-replay-panel__timeline-step {
+  display: grid;
+  gap: 8px;
+}
+
+.live-replay-panel__timeline-top span,
+.live-replay-panel__timeline-step p,
+.live-replay-panel__diff-row span,
+.live-replay-panel__chip {
+  color: rgba(23, 31, 45, 0.68);
+  font: 600 0.82rem/1.45 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+.live-replay-panel__timeline-bar,
+.live-replay-panel__diff-bar {
+  position: relative;
+  overflow: hidden;
+  min-height: 10px;
+  border-radius: 999px;
+  background: rgba(23, 31, 45, 0.08);
+}
+
+.live-replay-panel__timeline-bar span,
+.live-replay-panel__diff-bar span {
+  display: block;
+  min-height: 10px;
+  border-radius: inherit;
+  background: linear-gradient(90deg, rgba(191, 148, 64, 0.95), rgba(43, 154, 122, 0.85));
+}
+
+.live-replay-panel__diff-row {
+  align-items: center;
+}
+
+.live-replay-panel__diff-row > span:first-child {
+  min-width: 96px;
+}
+
+.live-replay-panel__diff-bar {
+  flex: 1 1 auto;
+}
+
+.live-replay-panel__chip-row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 1080px) {
+  .live-replay-panel__layout,
+  .live-replay-panel__hero-grid,
+  .live-replay-panel__stat-grid,
+  .live-replay-panel__summary-grid,
+  .live-replay-panel__recommend-grid,
+  .live-replay-panel__booking-columns {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .live-replay-panel__planner-actions {
+    grid-auto-flow: row;
+    justify-content: stretch;
+  }
+}
+
+@media (max-width: 760px) {
+  .live-replay-panel__layout,
+  .live-replay-panel__hero-grid,
+  .live-replay-panel__stat-grid,
+  .live-replay-panel__summary-grid,
+  .live-replay-panel__recommend-grid,
+  .live-replay-panel__mini-grid,
+  .live-replay-panel__booking-columns {
+    grid-template-columns: 1fr;
+  }
+
+  .live-replay-panel__event-top,
+  .live-replay-panel__detail-head,
+  .live-replay-panel__incident-head,
+  .live-replay-panel__section-head,
+  .live-replay-panel__timeline-top,
+  .live-replay-panel__diff-row,
+  .live-replay-panel__planner-head,
+  .live-replay-panel__planner-top {
+    flex-direction: column;
+  }
+
+  .live-replay-panel__planner-actions {
+    grid-auto-flow: row;
+  }
+}

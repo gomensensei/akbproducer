@@ -1,0 +1,21 @@
+# Runtime/build outputs and local diagnostics
+node_modules/
+output/
+artifact/
+handoff/
+__*.txt
+*.log
+ui-final*.png
+ui-all-pages-last.png
+ui-refactor-*.png
+weekly-story-mobile-preview.png
+browser-smoke.html
+browser-smoke.mjs
+v3-avatar-preview.html
+theater-props.html
+legacy.html
+
+CODEX_HANDOFF.md
+__tmp_server.mjs
+campaign_pdf_extract.txt
+server-4173.*

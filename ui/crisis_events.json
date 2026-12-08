@@ -1,0 +1,955 @@
+{
+  "version": "1.0.0",
+  "namespace": "akb_crisis_events",
+  "description": "20 Hardcore Crisis and Miracle Events for AKB48 Manager",
+  "events": [
+    {
+      "id": "CRS_STG_001",
+      "category": "Theater",
+      "sender": "排練助理",
+      "title": "排練室留低嗰格",
+      "description": "下場有位已排演出嘅成員狀態欠佳。排練助理攤開走位紙：「如果佢要休息，呢個交叉要點行？」今日先試缺位版本，再由場務確認當日安排。",
+      "triggerConditions": {
+        "type": "live_understudy_needed"
+      },
+      "options": [
+        {
+          "id": "opt_1",
+          "label": "約已排成員試一次縮短路線",
+          "cost": 0,
+          "outcomes": [
+            {
+              "chance": 0.3,
+              "check": {
+                "attribute": "adaptability",
+                "threshold": 15
+              },
+              "resultText": "行到交叉，佢舉手叫停：「我由入面行，隔籬嗰個就唔使背住我退。」錄低再睇，兩個人都多返一步。",
+              "effects": {
+                "confidence": 3,
+                "chemistry": 2
+              }
+            },
+            {
+              "chance": 0.7,
+              "resultText": "兩個人都習慣等同一隻手。一停低，佢細聲問：「可唔可以由轉身之前再嚟？」排練用多咗一節。",
+              "effects": {
+                "confidence": -2,
+                "morale": -1
+              }
+            }
+          ]
+        },
+        {
+          "id": "opt_2",
+          "label": "先留空該位，場務重畫走線",
+          "costPoints": {
+            "type": "planning",
+            "value": 2
+          },
+          "outcomes": [
+            {
+              "chance": 1.0,
+              "resultText": "場務圈起嗰格，將要讓開嘅兩段逐一對清。排練簿夾住新圖，交更嗰個都知道邊度改過。",
+              "effects": {
+                "chemistry": 1
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CRS_STG_002",
+      "category": "Theater",
+      "sender": "舞台監督",
+      "title": "白線甩咗一角",
+      "description": "綵排收燈後，兩個人指住相鄰嘅膠紙，都話嗰點係自己頭先停低嘅位置。下一節走台前要對清楚。",
+      "triggerConditions": {
+        "type": "random_live_hazard",
+        "weight": 5
+      },
+      "options": [
+        {
+          "id": "opt_1",
+          "label": "著工作燈，兩邊慢行一次",
+          "cost": 0,
+          "outcomes": [
+            {
+              "chance": 0.4,
+              "check": {
+                "attribute": "teamwork",
+                "threshold": 16
+              },
+              "resultText": "兩個人對住舞台相先發現，一個數台口條線，一個數後面嗰條。今次佢哋一齊指住同一點先行。",
+              "effects": {
+                "chemistry": 3,
+                "confidence": 1
+              }
+            },
+            {
+              "chance": 0.6,
+              "resultText": "兩次停低都爭半步。舞監叫大家休息，拎返上次張圖逐格核對。",
+              "effects": {
+                "morale": -1
+              }
+            }
+          ]
+        },
+        {
+          "id": "opt_2",
+          "label": "請場務對昨晚嘅走台錄影，重新貼位",
+          "cost": 0,
+          "outcomes": [
+            {
+              "chance": 1,
+              "resultText": "場務停喺兩個人各自轉身嗰一格。原來大家講緊前後兩個拍子。膠紙貼返好，兩個人各行一次先收工。",
+              "effects": {
+                "chemistry": 1
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CRS_STG_003",
+      "category": "Theater",
+      "sender": "音響部",
+      "title": "耳筒入面少咗一句",
+      "description": "過咪嗰陣，接收台間中收唔到主唱嗰支咪。音響師停低條伴奏，請成員試清楚邊句開始冇聲。",
+      "triggerConditions": {
+        "type": "equipment_failure"
+      },
+      "options": [
+        {
+          "id": "opt_1",
+          "label": "用已接好嘅另一支咪試副歌",
+          "cost": 0,
+          "outcomes": [
+            {
+              "chance": 0.25,
+              "check": {
+                "attribute": "vocal",
+                "threshold": 17
+              },
+              "resultText": "換咪之後，佢順口唱埋副歌尾句。隔籬個和音接咗落去，音響師笑住撳低錄音：「呢段留畀你哋聽。」",
+              "effects": {
+                "confidence": 3,
+                "chemistry": 1
+              }
+            },
+            {
+              "chance": 0.75,
+              "resultText": "再試都係斷斷續續。佢望住音響師，等對方點頭先放低支咪，等咗一陣都未等到。",
+              "effects": {
+                "confidence": -1
+              }
+            }
+          ]
+        },
+        {
+          "id": "opt_2",
+          "label": "預留時間檢查接收台",
+          "cost": 0,
+          "outcomes": [
+            {
+              "chance": 1.0,
+              "resultText": "收音穩定返，台本上嘅預備時間少咗一截。到下一組上台試咪，音響師先飲到第一啖水。",
+              "effects": {
+                "liveQuality": -1
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CRS_SGL_004",
+      "category": "Single",
+      "sender": "唱片製作組",
+      "title": "第二版歌詞",
+      "description": "主唱錄緊歌，製作組送到一頁修訂稿。佢將兩張紙疊埋：「舊嗰句我識得點唞氣。新嗰句，可唔可以俾我先讀一次？」",
+      "triggerConditions": {
+        "type": "single_recording_phase"
+      },
+      "options": [
+        {
+          "id": "opt_1",
+          "label": "用餘下錄音時間先試一段",
+          "cost": 0,
+          "outcomes": [
+            {
+              "chance": 0.35,
+              "check": {
+                "attribute": "pressure",
+                "threshold": 16
+              },
+              "resultText": "佢讀嗰陣自己停咗一下。監製冇催，重播畀佢聽。原來嗰一下靜，啱啱好夠聽清下一個字。",
+              "effects": {
+                "singleQuality": 3,
+                "confidence": 2
+              }
+            },
+            {
+              "chance": 0.65,
+              "resultText": "唱到第三次，舊詞又走咗出嚟。佢擰開水樽：「我知錯邊度。可唔可以唔好次次由頭嚟？」",
+              "effects": {
+                "singleQuality": -2,
+                "hiddenFatigue": 3
+              }
+            }
+          ]
+        },
+        {
+          "id": "opt_2",
+          "label": "訂多一節錄音室",
+          "cost": 50000,
+          "outcomes": [
+            {
+              "chance": 1.0,
+              "resultText": "多出嚟嗰節，佢用頭幾分鐘鉛筆圈好換氣位。再開咪，第一句終於似佢平時講嘢把聲。",
+              "effects": {
+                "loyalty": 2
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CRS_STG_005",
+      "category": "Theater",
+      "sender": "音樂總監",
+      "title": "散場播邊一版",
+      "description": "剪一條遊戲企劃嘅宣傳短片，音樂部交咗兩個試聽版。同一句開場，一版留住現場掌聲，一版加咗電子鼓。",
+      "triggerConditions": {
+        "type": "random_planning"
+      },
+      "options": [
+        {
+          "id": "opt_1",
+          "label": "試電子鼓版",
+          "cost": 0,
+          "outcomes": [
+            {
+              "chance": 0.5,
+              "resultText": "有人留言問鼓聲點整，亦有人專登去舊片搵返掌聲嗰版。剪接師將兩條連結擺埋一齊。",
+              "effects": {
+                "newFansSize": 2,
+                "trending": 1
+              }
+            },
+            {
+              "chance": 0.5,
+              "resultText": "試播嗰陣，鼓點蓋住第一句介紹。剪接師戴返耳筒：「佢個名都未聽清，再執過先。」",
+              "effects": {
+                "fanTrust": -1
+              }
+            }
+          ]
+        },
+        {
+          "id": "opt_2",
+          "label": "留住現場收音",
+          "cost": 0,
+          "outcomes": [
+            {
+              "chance": 1.0,
+              "resultText": "片尾收到一句留言：「第一下拍快咗嗰個，好似係我。」剪接師冇剪走嗰拍。",
+              "effects": {
+                "veteranTrust": 2
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CRS_BKS_006",
+      "category": "Backstage",
+      "sender": "後台管理員",
+      "title": "未有人攞嗰盒飯",
+      "description": "遲收工嗰組返到休息室，熱飯已經派晒。有個後輩揭開自己嗰盒又閂返：「佢哋係咪以為我哋食咗？」",
+      "triggerConditions": {
+        "type": "generation_gap_high"
+      },
+      "options": [
+        {
+          "id": "opt_1",
+          "label": "補訂熱飯，兩更分開留",
+          "cost": 10000,
+          "outcomes": [
+            {
+              "chance": 1.0,
+              "resultText": "送到嗰陣大家已經換完衫。有人將筷子擺喺最後嗰盒面，寫低仲未收工嗰個人嘅名。",
+              "effects": {
+                "morale": 2,
+                "chemistry": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "opt_2",
+          "label": "照領餐表派，遲更另約時間",
+          "cost": 0,
+          "outcomes": [
+            {
+              "chance": 1.0,
+              "resultText": "名單對得齊。後輩應咗聲好，將原本想同大家一齊食嗰盒飯帶咗上車。",
+              "effects": {
+                "professionalism": 1
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CRS_BKS_007",
+      "category": "Backstage",
+      "sender": "總務部",
+      "title": "風口嗰張凳",
+      "description": "啱啱跳完嗰組想吹風，等錄歌嗰兩位已經披住褸。遙控器擺喺兩張凳中間，暫時冇人伸手。",
+      "triggerConditions": {
+        "type": "random_backstage"
+      },
+      "options": [
+        {
+          "id": "opt_1",
+          "label": "借座扇畀啱啱落堂嗰組",
+          "cost": 3000,
+          "outcomes": [
+            {
+              "chance": 1.0,
+              "resultText": "「吹呢邊得喇。」有人將風扇轉半個圈，順手推咗張避風嘅凳畀等錄歌嗰個。",
+              "effects": {
+                "chemistry": 5
+              }
+            }
+          ]
+        },
+        {
+          "id": "opt_2",
+          "label": "統一室溫，之後再睇",
+          "cost": 0,
+          "outcomes": [
+            {
+              "chance": 1.0,
+              "resultText": "大家將就住用。下一節休息，有人寧願攞住樽水企喺走廊。",
+              "effects": {
+                "boardTrust": 2,
+                "liveQuality": -5,
+                "morale": -2
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CRS_BKS_008",
+      "category": "Backstage",
+      "sender": "化妝組",
+      "title": "鏡前兩張預約紙",
+      "description": "兩張化妝時間表都寫住同一面鏡。新人已經拆開咗髮夾，另一位成員拎住風筒，一時唔知插喺邊。",
+      "triggerConditions": {
+        "type": "veteran_neglected"
+      },
+      "options": [
+        {
+          "id": "opt_1",
+          "label": "照較早嗰張預約，幫另一位挪時間",
+          "cost": 0,
+          "outcomes": [
+            {
+              "chance": 1.0,
+              "resultText": "原本預約嗰位趕得切埋位。新人執返啲髮夾，臨走問：「下次邊張表先算？」",
+              "effects": {
+                "chemistry": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "opt_2",
+          "label": "租多個梳化位",
+          "cost": 20000,
+          "outcomes": [
+            {
+              "chance": 1.0,
+              "resultText": "新鏡第一次亮燈，兩個人坐低先發現面前有兩個插頭。今朝終於唔使輪流吹頭。",
+              "effects": {
+                "morale": 5
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CRS_BKS_009",
+      "category": "Backstage",
+      "sender": "經理人",
+      "title": "生日嗰日嘅收工時間",
+      "description": "經理人對行程時，見到成員生日嗰日要返工。「屋企問我幾點食飯。」佢望住通告，個答覆仲未打完。",
+      "triggerConditions": {
+        "type": "member_birthday_working"
+      },
+      "options": [
+        {
+          "id": "opt_1",
+          "label": "預留收工前嘅空檔幫佢慶生",
+          "cost": 5000,
+          "outcomes": [
+            {
+              "chance": 1.0,
+              "resultText": "蠟燭吹熄咗，佢先拎起電話：「媽，留細碗湯我吖。我呢邊都有一班人陪我食咗少少。」",
+              "effects": {
+                "loyalty": 3,
+                "morale": 4
+              }
+            }
+          ]
+        },
+        {
+          "id": "opt_2",
+          "label": "照原定行程，先畀佢覆屋企",
+          "cost": 0,
+          "outcomes": [
+            {
+              "chance": 1.0,
+              "resultText": "佢打咗「唔使等我」。收工揭開手機，屋企傳嚟一張相，枱上仲留住一隻碗。",
+              "effects": {
+                "morale": -2
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CRS_BKS_010",
+      "category": "Backstage",
+      "sender": "夜更場務",
+      "title": "熄燈後嗰下白光",
+      "description": "夜更交更簿寫住，鎖門之後塊鏡又閃咗一下。上次留低練習嗰個人話：「我知可能係反光，但我真係嚇親。」",
+      "triggerConditions": {
+        "type": "random_flavor"
+      },
+      "options": [
+        {
+          "id": "opt_1",
+          "label": "請場地人員夜間巡查",
+          "cost": 15000,
+          "outcomes": [
+            {
+              "chance": 1.0,
+              "resultText": "夜更同事陪佢行咗一次收工路線，留咗聯絡方法喺門口。佢今日肯留低練埋最後嗰段。",
+              "effects": {
+                "morale": 10,
+                "reputation": -2
+              }
+            }
+          ]
+        },
+        {
+          "id": "opt_2",
+          "label": "按交更時間返去睇一次",
+          "cost": 0,
+          "outcomes": [
+            {
+              "chance": 0.5,
+              "check": {
+                "attribute": "manManagement",
+                "threshold": 12
+              },
+              "resultText": "送貨車轉彎，車頭燈掠過塊鏡。兩個人一齊見到，反而笑到要扶住道門。",
+              "effects": {
+                "boardTrust": 5,
+                "chemistry": 5
+              }
+            },
+            {
+              "chance": 0.5,
+              "resultText": "今次一路等都冇光。場務寫低時間，留返下一更接住睇。",
+              "effects": {
+                "hiddenFatigue": 5,
+                "trainingEfficiency": -10
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CRS_FAN_011",
+      "category": "Fanbase",
+      "sender": "活動接待",
+      "title": "兩張唔同名嘅券",
+      "description": "同一個歌迷有兩張唔同成員嘅電子券。佢問完職員點排，細聲同朋友講：「我驚畀人問，做咩睇埋另一個。」",
+      "triggerConditions": {
+        "type": "handshake_high_dd_ratio"
+      },
+      "options": [
+        {
+          "id": "opt_1",
+          "label": "貼清楚各列部次，歡迎依券參加",
+          "costPoints": {
+            "type": "marketing",
+            "value": 1
+          },
+          "outcomes": [
+            {
+              "chance": 1.0,
+              "resultText": "散場時佢返嚟多謝接待：「其實兩邊我都有嘢想講，頭先終於講晒。」",
+              "effects": {
+                "ddRetention": 10,
+                "walletIndex": 5,
+                "fanTrust": 2
+              }
+            }
+          ]
+        },
+        {
+          "id": "opt_2",
+          "label": "集中宣傳一位成員嘅個人周邊",
+          "cost": 0,
+          "outcomes": [
+            {
+              "chance": 1.0,
+              "resultText": "有人買到想要嗰張相。另一個人匆匆熄咗手機：「算啦，我唔想貼張相仲要解釋我去過邊列。」",
+              "effects": {
+                "merchPower": 30,
+                "ddSize": -15,
+                "fanTrust": -5
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CRS_FAN_012",
+      "category": "Fanbase",
+      "sender": "歌迷來信組",
+      "title": "「係咪我買得太少」",
+      "description": "有封信提到一位未入今張表題曲選拔嘅成員。「我聽到個名單之後，第一樣做嘅係數返自己買咗幾多張。」寫到呢度，封信就停咗。",
+      "triggerConditions": {
+        "type": "senbatsu_drop_popular"
+      },
+      "options": [
+        {
+          "id": "opt_1",
+          "label": "邀請成員自願寫一段公開回信",
+          "cost": 0,
+          "outcomes": [
+            {
+              "chance": 0.6,
+              "check": {
+                "attribute": "talk",
+                "threshold": 15
+              },
+              "resultText": "佢寫咗半頁，最後只留兩句：「你上次話放工趕過嚟，我記得。下次食咗飯先嚟都得。」",
+              "effects": {
+                "kamiOshiRetention": 3,
+                "morale": 2
+              }
+            },
+            {
+              "chance": 0.4,
+              "resultText": "佢對住頭一句寫咗好耐。「可唔可以過兩日先交？我自己都仲喺度消化。」",
+              "effects": {
+                "morale": -2
+              }
+            }
+          ]
+        },
+        {
+          "id": "opt_2",
+          "label": "今週先收信，俾成員時間",
+          "cost": 0,
+          "outcomes": [
+            {
+              "chance": 1.0,
+              "resultText": "信收好咗，有人隔幾日再問收唔收到。收件人未有準備覆，經理人代為確認收到。",
+              "effects": {
+                "goodwill": -1
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CRS_FAN_013",
+      "category": "Fanbase",
+      "sender": "握手會接待",
+      "title": "記得件衫，差個名",
+      "description": "一個歌迷完成本人確認，輪到佢嗰陣問成員：「仲記唔記得我？」佢認得對方袋上嗰個扭蛋，個名一時上唔到口。",
+      "triggerConditions": {
+        "type": "handshake_event"
+      },
+      "options": [
+        {
+          "id": "opt_1",
+          "label": "用記得嘅小事開口",
+          "cost": 0,
+          "outcomes": [
+            {
+              "chance": 0.5,
+              "check": {
+                "attribute": "fan_service",
+                "threshold": 14
+              },
+              "resultText": "「你上次話扭咗五次先中。」對方隻手本來捏實個吊飾，聽到呢句，攤開隻手畀佢睇。",
+              "effects": {
+                "fame": 1,
+                "fanTrust": 1
+              }
+            },
+            {
+              "chance": 0.5,
+              "resultText": "佢記錯咗個吊飾。對方話「呢個係我妹嗰個」，兩個人啱啱對返先聽到職員提時間。",
+              "effects": {
+                "morale": -1
+              }
+            }
+          ]
+        },
+        {
+          "id": "opt_2",
+          "label": "請對方講多次點稱呼",
+          "cost": 0,
+          "outcomes": [
+            {
+              "chance": 1.0,
+              "resultText": "佢請對方再講一次個名。對方細聲重複咗，時間到，兩個人只趕得切互相點頭。",
+              "effects": {
+                "goodwill": -1
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CRS_FAN_014",
+      "category": "Fanbase",
+      "sender": "握手會接待",
+      "title": "部次牌翻過去之前",
+      "description": "繁忙列等候嘅人愈企愈密。有個第一次嚟嘅歌迷見隔籬列短，攞住自己張券問：「我係咪行錯咗？」",
+      "triggerConditions": {
+        "type": "handshake_extreme_gap"
+      },
+      "options": [
+        {
+          "id": "opt_1",
+          "label": "增派引導，按成員同部次分段入列",
+          "cost": 80000,
+          "outcomes": [
+            {
+              "chance": 1.0,
+              "resultText": "職員睇清票面，帶佢去返自己嗰列嘅等候區。通道騰空咗，後面嘅人終於望到塊部次牌。",
+              "effects": {
+                "stamina": 3
+              }
+            }
+          ]
+        },
+        {
+          "id": "opt_2",
+          "label": "維持原來人手",
+          "cost": 0,
+          "outcomes": [
+            {
+              "chance": 1.0,
+              "resultText": "前面一停，後面又以為要行。接待忙住逐個核對，成員等到空檔先問：「可唔可以俾我飲啖水？」",
+              "effects": {
+                "fanTrust": -2,
+                "hiddenFatigue": 2
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CRS_FAN_015",
+      "category": "Fanbase",
+      "sender": "商品部",
+      "title": "第一批紀念套裝",
+      "description": "商品部收到一張大額團購查詢，問可唔可以包起第一批紀念套裝。客服望住另一邊未開賣嘅散客頁，等製作人覆。",
+      "triggerConditions": {
+        "type": "random_whale"
+      },
+      "options": [
+        {
+          "id": "opt_1",
+          "label": "接團購，另行公告剩餘數量",
+          "cost": 0,
+          "outcomes": [
+            {
+              "chance": 1.0,
+              "resultText": "貨箱好快執好。客服嗰邊多咗封信：「我較咗鬧鐘等開賣，撳入去已經冇咗。」",
+              "effects": {
+                "funds": 1000000,
+                "newFansSize": -2
+              }
+            }
+          ]
+        },
+        {
+          "id": "opt_2",
+          "label": "保留散客份額，分批出貨",
+          "cost": 0,
+          "outcomes": [
+            {
+              "chance": 1.0,
+              "resultText": "團購縮細咗。第一批寄出後，有個買一套嘅客覆：「原來真係買得到，唔該。」",
+              "effects": {
+                "funds": 200000,
+                "fanTrust": 2
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CRS_IND_016",
+      "category": "Industry",
+      "sender": "公關部",
+      "title": "只剩半句嘅截圖",
+      "description": "節目預告截短咗一段回答，有人將半句說話當成完整意思轉載。公關手上有已公開嘅完整訪問，先同成員對清原意。",
+      "triggerConditions": {
+        "type": "fake_scandal"
+      },
+      "options": [
+        {
+          "id": "opt_1",
+          "label": "經本人確認，附原片回應",
+          "cost": 0,
+          "outcomes": [
+            {
+              "chance": 0.7,
+              "check": {
+                "attribute": "planning",
+                "threshold": 12
+              },
+              "resultText": "佢自己揀咗條片嘅起點：「由問嗰句開始播啦，唔使幫我加形容詞。」有人睇完，返去改咗原本嗰個帖。",
+              "effects": {
+                "goodwill": 3,
+                "fanTrust": 2
+              }
+            },
+            {
+              "chance": 0.3,
+              "resultText": "回應第一句又畀人單獨截走。佢收起電話，請公關先同節目組講。",
+              "effects": {
+                "reputation": -2
+              }
+            }
+          ]
+        },
+        {
+          "id": "opt_2",
+          "label": "聯絡節目方補回上文",
+          "cost": 0,
+          "outcomes": [
+            {
+              "chance": 1.0,
+              "resultText": "節目方喺預告下面加返原訪問。當晚經理人收到佢一句：「睇到喇，今晚我熄通知先。」",
+              "effects": {
+                "goodwill": 1
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CRS_IND_017",
+      "category": "Industry",
+      "sender": "外務經理",
+      "title": "通告尾多咗一個環節",
+      "description": "外務對稿時，製作方想加一段動作示範。成員話：「我未試過呢個動作，鏡頭會影到邊度？」經理人先停低對稿，等對方解釋。",
+      "triggerConditions": {
+        "type": "job_injury_hazard"
+      },
+      "options": [
+        {
+          "id": "opt_1",
+          "label": "謝絕額外示範，按原先通告錄製",
+          "cost": 0,
+          "outcomes": [
+            {
+              "chance": 1.0,
+              "resultText": "製作方收返嗰頁流程。收工佢先講：「頭先我問鏡頭，係唔知點開口話我未準備好。」",
+              "effects": {
+                "loyalty": 3
+              }
+            }
+          ]
+        },
+        {
+          "id": "opt_2",
+          "label": "提出坐低示範手勢，先畀本人試鏡頭",
+          "cost": 0,
+          "outcomes": [
+            {
+              "chance": 1.0,
+              "resultText": "對方答應先試畫面。佢睇完回放，指住其中一格：「呢段可以用，頭先猶豫嗰下我想再嚟。」",
+              "effects": {
+                "confidence": 2,
+                "mediaHeat": 1
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CRS_BRD_018",
+      "category": "Board",
+      "sender": "單曲影像製作組",
+      "title": "副歌前嗰個特寫",
+      "description": "MV 分鏡會議有人提議，副歌前切一個研究生嘅練習鏡頭。選拔同 C 位已經有草案，今次要決定嘅係值唔值得另外拍呢段。",
+      "triggerConditions": {
+        "type": "single_production_whim"
+      },
+      "options": [
+        {
+          "id": "opt_1",
+          "label": "加拍練習段落，等剪接時比較",
+          "cost": 500000,
+          "outcomes": [
+            {
+              "chance": 0.2,
+              "resultText": "試剪將佢行歪再行返啱嗰步留低。試映完，有人特登問：「嗰兩步係邊個跳㗎？」",
+              "effects": {
+                "singleQuality": 3,
+                "mediaHeat": 2
+              }
+            },
+            {
+              "chance": 0.8,
+              "resultText": "兩條線剪埋，首歌入副歌反而斷咗。剪接師將補拍鏡頭收起，留作製作花絮。",
+              "effects": {
+                "singleQuality": -1
+              }
+            }
+          ]
+        },
+        {
+          "id": "opt_2",
+          "label": "保留原分鏡",
+          "cost": 0,
+          "outcomes": [
+            {
+              "chance": 1.0,
+              "resultText": "鏡頭由前排行到 C 位面前先停低。負責分鏡嗰個有啲可惜，但終於有足夠時間排清楚嗰幾步。",
+              "effects": {
+                "boardTrust": -1,
+                "loyalty": 2
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CRS_BRD_019",
+      "category": "Board",
+      "sender": "商品部",
+      "title": "道別嗰頁想放咩",
+      "description": "商品部試做一份生涯紀念冊樣本。有人問要唔要等到成員自己想公開下一步先出。依家可以估印量，日期嗰格仍然空住。",
+      "triggerConditions": {
+        "type": "top_member_graduation"
+      },
+      "options": [
+        {
+          "id": "opt_1",
+          "label": "接受書店預訂意向，印精裝版",
+          "cost": 0,
+          "outcomes": [
+            {
+              "chance": 1.0,
+              "resultText": "首批收到一批訂單。亦有歌迷問可唔可以只買普通版：「我想留住佢啲字，唔一定要個盒。」",
+              "effects": {
+                "funds": 500000,
+                "fanTrust": -2
+              }
+            }
+          ]
+        },
+        {
+          "id": "opt_2",
+          "label": "先做細本樣書，請成員揀相",
+          "cost": 0,
+          "outcomes": [
+            {
+              "chance": 1.0,
+              "resultText": "佢從一疊台上相入面抽咗張散焦嘅：「呢張可唔可以留？隔籬嗰個係我第一次返工識嘅朋友。」",
+              "effects": {
+                "goodwill": 3,
+                "boardTrust": -1
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CRS_BRD_020",
+      "category": "Board",
+      "sender": "財務部",
+      "title": "一堂排練值幾多",
+      "description": "財務要壓低下季外聘預算，問可唔可以減少資深成員負責嘅練習分享。張表有工時同支出，冇位記邊個第一次學識接拍。",
+      "triggerConditions": {
+        "type": "veteran_low_popularity"
+      },
+      "options": [
+        {
+          "id": "opt_1",
+          "label": "減少下季分享堂數，另找時段交流",
+          "cost": 0,
+          "outcomes": [
+            {
+              "chance": 1.0,
+              "resultText": "堂表少咗一格。收工有個後輩揸住本簿追到門口：「下次見你，可唔可以幫我睇埋呢句？」",
+              "effects": {
+                "overhead": -15000,
+                "veteranMorale": -2
+              }
+            }
+          ]
+        },
+        {
+          "id": "opt_2",
+          "label": "保留堂數，記錄一次練習過程",
+          "cost": 0,
+          "outcomes": [
+            {
+              "chance": 0.25,
+              "resultText": "剪接將佢教人點入拍嗰段留長咗。睇過嘅人開始問：「原來一直喺後面數拍嗰個係佢？」",
+              "effects": {
+                "fame": 3,
+                "trainingEfficiency": 2
+              }
+            },
+            {
+              "chance": 0.75,
+              "resultText": "片段未引起太多注意。下一次練習照開，財務請你下季再交一次成本估算。",
+              "effects": {
+                "boardTrust": -2,
+                "funds": -100000
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

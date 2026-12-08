@@ -1,0 +1,222 @@
+.medical-center-root,
+.medical-center-root * {
+  box-sizing: border-box;
+}
+
+.medical-center {
+  display: grid;
+  gap: 18px;
+}
+
+.medical-center__hero,
+.medical-center__toolbar,
+.medical-center__summary,
+.medical-center__member-card,
+.medical-center__stat,
+.medical-center__summary-card,
+.medical-center__meta,
+.medical-center__empty {
+  border-radius: 24px;
+  border: 1px solid rgba(18, 32, 46, 0.08);
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: 0 18px 38px rgba(18, 32, 46, 0.08);
+}
+
+.medical-center__hero,
+.medical-center__toolbar,
+.medical-center__summary,
+.medical-center__member-card,
+.medical-center__empty {
+  padding: 18px;
+}
+
+.medical-center__eyebrow,
+.medical-center__hero p,
+.medical-center__field span,
+.medical-center__note,
+.medical-center__member-card p,
+.medical-center__stat span,
+.medical-center__summary-card span,
+.medical-center__summary-card p,
+.medical-center__meta span,
+.medical-center__empty p,
+.medical-center__score span {
+  margin: 0;
+  color: rgba(18, 32, 46, 0.68);
+  font: 500 0.88rem/1.55 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+.medical-center__hero h2,
+.medical-center__member-card h3,
+.medical-center__summary-card strong,
+.medical-center__meta strong,
+.medical-center__stat strong,
+.medical-center__score strong,
+.medical-center__empty strong {
+  margin: 0;
+  color: #12202e;
+}
+
+.medical-center__eyebrow {
+  display: inline-flex;
+  width: fit-content;
+  padding: 7px 11px;
+  border-radius: 999px;
+  background: rgba(20, 138, 115, 0.14);
+  font: 700 0.72rem/1 "IBM Plex Mono", Consolas, monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.medical-center__hero-grid,
+.medical-center__toolbar-grid,
+.medical-center__summary-grid,
+.medical-center__cards,
+.medical-center__mini-grid,
+.medical-center__detail-grid {
+  display: grid;
+  gap: 12px;
+}
+
+.medical-center__hero-grid,
+.medical-center__mini-grid,
+.medical-center__detail-grid,
+.medical-center__summary-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.medical-center__toolbar {
+  display: grid;
+  gap: 14px;
+}
+
+.medical-center__toolbar-grid {
+  grid-template-columns: 1.2fr 240px;
+}
+
+.medical-center__field {
+  display: grid;
+  gap: 8px;
+}
+
+.medical-center__input,
+.medical-center__select {
+  min-height: 44px;
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 16px;
+  border: 1px solid rgba(18, 32, 46, 0.12);
+  background: rgba(249, 251, 252, 0.94);
+  color: #12202e;
+  font: 600 0.94rem/1.2 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+.medical-center__actions,
+.medical-center__actions-row,
+.medical-center__pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.medical-center__button {
+  appearance: none;
+  border: 0;
+  cursor: pointer;
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(18, 32, 46, 0.1);
+  color: #12202e;
+  font: 700 0.84rem/1 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+.medical-center__button[data-tone="secondary"] {
+  background: rgba(20, 138, 115, 0.08);
+}
+
+.medical-center__button[data-tone="reject"] {
+  background: rgba(179, 53, 68, 0.08);
+}
+
+.medical-center__cards {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.medical-center__member-card {
+  display: grid;
+  gap: 14px;
+}
+
+.medical-center__member-card.is-critical {
+  background: linear-gradient(135deg, rgba(179, 53, 68, 0.12), rgba(255, 255, 255, 0.94));
+}
+
+.medical-center__member-card.is-high {
+  background: linear-gradient(135deg, rgba(223, 151, 43, 0.12), rgba(255, 255, 255, 0.94));
+}
+
+.medical-center__member-top,
+.medical-center__score {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.medical-center__pill {
+  display: inline-flex;
+  width: fit-content;
+  padding: 7px 10px;
+  border-radius: 999px;
+  background: rgba(18, 32, 46, 0.08);
+  color: #12202e;
+  font: 700 0.72rem/1 "IBM Plex Mono", Consolas, monospace;
+}
+
+.medical-center__stat,
+.medical-center__summary-card,
+.medical-center__meta {
+  padding: 12px;
+}
+
+.medical-center__member-card h3,
+.medical-center__summary-card strong,
+.medical-center__meta strong,
+.medical-center__score strong,
+.medical-center__stat strong {
+  font: 800 1rem/1.1 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+.medical-center__copy {
+  margin: 0;
+}
+
+@media (max-width: 1080px) {
+  .medical-center__toolbar-grid,
+  .medical-center__cards,
+  .medical-center__summary-grid,
+  .medical-center__mini-grid,
+  .medical-center__detail-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .medical-center__hero-grid,
+  .medical-center__toolbar-grid,
+  .medical-center__summary-grid,
+  .medical-center__cards,
+  .medical-center__mini-grid,
+  .medical-center__detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .medical-center__member-top,
+  .medical-center__score,
+  .medical-center__actions,
+  .medical-center__actions-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

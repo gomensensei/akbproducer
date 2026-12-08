@@ -1,0 +1,454 @@
+.staff-management-root {
+  width: 100%;
+}
+
+.staff-management {
+  display: grid;
+  gap: 1rem;
+  color: #f6f0e8;
+}
+
+.staff-management__hero,
+.staff-management__toolbar,
+.staff-management__summary,
+.staff-management__panel {
+  border: 1px solid rgba(255, 234, 207, 0.14);
+  background:
+    linear-gradient(180deg, rgba(42, 26, 28, 0.92), rgba(18, 18, 24, 0.92)),
+    radial-gradient(circle at top right, rgba(255, 182, 80, 0.18), transparent 48%);
+}
+
+.staff-management__hero {
+  display: grid;
+  gap: 1rem;
+  padding: 1.25rem;
+}
+
+.staff-management__eyebrow {
+  display: inline-flex;
+  margin-bottom: 0.45rem;
+  font-size: 0.74rem;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--nook-green-dark, #4a9e82);
+}
+
+.staff-management__hero h2,
+.staff-management__section-head h3,
+.staff-management__detail-head h4 {
+  margin: 0;
+  font-family: "Segoe UI", "PingFang HK", sans-serif;
+  font-weight: 700;
+}
+
+.staff-management__hero p,
+.staff-management__section-head p,
+.staff-management__detail-copy,
+.staff-management__summary-card p,
+.staff-management__coverage-card p,
+.staff-management__alert p,
+.staff-management__empty p {
+  margin: 0;
+  color: rgba(255, 243, 228, 0.76);
+  line-height: 1.5;
+}
+
+.staff-management__hero-grid,
+.staff-management__summary-grid,
+.staff-management__coverage,
+.staff-management__detail-grid {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+}
+
+.staff-management__stat,
+.staff-management__summary-card,
+.staff-management__coverage-card,
+.staff-management__mini-stat {
+  display: grid;
+  gap: 0.28rem;
+  padding: 0.8rem 0.9rem;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 228, 194, 0.08);
+}
+
+.staff-management__stat span,
+.staff-management__summary-card span,
+.staff-management__coverage-card span,
+.staff-management__mini-stat span {
+  font-size: 0.78rem;
+  color: rgba(255, 232, 206, 0.72);
+}
+
+.staff-management__stat strong,
+.staff-management__summary-card strong,
+.staff-management__coverage-card strong,
+.staff-management__mini-stat strong {
+  font-size: 1rem;
+  color: #fff8ef;
+}
+
+.staff-management__toolbar,
+.staff-management__summary,
+.staff-management__panel {
+  padding: 1rem;
+  border-radius: 24px;
+}
+
+.staff-management__toolbar-grid {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: minmax(0, 1.6fr) minmax(220px, 0.9fr);
+}
+
+.staff-management__field {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.staff-management__field span {
+  font-size: 0.82rem;
+  color: rgba(255, 234, 207, 0.74);
+}
+
+.staff-management__input,
+.staff-management__select {
+  width: 100%;
+  border: 1px solid rgba(255, 224, 190, 0.12);
+  border-radius: 14px;
+  padding: 0.8rem 0.9rem;
+  background: rgba(13, 12, 18, 0.72);
+  color: #fff8ef;
+}
+
+.staff-management__note {
+  margin: 0.85rem 0 0;
+  font-size: 0.92rem;
+  color: #ffd79e;
+}
+
+.staff-management__alerts {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 0.9rem;
+}
+
+.staff-management__alert {
+  padding: 0.9rem 1rem;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 231, 194, 0.08);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.staff-management__alert.is-warning {
+  background: rgba(184, 114, 42, 0.14);
+  border-color: rgba(255, 188, 100, 0.22);
+}
+
+.staff-management__alert.is-danger {
+  background: rgba(179, 58, 58, 0.18);
+  border-color: rgba(255, 124, 124, 0.26);
+}
+
+.staff-management__alert strong,
+.staff-management__empty strong {
+  display: block;
+  margin-bottom: 0.25rem;
+  color: #fff8ef;
+}
+
+.staff-management__layout {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: minmax(0, 1.35fr) minmax(320px, 1fr) minmax(0, 1.35fr);
+}
+
+.staff-management__panel {
+  display: grid;
+  gap: 0.9rem;
+  align-content: start;
+}
+
+.staff-management__panel--detail {
+  position: sticky;
+  top: 1rem;
+}
+
+.staff-management__section-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.staff-management__stack {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.staff-management__card,
+.staff-management__detail-card {
+  display: grid;
+  gap: 0.75rem;
+  padding: 0.95rem;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 224, 190, 0.08);
+}
+
+.staff-management__card.is-selected,
+.staff-management__detail-card--candidate {
+  border-color: rgba(255, 202, 127, 0.28);
+  box-shadow: 0 0 0 1px rgba(255, 193, 94, 0.12) inset;
+}
+
+.staff-management__card.is-locked {
+  opacity: 0.78;
+}
+
+.staff-management__card-top,
+.staff-management__detail-head,
+.staff-management__split-row,
+.staff-management__actions,
+.staff-management__chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.staff-management__card-top,
+.staff-management__detail-head {
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.staff-management__card-top h4,
+.staff-management__detail-head h4 {
+  margin: 0;
+  color: #fff8ef;
+}
+
+.staff-management__card-top p,
+.staff-management__detail-head p {
+  margin: 0.18rem 0 0;
+  color: rgba(255, 243, 228, 0.74);
+}
+
+.staff-management__badge,
+.staff-management__chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.28rem 0.62rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  background: rgba(255, 205, 139, 0.14);
+  color: #ffdcae;
+}
+
+.staff-management__chip {
+  border: 1px solid rgba(255, 205, 139, 0.12);
+}
+
+.staff-management__detail-list {
+  margin: 0;
+  padding-left: 1.1rem;
+  color: rgba(255, 243, 228, 0.8);
+}
+
+.staff-management__detail-list li + li {
+  margin-top: 0.32rem;
+}
+
+.staff-management__button {
+  border: 1px solid rgba(255, 221, 182, 0.16);
+  border-radius: 12px;
+  padding: 0.68rem 0.88rem;
+  background: rgba(255, 255, 255, 0.05);
+  color: #fff8ef;
+  cursor: pointer;
+}
+
+.staff-management__button:hover:not(:disabled) {
+  background: rgba(255, 214, 157, 0.12);
+}
+
+.staff-management__button:disabled {
+  opacity: 0.48;
+  cursor: not-allowed;
+}
+
+.staff-management__button.is-accent {
+  background: linear-gradient(135deg, rgba(255, 180, 77, 0.28), rgba(255, 129, 71, 0.22));
+  border-color: rgba(255, 193, 94, 0.3);
+}
+
+.staff-management__button.is-danger {
+  background: rgba(168, 56, 56, 0.18);
+  border-color: rgba(255, 126, 126, 0.22);
+}
+
+.staff-management__empty {
+  padding: 1rem;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px dashed rgba(255, 221, 182, 0.12);
+}
+
+@media (max-width: 1180px) {
+  .staff-management__layout {
+    grid-template-columns: 1fr;
+  }
+
+  .staff-management__panel--detail {
+    position: static;
+  }
+}
+
+@media (max-width: 780px) {
+  .staff-management__toolbar-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .staff-management__hero,
+  .staff-management__toolbar,
+  .staff-management__summary,
+  .staff-management__panel {
+    padding: 0.9rem;
+  }
+}
+
+/* Cozy light baseline. The old staff screen used a dark operations skin; keep it
+   in the same rounded office language as the rest of Phrase 2. */
+.staff-management,
+.staff-management * {
+  box-sizing: border-box;
+  min-width: 0;
+  letter-spacing: 0;
+  text-transform: none;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+.staff-management {
+  color: var(--text-brown, #6b5b4b);
+  font-family: var(--font-cozy, "M PLUS Rounded 1c", "Zen Maru Gothic", "PingFang HK", sans-serif);
+}
+
+.staff-management__hero,
+.staff-management__toolbar,
+.staff-management__summary,
+.staff-management__panel,
+.staff-management__stat,
+.staff-management__summary-card,
+.staff-management__coverage-card,
+.staff-management__mini-stat,
+.staff-management__card,
+.staff-management__detail-card,
+.staff-management__alert,
+.staff-management__empty {
+  color: var(--text-brown, #6b5b4b);
+  border: 3px solid var(--border-wood, #d4c4b7);
+  background:
+    radial-gradient(circle at 96% 16%, rgba(103, 194, 163, 0.14) 0 12px, transparent 13px),
+    linear-gradient(135deg, rgba(255, 253, 247, 0.99), rgba(255, 250, 240, 0.97));
+  box-shadow: 0 5px 0 rgba(168, 132, 100, 0.2);
+}
+
+.staff-management__hero,
+.staff-management__toolbar,
+.staff-management__summary,
+.staff-management__panel {
+  border-radius: 24px;
+}
+
+.staff-management__eyebrow,
+.staff-management__stat span,
+.staff-management__summary-card span,
+.staff-management__coverage-card span,
+.staff-management__mini-stat span,
+.staff-management__field span,
+.staff-management__badge,
+.staff-management__chip {
+  color: var(--nook-green-dark, #4a9e82);
+  font-family: var(--font-cozy, "M PLUS Rounded 1c", "Zen Maru Gothic", "PingFang HK", sans-serif);
+  font-weight: 900;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.staff-management__hero h2,
+.staff-management__section-head h3,
+.staff-management__detail-head h4,
+.staff-management__card-top h4,
+.staff-management__detail-head h4,
+.staff-management__stat strong,
+.staff-management__summary-card strong,
+.staff-management__coverage-card strong,
+.staff-management__mini-stat strong,
+.staff-management__alert strong,
+.staff-management__empty strong {
+  color: var(--text-brown, #6b5b4b);
+  font-family: var(--font-cozy, "M PLUS Rounded 1c", "Zen Maru Gothic", "PingFang HK", sans-serif);
+  font-weight: 900;
+}
+
+.staff-management__hero p,
+.staff-management__section-head p,
+.staff-management__detail-copy,
+.staff-management__summary-card p,
+.staff-management__coverage-card p,
+.staff-management__alert p,
+.staff-management__empty p,
+.staff-management__card-top p,
+.staff-management__detail-head p,
+.staff-management__detail-list,
+.staff-management__note {
+  color: var(--text-soft, #9d8c7c);
+  font-family: var(--font-cozy, "M PLUS Rounded 1c", "Zen Maru Gothic", "PingFang HK", sans-serif);
+  font-weight: 760;
+  line-height: 1.56;
+}
+
+.staff-management__input,
+.staff-management__select {
+  color: var(--text-brown, #6b5b4b);
+  background: #fffaf0;
+  border: 3px solid var(--border-wood, #d4c4b7);
+  border-radius: 18px;
+  font-family: var(--font-cozy, "M PLUS Rounded 1c", "Zen Maru Gothic", "PingFang HK", sans-serif);
+  font-weight: 800;
+}
+
+.staff-management__badge,
+.staff-management__chip {
+  min-height: 1.8rem;
+  border: 2px solid rgba(103, 194, 163, 0.38);
+  border-radius: 999px;
+  background: rgba(232, 245, 233, 0.92);
+}
+
+.staff-management__button {
+  color: var(--text-brown, #6b5b4b);
+  border: 3px solid var(--border-wood, #d4c4b7);
+  border-radius: 18px;
+  background: var(--panel-paper, #fbf4e8);
+  box-shadow: 0 4px 0 rgba(188, 168, 150, 0.3);
+  font-family: var(--font-cozy, "M PLUS Rounded 1c", "Zen Maru Gothic", "PingFang HK", sans-serif);
+  font-weight: 900;
+}
+
+.staff-management__button.is-accent {
+  color: #fffdf7;
+  background: var(--nook-green, #67c2a3);
+  border-color: var(--nook-green, #67c2a3);
+  box-shadow: 0 5px 0 var(--nook-green-dark, #4a9e82);
+}
+
+.staff-management__button.is-danger {
+  color: #8b2d36;
+  background: rgba(248, 168, 168, 0.2);
+  border-color: rgba(248, 168, 168, 0.72);
+}

@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-HK">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eee9df">
+  <link rel="icon" href="data:,">
+  <title>場景圖庫 · AKB Producer</title>
+  <style>
+    * {box-sizing:border-box}
+    body {margin:0;background:#f3eee5;color:#372b2b;font:16px/1.45 "Microsoft JhengHei",sans-serif}
+    main,header {width:min(1200px,94%);margin:auto}
+    header {display:flex;align-items:end;justify-content:space-between;flex-wrap:wrap;padding:32px 0 18px;gap:10px;border-bottom:1px solid #cbbfb4}
+    h1 {font-size:clamp(1.65rem,4vw,2.7rem);margin:0;letter-spacing:.04em}
+    header nav {display:flex;gap:18px}
+    header a {font-size:.9rem;color:#743f48;text-underline-offset:.22em}
+    form {display:flex;align-items:center;flex-wrap:wrap;padding:16px 0;gap:12px 22px}
+    form output {margin-inline-start:auto}
+    fieldset {display:flex;gap:4px;margin:0;padding:3px;border:1px solid #b7a99e;border-radius:6px}
+    fieldset label {position:relative;cursor:pointer}
+    fieldset input {position:absolute;opacity:0;width:1px;height:1px}
+    fieldset span {display:block;padding:7px 12px;border-radius:4px}
+    fieldset input:checked + span {background:#743f48;color:#fffaf1}
+    fieldset input:focus-visible + span {outline:3px solid #321c59;outline-offset:2px}
+    label, output {font-size:.88rem}
+    select {margin-left:8px;font:inherit;color:inherit;border:1px solid #b7a99e;border-radius:4px;background:#fffaf1;padding:6px 20px 6px 8px}
+    ul {list-style:none;padding:0 0 40px;margin:0;display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,282px),1fr))}
+    li {border:1px solid #d8cec0;background:#fffaf2;border-radius:5px;overflow:hidden}
+    li a {display:block;text-decoration:none;color:inherit} .frame {aspect-ratio:16/10;background:#e7e0d4}
+    .frame img {display:block;width:100%;height:100%;object-fit:contain}
+    .caption {padding:12px;display:flex;gap:11px;align-items:baseline}
+    .id {font:600 .78rem/1.4 monospace;color:#86545b}
+    h2 {font-size:1.02rem;line-height:1.35;margin:0 0 3px} small {font-size:.79rem;color:#6d605b;overflow-wrap:anywhere}
+    li:focus-within,li:hover {border-color:#92585c} :focus-visible {outline:3px solid #995566;outline-offset:-3px}
+    [hidden] {display:none!important}
+  </style>
+</head>
+<body>
+  <header><h1>場景圖庫</h1><nav aria-label="相關頁面"><a href="../story-art/index.html">故事美術圖庫</a><a href="style-check.jpg">畫風對照</a><a href="../../theater-props.html">劇場道具室</a></nav></header>
+  <main>
+    <form hidden>
+      <fieldset aria-label="插畫版本">
+        <label><input type="radio" name="version" value="original" aria-controls="scenes" checked><span>原版插畫</span></label>
+        <label><input type="radio" name="version" value="staging" aria-controls="scenes"><span>角色用背景</span></label>
+      </fieldset>
+      <label>場景類別<select name="category" aria-controls="scenes"><option value="">全部</option><option>訓練</option><option>公演</option><option>MV 拍攝</option><option>宣傳</option><option>媒體</option><option>劇場後台</option><option>劇場前台</option><option>劇場舞台</option></select></label>
+      <output aria-live="polite">36 張</output>
+    </form>
+    <p id="empty" hidden>這個類別暫無角色用背景。</p>
+    <ul id="scenes">
+    <li data-category="訓練" data-staging><a href="flat/01-rehearsal-rest.png"><div class="frame"><img src="thumbs/01-rehearsal-rest.webp" loading="eager" alt="排練後的小休"></div><div class="caption"><span class="id">01</span><div><h2>排練後的小休</h2><small>exhausted members.png</small></div></div></a></li>
+    <li data-category="訓練" data-staging><a href="flat/02-choreography-review.png"><div class="frame"><img src="thumbs/02-choreography-review.webp" loading="eager" alt="編舞回看"></div><div class="caption"><span class="id">02</span><div><h2>編舞回看</h2><small>choreographer1.png</small></div></div></a></li>
+    <li data-category="公演"><a href="flat/03-theater-mc.png"><div class="frame"><img src="thumbs/03-theater-mc.webp" loading="eager" alt="公演 MC 時間"></div><div class="caption"><span class="id">03</span><div><h2>公演 MC 時間</h2><small>MC 時間.jpg</small></div></div></a></li>
+    <li data-category="MV 拍攝" data-staging><a href="flat/04-mv-location-wide.png"><div class="frame"><img src="thumbs/04-mv-location-wide.webp" loading="eager" alt="櫻花外景・全景"></div><div class="caption"><span class="id">04</span><div><h2>櫻花外景・全景</h2><small>MV攝影1.png</small></div></div></a></li>
+    <li data-category="MV 拍攝"><a href="flat/05-mv-location-close.png"><div class="frame"><img src="thumbs/05-mv-location-close.webp" loading="eager" alt="櫻花外景・近鏡"></div><div class="caption"><span class="id">05</span><div><h2>櫻花外景・近鏡</h2><small>MV攝影2.png</small></div></div></a></li>
+    <li data-category="MV 拍攝" data-staging><a href="flat/06-mv-classroom-set.png"><div class="frame"><img src="thumbs/06-mv-classroom-set.webp" loading="eager" alt="課室拍攝現場"></div><div class="caption"><span class="id">06</span><div><h2>課室拍攝現場</h2><small>MV攝影3.png</small></div></div></a></li>
+    <li data-category="宣傳"><a href="flat/07-exhibition-wall.png"><div class="frame"><img src="thumbs/07-exhibition-wall.webp" loading="lazy" alt="展覽相片牆"></div><div class="caption"><span class="id">07</span><div><h2>展覽相片牆</h2><small>popularity visuals.webp</small></div></div></a></li>
+    <li data-category="宣傳" data-staging><a href="flat/08-producer-meeting.png"><div class="frame"><img src="thumbs/08-producer-meeting.webp" loading="lazy" alt="製作人會議室"></div><div class="caption"><span class="id">08</span><div><h2>製作人會議室</h2><small>producer meeting room.png</small></div></div></a></li>
+    <li data-category="宣傳"><a href="flat/09-event-queue.png"><div class="frame"><img src="thumbs/09-event-queue.webp" loading="lazy" alt="活動入場人龍"></div><div class="caption"><span class="id">09</span><div><h2>活動入場人龍</h2><small>queue event.jfif</small></div></div></a></li>
+    <li data-category="宣傳"><a href="flat/10-release-week.png"><div class="frame"><img src="thumbs/10-release-week.webp" loading="lazy" alt="發售週唱片店"></div><div class="caption"><span class="id">10</span><div><h2>發售週唱片店</h2><small>release week scene.png</small></div></div></a></li>
+    <li data-category="公演"><a href="flat/11-senbatsu-close.png"><div class="frame"><img src="thumbs/11-senbatsu-close.webp" loading="lazy" alt="選拔發表・近鏡"></div><div class="caption"><span class="id">11</span><div><h2>選拔發表・近鏡</h2><small>senbatsu announcement 1.png</small></div></div></a></li>
+    <li data-category="公演" data-staging><a href="flat/12-senbatsu-wide.png"><div class="frame"><img src="thumbs/12-senbatsu-wide.webp" loading="lazy" alt="選拔發表・全景"></div><div class="caption"><span class="id">12</span><div><h2>選拔發表・全景</h2><small>senbatsu announcement 2.png</small></div></div></a></li>
+    <li data-category="媒體"><a href="flat/13-livestream-venue.png"><div class="frame"><img src="thumbs/13-livestream-venue.webp" loading="lazy" alt="直播虛擬會場"></div><div class="caption"><span class="id">13</span><div><h2>直播虛擬會場</h2><small>showroom UI.png</small></div></div></a></li>
+    <li data-category="媒體" data-staging><a href="flat/14-livestream-host.png"><div class="frame"><img src="thumbs/14-livestream-host.webp" loading="lazy" alt="成員直播"></div><div class="caption"><span class="id">14</span><div><h2>成員直播</h2><small>showroom.jfif</small></div></div></a></li>
+    <li data-category="訓練" data-staging><a href="flat/15-rehearsal-stretch.png"><div class="frame"><img src="thumbs/15-rehearsal-stretch.webp" loading="lazy" alt="熱身拉筋"></div><div class="caption"><span class="id">15</span><div><h2>熱身拉筋</h2><small>stretching.png</small></div></div></a></li>
+    <li data-category="媒體" data-staging><a href="flat/16-official-social.png"><div class="frame"><img src="thumbs/16-official-social.webp" loading="lazy" alt="官方社交帳戶公告"></div><div class="caption"><span class="id">16</span><div><h2>官方社交帳戶公告</h2><small>X UI + 官方公告account.png</small></div></div></a></li>
+    <li data-category="媒體" data-staging><a href="flat/17-entertainment-feature.png"><div class="frame"><img src="thumbs/17-entertainment-feature.webp" loading="lazy" alt="娛樂新聞・雙人專訪"></div><div class="caption"><span class="id">17</span><div><h2>娛樂新聞・雙人專訪</h2><small>Yahoo JP entertainment.png</small></div></div></a></li>
+    <li data-category="公演" data-staging><a href="flat/18-theater-penlights.png"><div class="frame"><img src="thumbs/18-theater-penlights.webp" loading="lazy" alt="應援燈下的公演"></div><div class="caption"><span class="id">18</span><div><h2>應援燈下的公演</h2><small>公演中 見penlight.jpg</small></div></div></a></li>
+    <li data-category="媒體" data-staging><a href="flat/19-variety-news-gallery.png"><div class="frame"><img src="thumbs/19-variety-news-gallery.webp" loading="lazy" alt="娛樂新聞・節目圖集"></div><div class="caption"><span class="id">19</span><div><h2>娛樂新聞・節目圖集</h2><small>日本娛樂新聞1.png</small></div></div></a></li>
+    <li data-category="劇場後台" data-staging><a href="flat/20-dressing-room-a.png"><div class="frame"><img src="thumbs/20-dressing-room-a.webp" loading="lazy" alt="更衣室 A・化妝鏡"></div><div class="caption"><span class="id">20</span><div><h2>更衣室 A・化妝鏡</h2><small>後台更衣室 (角度A).png</small></div></div></a></li>
+    <li data-category="劇場後台" data-staging><a href="flat/21-dressing-room-b.png"><div class="frame"><img src="thumbs/21-dressing-room-b.webp" loading="lazy" alt="更衣室 B・中央走廊"></div><div class="caption"><span class="id">21</span><div><h2>更衣室 B・中央走廊</h2><small>後台更衣室 (角度B).png</small></div></div></a></li>
+    <li data-category="劇場前台"><a href="flat/22-akihabara-exterior.png"><div class="frame"><img src="thumbs/22-akihabara-exterior.webp" loading="lazy" alt="秋葉原劇場外觀"></div><div class="caption"><span class="id">22</span><div><h2>秋葉原劇場外觀</h2><small>秋葉原.jfif</small></div></div></a></li>
+    <li data-category="訓練"><a href="flat/23-kuranoo-megaphone.png"><div class="frame"><img src="thumbs/23-kuranoo-megaphone.webp" loading="lazy" alt="倉野尾・打氣"></div><div class="caption"><span class="id">23</span><div><h2>倉野尾・打氣</h2><small>倉野尾in訓練場1.png</small></div></div></a></li>
+    <li data-category="訓練"><a href="flat/24-kuranoo-whistle.png"><div class="frame"><img src="thumbs/24-kuranoo-whistle.webp" loading="lazy" alt="倉野尾・吹哨"></div><div class="caption"><span class="id">24</span><div><h2>倉野尾・吹哨</h2><small>倉野尾in訓練場2.png</small></div></div></a></li>
+    <li data-category="MV 拍攝"><a href="flat/25-mv-classroom-performance.png"><div class="frame"><img src="thumbs/25-mv-classroom-performance.webp" loading="lazy" alt="校園風 MV 正片"></div><div class="caption"><span class="id">25</span><div><h2>校園風 MV 正片</h2><small>校園風 MV.png</small></div></div></a></li>
+    <li data-category="訓練" data-staging><a href="flat/26-rehearsal-formation.png"><div class="frame"><img src="thumbs/26-rehearsal-formation.webp" loading="lazy" alt="訓練場・隊形排練"></div><div class="caption"><span class="id">26</span><div><h2>訓練場・隊形排練</h2><small>訓練場.png</small></div></div></a></li>
+    <li data-category="劇場後台" data-staging><a href="flat/27-backstage-doors.png"><div class="frame"><img src="thumbs/27-backstage-doors.webp" loading="lazy" alt="候場・舞台門"></div><div class="caption"><span class="id">27</span><div><h2>候場・舞台門</h2><small>劇場 backstage 參考圖1.png</small></div></div></a></li>
+    <li data-category="劇場後台"><a href="flat/28-backstage-touchup.png"><div class="frame"><img src="thumbs/28-backstage-touchup.webp" loading="lazy" alt="候場・上台前補妝"></div><div class="caption"><span class="id">28</span><div><h2>候場・上台前補妝</h2><small>劇場 backstage 參考圖2.png</small></div></div></a></li>
+    <li data-category="劇場前台"><a href="flat/29-theater-lobby-portal.png"><div class="frame"><img src="thumbs/29-theater-lobby-portal.webp" loading="lazy" alt="大堂粉紅色入口"></div><div class="caption"><span class="id">29</span><div><h2>大堂粉紅色入口</h2><small>劇場大堂入口.jpg</small></div></div></a></li>
+    <li data-category="劇場前台" data-staging><a href="flat/30-theater-lobby-marquee.png"><div class="frame"><img src="thumbs/30-theater-lobby-marquee.webp" loading="lazy" alt="大堂紅幕燈牌"></div><div class="caption"><span class="id">30</span><div><h2>大堂紅幕燈牌</h2><small>劇場大堂前.jpg</small></div></div></a></li>
+    <li data-category="劇場前台" data-staging><a href="flat/31-theater-floor-inlay.png"><div class="frame"><img src="thumbs/31-theater-floor-inlay.webp" loading="lazy" alt="大堂地板・48 鑲嵌"></div><div class="caption"><span class="id">31</span><div><h2>大堂地板・48 鑲嵌</h2><small>劇場地板.jpg</small></div></div></a></li>
+    <li data-category="劇場前台"><a href="flat/32-auditorium-entrance.png"><div class="frame"><img src="thumbs/32-auditorium-entrance.webp" loading="lazy" alt="觀眾席入口"></div><div class="caption"><span class="id">32</span><div><h2>觀眾席入口</h2><small>劇場座席門口.jpg</small></div></div></a></li>
+    <li data-category="劇場舞台"><a href="flat/33-theater-ceiling-lights.png"><div class="frame"><img src="thumbs/33-theater-ceiling-lights.webp" loading="lazy" alt="舞台天花燈陣"></div><div class="caption"><span class="id">33</span><div><h2>舞台天花燈陣</h2><small>劇場舞台-天光照明燈.png</small></div></div></a></li>
+    <li data-category="劇場舞台"><a href="flat/34-theater-stage-left.png"><div class="frame"><img src="thumbs/34-theater-stage-left.webp" loading="lazy" alt="舞台左側"></div><div class="caption"><span class="id">34</span><div><h2>舞台左側</h2><small>劇場舞台左邊.png</small></div></div></a></li>
+    <li data-category="劇場舞台" data-staging><a href="flat/35-theater-spotlight.png"><div class="frame"><img src="thumbs/35-theater-spotlight.webp" loading="lazy" alt="舞台正面・聚光燈"></div><div class="caption"><span class="id">35</span><div><h2>舞台正面・聚光燈</h2><small>劇場舞台正面 spotlight.png</small></div></div></a></li>
+    <li data-category="劇場舞台" data-staging><a href="flat/36-theater-standing-area.png"><div class="frame"><img src="thumbs/36-theater-standing-area.webp" loading="lazy" alt="觀眾站席視角"></div><div class="caption"><span class="id">36</span><div><h2>觀眾站席視角</h2><small>劇場舞台-觀眾站席.png</small></div></div></a></li>
+    </ul>
+  </main>
+  <script>
+    const form = document.querySelector('form');
+    const cards = Array.from(document.querySelectorAll('#scenes li'), card => ({
+      card,
+      link: card.querySelector('a'),
+      image: card.querySelector('img'),
+      filename: card.querySelector('a').getAttribute('href').slice('flat/'.length),
+    }));
+    function update() {
+      const staging = form.elements.version.value === 'staging';
+      const category = form.elements.category.value;
+      let visible = 0;
+      for (const {card, link, image, filename} of cards) {
+        card.hidden = Boolean((staging && !card.hasAttribute('data-staging')) ||
+          (category && card.dataset.category !== category));
+        if (card.hidden) continue;
+        const href = (staging ? 'staging/' : 'flat/') + filename;
+        const src = (staging ? 'staging/thumbs/' : 'thumbs/') + filename.replace(/\.png$/, '.webp');
+        if (link.getAttribute('href') !== href) link.href = href;
+        if (image.getAttribute('src') !== src) image.src = src;
+        visible++;
+      }
+      form.querySelector('output').textContent = visible + ' 張';
+      document.getElementById('empty').hidden = visible !== 0;
+    }
+    form.addEventListener('change', update);
+    window.addEventListener('pageshow', update);
+    if (new URLSearchParams(location.search).get('view') === 'staging') form.elements.version.value = 'staging';
+    form.hidden = false;
+    update();
+  </script>
+</body>
+</html>

@@ -1,0 +1,251 @@
+{
+    "manifestVersion":  "1.2.0",
+    "generatedAt":  "2026-04-14T06:37:55.2666379Z",
+    "canonicalReference":  {
+                               "schemaVersion":  "1.0.0",
+                               "schemaFile":  "C:\\Users\\Jason\\Desktop\\AKB PRODUCER\\Phrase 2 - chatgpt\\data\\memberSchema.js",
+                               "canonicalDatasetFile":  "C:\\Users\\Jason\\Desktop\\AKB PRODUCER\\Phrase 2 - chatgpt\\data\\canonicalMembers.json",
+                               "validationReportFile":  "C:\\Users\\Jason\\Desktop\\AKB PRODUCER\\Phrase 2 - chatgpt\\data\\canonicalMembers.validation.json",
+                               "sourceManifestFile":  "C:\\Users\\Jason\\Desktop\\AKB PRODUCER\\Phrase 2 - chatgpt\\data\\sourceManifest.json",
+                               "canonicalCount":  51,
+                               "sourceCountDistribution":  {
+                                                               "5":  48,
+                                                               "4":  3
+                                                           },
+                               "generationBreakdown":  {
+                                                           "13期生":  1,
+                                                           "15期生":  2,
+                                                           "Team 8":  9,
+                                                           "ドラフト":  2,
+                                                           "16期生":  7,
+                                                           "17期生":  9,
+                                                           "18期生":  8,
+                                                           "19期生":  5,
+                                                           "20期生":  3,
+                                                           "21期生":  5
+                                                       }
+                           },
+    "siteRoleSummary":  {
+                            "AKB_mini_games_2026":  {
+                                                        "role":  "official identity authority",
+                                                        "authorityLevel":  "authority",
+                                                        "notes":  [
+                                                                      "Primary identity source together with penlight.",
+                                                                      "Best source for multilingual directory fields and canonical ids."
+                                                                  ]
+                                                    },
+                            "AKB48 ペンライトカラー表":  {
+                                                    "role":  "selection prototype plus official identity authority",
+                                                    "authorityLevel":  "authority",
+                                                    "notes":  [
+                                                                  "Primary identity source together with fanQuest.",
+                                                                  "Carries selection-facing semantics and color authority."
+                                                              ]
+                                                },
+                            "AKB MBTI":  {
+                                             "role":  "personality overlay",
+                                             "authorityLevel":  "fallback",
+                                             "notes":  [
+                                                           "Overlay-only source for MBTI labels, traits, and axes.",
+                                                           "Never use MBTI-local ids as official ids."
+                                                       ]
+                                         },
+                            "48-ticket-generator":  {
+                                                        "role":  "artifact theme",
+                                                        "authorityLevel":  "fallback",
+                                                        "notes":  [
+                                                                      "Fallback source for image, color, and artifact-facing labels.",
+                                                                      "Excluded upstream rows must not survive as source-only members."
+                                                                  ]
+                                                    }
+                        },
+    "sources":  {
+                    "fanQuest":  {
+                                     "site":  "AKB_mini_games_2026",
+                                     "path":  "C:\\Users\\Jason\\Desktop\\AKB_mini_games_2026\\members.json",
+                                     "shape":  "array",
+                                     "recordCount":  51,
+                                     "canonicalCoverageCount":  51,
+                                     "canonicalCoverageRate":  100,
+                                     "authorityLevel":  "authority",
+                                     "sourceRole":  [
+                                                        "officialIdentityAuthority",
+                                                        "memberDirectory",
+                                                        "penlightColors"
+                                                    ],
+                                     "fieldPresence":  {
+                                                           "id":  51,
+                                                           "name_ja":  51,
+                                                           "name_kana":  51,
+                                                           "name_en":  51,
+                                                           "name_ko":  51,
+                                                           "nickname":  51,
+                                                           "ki":  51,
+                                                           "genNum":  51,
+                                                           "colorData":  51,
+                                                           "image":  51
+                                                       },
+                                     "missingCanonicalMembers":  [
+
+                                                                 ],
+                                     "excludedUpstreamMembers":  0,
+                                     "fallbackOnly":  false
+                                 },
+                    "penlight":  {
+                                     "site":  "AKB48 ペンライトカラー表",
+                                     "path":  "C:\\Users\\Jason\\Desktop\\AKB48 ペンライトカラー表\\members.json",
+                                     "shape":  "array",
+                                     "recordCount":  51,
+                                     "canonicalCoverageCount":  51,
+                                     "canonicalCoverageRate":  100,
+                                     "authorityLevel":  "authority",
+                                     "sourceRole":  [
+                                                        "officialIdentityAuthority",
+                                                        "selectionPrototype",
+                                                        "penlightColors"
+                                                    ],
+                                     "fieldPresence":  {
+                                                           "id":  51,
+                                                           "name_ja":  51,
+                                                           "name_kana":  51,
+                                                           "name_en":  51,
+                                                           "name_ko":  51,
+                                                           "nickname":  51,
+                                                           "ki":  51,
+                                                           "genNum":  51,
+                                                           "colorData":  51,
+                                                           "image":  51
+                                                       },
+                                     "missingCanonicalMembers":  [
+
+                                                                 ],
+                                     "excludedUpstreamMembers":  0,
+                                     "fallbackOnly":  false
+                                 },
+                    "ticketGenerator":  {
+                                            "site":  "48-ticket-generator",
+                                            "path":  "C:\\Users\\Jason\\Desktop\\48-ticket-generator\\members.json",
+                                            "shape":  "array",
+                                            "recordCount":  52,
+                                            "canonicalCoverageCount":  51,
+                                            "canonicalCoverageRate":  100,
+                                            "authorityLevel":  "fallback",
+                                            "sourceRole":  [
+                                                               "artifactTheme",
+                                                               "fallbackImage",
+                                                               "fallbackColorSource"
+                                                           ],
+                                            "fieldPresence":  {
+                                                                  "generation":  52,
+                                                                  "name_ja":  52,
+                                                                  "name_en":  52,
+                                                                  "color_a":  52,
+                                                                  "color_b":  52,
+                                                                  "image":  52
+                                                              },
+                                            "missingCanonicalMembers":  [
+
+                                                                        ],
+                                            "excludedUpstreamMembers":  1,
+                                            "fallbackOnly":  true
+                                        },
+                    "mbtiGemini":  {
+                                       "site":  "AKB MBTI",
+                                       "path":  "C:\\Users\\Jason\\Desktop\\AKB MBTI\\Gemini\\members.json",
+                                       "shape":  "array",
+                                       "recordCount":  51,
+                                       "canonicalCoverageCount":  51,
+                                       "canonicalCoverageRate":  100,
+                                       "authorityLevel":  "fallback",
+                                       "sourceRole":  [
+                                                          "personalityOverlay",
+                                                          "mbtiAxes",
+                                                          "fallbackColorSource"
+                                                      ],
+                                       "fieldPresence":  {
+                                                             "id":  51,
+                                                             "name_ja":  51,
+                                                             "nickname":  51,
+                                                             "ki":  51,
+                                                             "colors":  51,
+                                                             "image":  51,
+                                                             "mbti_type":  51,
+                                                             "mbti_scores":  51
+                                                         },
+                                       "missingCanonicalMembers":  [
+
+                                                                   ],
+                                       "excludedUpstreamMembers":  0,
+                                       "fallbackOnly":  true
+                                   },
+                    "mbtiChatgpt":  {
+                                        "site":  "AKB MBTI",
+                                        "path":  "C:\\Users\\Jason\\Desktop\\AKB MBTI\\CHATGPT\\members.json",
+                                        "shape":  "object.members",
+                                        "recordCount":  48,
+                                        "canonicalCoverageCount":  48,
+                                        "canonicalCoverageRate":  94.12,
+                                        "authorityLevel":  "fallback",
+                                        "sourceRole":  [
+                                                           "personalityOverlay",
+                                                           "traits",
+                                                           "analysisText"
+                                                       ],
+                                        "fieldPresence":  {
+                                                              "id":  48,
+                                                              "name_ja":  48,
+                                                              "nickname":  48,
+                                                              "generation":  8,
+                                                              "mbti":  47,
+                                                              "mbti_label":  48,
+                                                              "suffix":  2,
+                                                              "title":  47,
+                                                              "coords":  48,
+                                                              "traits":  48,
+                                                              "analysis":  48,
+                                                              "image":  0
+                                                          },
+                                        "missingCanonicalMembers":  [
+                                                                        "行天 優莉奈",
+                                                                        "黒須 遥香",
+                                                                        "山根 涼羽"
+                                                                    ],
+                                        "excludedUpstreamMembers":  0,
+                                        "fallbackOnly":  true
+                                    }
+                },
+    "governanceView":  {
+                           "authoritySources":  [
+                                                    "fanQuest",
+                                                    "penlight"
+                                                ],
+                           "fallbackSources":  [
+                                                   "ticketGenerator",
+                                                   "mbtiGemini",
+                                                   "mbtiChatgpt"
+                                               ],
+                           "sourceHealth":  {
+                                                "healthyAuthority":  [
+                                                                         "fanQuest",
+                                                                         "penlight"
+                                                                     ],
+                                                "healthyFallback":  [
+                                                                        "ticketGenerator",
+                                                                        "mbtiGemini"
+                                                                    ],
+                                                "partialFallback":  "mbtiChatgpt"
+                                            }
+                       },
+    "globalFindings":  [
+                           {
+                               "severity":  "high",
+                               "code":  "authority-boundary",
+                               "message":  "Only fanQuest and penlight are allowed to write official identity into canonical data. All other sources are fallback-only."
+                           },
+                           {
+                               "severity":  "medium",
+                               "code":  "mbti-chatgpt-gap",
+                               "message":  "mbtiChatgpt is missing 3 canonical members: 行天 優莉奈, 黒須 遥香, 山根 涼羽."
+                           }
+                       ]
+}

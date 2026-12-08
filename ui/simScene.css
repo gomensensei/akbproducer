@@ -1,0 +1,371 @@
+.sim-scene {
+  --scene-rose: #ff4e96;
+  --scene-sky: #4fc5ff;
+  --scene-gold: #ffd36e;
+  --scene-mint: #4de0bf;
+  position: relative;
+  overflow: hidden;
+  border-radius: 26px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  min-height: 218px;
+  padding: 18px;
+  background:
+    radial-gradient(circle at 20% 18%, rgba(255, 78, 150, 0.24), transparent 24%),
+    radial-gradient(circle at 78% 16%, rgba(79, 197, 255, 0.2), transparent 20%),
+    linear-gradient(180deg, rgba(20, 16, 34, 0.96), rgba(8, 10, 18, 0.98));
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    0 24px 40px rgba(8, 10, 18, 0.26);
+}
+
+body.native-feel .sim-scene {
+  --scene-rose: #f8a8a8;
+  --scene-sky: #7ac1e4;
+  --scene-gold: #f4c05f;
+  --scene-mint: #67c2a3;
+  min-height: 188px;
+  border: 2px solid rgba(212, 196, 183, 0.72) !important;
+  background:
+    radial-gradient(circle at 24% 22%, rgba(122, 193, 228, 0.16) 0 46px, transparent 48px),
+    radial-gradient(circle at 84% 70%, rgba(103, 194, 163, 0.14) 0 58px, transparent 60px),
+    linear-gradient(135deg, rgba(248, 255, 247, 0.98), rgba(255, 248, 232, 0.96)) !important;
+  box-shadow: 0 6px 0 rgba(168, 132, 100, 0.22) !important;
+}
+
+body.native-feel .sim-scene::before,
+body.native-feel .sim-scene::after {
+  display: none;
+}
+
+body.native-feel .sim-scene__label {
+  color: var(--nook-brown-soft, rgba(107, 91, 75, 0.72)) !important;
+  background: rgba(255, 253, 247, 0.78) !important;
+  border: 1px solid rgba(212, 196, 183, 0.44) !important;
+  box-shadow: none !important;
+}
+
+body.native-feel .sim-scene__label::before {
+  background: linear-gradient(135deg, var(--scene-gold), var(--scene-rose));
+  box-shadow: none;
+}
+
+body.native-feel .sim-scene__canvas {
+  min-height: 142px;
+  padding: 22px 24px 18px;
+  place-items: center;
+}
+
+.sim-scene::before,
+.sim-scene::after {
+  content: '';
+  position: absolute;
+  inset: auto;
+  pointer-events: none;
+}
+
+.sim-scene::before {
+  left: -18%;
+  top: -26%;
+  width: 52%;
+  height: 72%;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.14), transparent 68%);
+  animation: sim-scene-drift 8.5s ease-in-out infinite;
+}
+
+.sim-scene::after {
+  right: -12%;
+  bottom: -32%;
+  width: 46%;
+  height: 70%;
+  background: radial-gradient(circle, rgba(79, 197, 255, 0.12), transparent 68%);
+  animation: sim-scene-drift 9.8s ease-in-out infinite reverse;
+}
+
+.sim-scene__label {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: rgba(255, 255, 255, 0.88);
+  font: 700 0.76rem/1 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+  letter-spacing: 0.08em;
+}
+
+.sim-scene__label::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--scene-gold), var(--scene-rose));
+  box-shadow: 0 0 18px rgba(255, 211, 110, 0.88);
+}
+
+.sim-scene__canvas {
+  position: relative;
+  z-index: 1;
+  min-height: 162px;
+  display: grid;
+  place-items: end center;
+}
+
+.sim-scene__lights,
+.sim-scene__crowd,
+.sim-scene__stage,
+.sim-scene__lane,
+.sim-scene__table,
+.sim-scene__camera,
+.sim-scene__screen,
+.sim-scene__craft,
+.sim-scene__curtain,
+.sim-scene__loader {
+  position: absolute;
+}
+
+.sim-scene__lights {
+  inset: 24px 36px auto 36px;
+  height: 80px;
+  background:
+    radial-gradient(circle at 20% 0%, rgba(255, 211, 110, 0.42), transparent 46%),
+    radial-gradient(circle at 50% 0%, rgba(79, 197, 255, 0.34), transparent 48%),
+    radial-gradient(circle at 82% 0%, rgba(255, 78, 150, 0.4), transparent 44%);
+  filter: blur(2px);
+  animation: sim-scene-pulse 3.1s ease-in-out infinite;
+}
+
+.sim-scene__stage,
+.sim-scene__lane,
+.sim-scene__table {
+  inset: auto 16px 18px 16px;
+  height: 68px;
+  border-radius: 24px 24px 14px 14px;
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.18), rgba(255,255,255,0.04)),
+    linear-gradient(180deg, rgba(34, 32, 52, 0.96), rgba(12, 12, 20, 0.98));
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.sim-scene__stage::after,
+.sim-scene__lane::after,
+.sim-scene__table::after {
+  content: '';
+  position: absolute;
+  inset: 12px 14px auto 14px;
+  height: 8px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(255, 78, 150, 0.92), rgba(79, 197, 255, 0.92));
+  box-shadow: 0 0 18px rgba(79, 197, 255, 0.24);
+}
+
+.sim-scene__crowd {
+  left: 18px;
+  right: 18px;
+  bottom: 0;
+  height: 48px;
+  background:
+    radial-gradient(circle at 5% 100%, rgba(255,255,255,0.16) 0 7%, transparent 8%) 0 0/56px 100% repeat-x,
+    linear-gradient(180deg, transparent, rgba(0,0,0,0.48));
+  opacity: 0.72;
+}
+
+.sim-scene__performers,
+.sim-scene__hosts,
+.sim-scene__items,
+.sim-scene__lanes {
+  position: absolute;
+  inset: auto 22px 42px 22px;
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  z-index: 2;
+}
+
+.sim-scene__performer,
+.sim-scene__host,
+.sim-scene__item,
+.sim-scene__guest {
+  position: relative;
+  width: 22px;
+  height: 62px;
+  border-radius: 999px 999px 12px 12px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.92), rgba(255,255,255,0.16));
+  box-shadow: 0 0 14px rgba(255,255,255,0.16);
+  animation: sim-scene-bop 2.6s ease-in-out infinite;
+}
+
+.sim-scene__performer::before,
+.sim-scene__host::before,
+.sim-scene__item::before,
+.sim-scene__guest::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: -12px;
+  width: 18px;
+  height: 18px;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgba(255,255,255,0.92), rgba(255,255,255,0.48));
+}
+
+.sim-scene__performer:nth-child(2n),
+.sim-scene__host:nth-child(2n),
+.sim-scene__item:nth-child(2n),
+.sim-scene__guest:nth-child(2n) {
+  animation-delay: -1.2s;
+}
+
+.sim-scene--loading .sim-scene__curtain {
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(73, 20, 62, 0.98) 0 48%, rgba(30, 9, 29, 0.96) 48% 52%, rgba(73, 20, 62, 0.98) 52% 100%);
+  clip-path: inset(0 0 0 0 round 26px);
+  animation: sim-scene-curtain 2.8s ease-in-out infinite;
+}
+
+.sim-scene--loading .sim-scene__loader {
+  inset: auto auto 44px 50%;
+  width: 118px;
+  height: 118px;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  border: 4px solid rgba(255,255,255,0.12);
+  border-top-color: var(--scene-gold);
+  border-right-color: var(--scene-sky);
+  border-bottom-color: var(--scene-rose);
+  animation: sim-scene-spin 1.8s linear infinite;
+}
+
+body.native-feel .sim-scene--loading .sim-scene__curtain {
+  inset: 28px auto auto 50%;
+  width: 92px;
+  height: 128px;
+  transform: translateX(-50%);
+  border-radius: 32px 32px 24px 24px;
+  clip-path: none;
+  background:
+    linear-gradient(90deg, rgba(103, 194, 163, 0.24) 0 48%, rgba(107, 91, 75, 0.2) 48% 52%, rgba(248, 168, 168, 0.24) 52% 100%),
+    linear-gradient(180deg, rgba(255, 253, 247, 0.82), rgba(255, 248, 232, 0.86));
+  border: 2px solid rgba(107, 91, 75, 0.16);
+  box-shadow: inset 0 -8px 0 rgba(107, 91, 75, 0.08);
+  animation: none !important;
+}
+
+body.native-feel .sim-scene--loading .sim-scene__loader {
+  inset: 50% auto auto 50%;
+  width: 116px;
+  height: 116px;
+  transform: translate(-50%, -50%);
+  border: 4px solid rgba(103, 194, 163, 0.34);
+  border-top-color: rgba(244, 192, 95, 0.68);
+  border-right-color: rgba(122, 193, 228, 0.58);
+  border-bottom-color: rgba(248, 168, 168, 0.58);
+  box-shadow: none;
+  animation: none !important;
+}
+
+.sim-scene--goods .sim-scene__table,
+.sim-scene--jobs .sim-scene__table,
+.sim-scene--handshake .sim-scene__lane {
+  bottom: 22px;
+  height: 74px;
+}
+
+.sim-scene--goods .sim-scene__items {
+  justify-content: space-evenly;
+  inset: auto 34px 48px 34px;
+}
+
+.sim-scene--goods .sim-scene__item {
+  width: 28px;
+  height: 56px;
+  border-radius: 10px;
+  background: linear-gradient(180deg, rgba(255, 211, 110, 0.9), rgba(255, 78, 150, 0.58));
+  animation-name: sim-scene-craft;
+}
+
+.sim-scene--jobs .sim-scene__screen {
+  inset: 38px 34px auto auto;
+  width: 130px;
+  height: 82px;
+  border-radius: 18px;
+  background:
+    linear-gradient(135deg, rgba(255,255,255,0.18), rgba(255,255,255,0.04)),
+    linear-gradient(180deg, rgba(58, 78, 128, 0.94), rgba(14, 22, 34, 0.98));
+  border: 1px solid rgba(255,255,255,0.1);
+  box-shadow: 0 0 24px rgba(79, 197, 255, 0.18);
+}
+
+.sim-scene--jobs .sim-scene__camera {
+  inset: auto 44px 82px auto;
+  width: 54px;
+  height: 28px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(255,255,255,0.24), rgba(255,255,255,0.06));
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.sim-scene--jobs .sim-scene__camera::after {
+  content: '';
+  position: absolute;
+  right: -10px;
+  top: 6px;
+  width: 16px;
+  height: 14px;
+  border-radius: 5px;
+  background: rgba(255,255,255,0.14);
+}
+
+.sim-scene--handshake .sim-scene__lanes {
+  inset: auto 24px 42px 24px;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.sim-scene--handshake .sim-scene__lane-stack {
+  display: grid;
+  gap: 10px;
+  justify-items: center;
+}
+
+.sim-scene--handshake .sim-scene__lane-stack .sim-scene__guest {
+  width: 18px;
+  height: 48px;
+}
+
+.sim-scene--handshake .sim-scene__lane-stack .sim-scene__performer {
+  background: linear-gradient(180deg, rgba(255, 78, 150, 0.92), rgba(255,255,255,0.16));
+}
+
+@keyframes sim-scene-drift {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); opacity: 0.72; }
+  50% { transform: translate3d(12px, 10px, 0) scale(1.08); opacity: 0.94; }
+}
+
+@keyframes sim-scene-pulse {
+  0%, 100% { opacity: 0.54; transform: translateY(0); }
+  50% { opacity: 0.92; transform: translateY(4px); }
+}
+
+@keyframes sim-scene-bop {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-7px); }
+}
+
+@keyframes sim-scene-craft {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-6px) rotate(-4deg); }
+}
+
+@keyframes sim-scene-spin {
+  to { transform: translateX(-50%) rotate(360deg); }
+}
+
+@keyframes sim-scene-curtain {
+  0%, 100% { clip-path: inset(0 0 0 0 round 26px); }
+  50% { clip-path: inset(0 44% 0 44% round 26px); }
+}

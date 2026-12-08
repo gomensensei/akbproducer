@@ -1,0 +1,1374 @@
+[
+  {
+    "id": "1",
+    "name": "岩立 沙穂",
+    "generation": "13期生",
+    "heightCm": 156.8,
+    "heightScale": 0.9872,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/mobile/member/83100622.jpg",
+    "referenceFile": "Saho Iwatate.jpg",
+    "referenceSkin": "#f6d4c8",
+    "proportions": {
+      "faceRatio": 0.83,
+      "eyeSpacing": 0.435,
+      "mouthWidth": 0.374,
+      "noseDepth": 0.261
+    },
+    "features": {
+      "eyeWidth": 0.162,
+      "eyeOpen": 0.274,
+      "eyeTilt": 0.062,
+      "browArch": 0.222,
+      "browGap": 0.762,
+      "noseWidth": 0.162,
+      "lipFullness": 0.397,
+      "smile": 0.062,
+      "jawRatio": 0.788
+    }
+  },
+  {
+    "id": "3",
+    "name": "福岡 聖菜",
+    "generation": "15期生",
+    "heightCm": 158.6,
+    "heightScale": 0.9944,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/mobile/member/83100790.jpg",
+    "referenceFile": "Seina Fukuoka.jpg",
+    "referenceSkin": "#f8d7d3",
+    "proportions": {
+      "faceRatio": 0.825,
+      "eyeSpacing": 0.456,
+      "mouthWidth": 0.405,
+      "noseDepth": 0.261
+    },
+    "features": {
+      "eyeWidth": 0.17,
+      "eyeOpen": 0.317,
+      "eyeTilt": 0.085,
+      "browArch": 0.243,
+      "browGap": 0.738,
+      "noseWidth": 0.171,
+      "lipFullness": 0.365,
+      "smile": 0.076,
+      "jawRatio": 0.792
+    }
+  },
+  {
+    "id": "5",
+    "name": "小栗 有以",
+    "generation": "Team 8",
+    "heightCm": 162,
+    "heightScale": 1.008,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/mobile/member/83100816.jpg",
+    "referenceFile": "Yui Oguri.jpg",
+    "referenceSkin": "#f6d7d0",
+    "proportions": {
+      "faceRatio": 0.812,
+      "eyeSpacing": 0.457,
+      "mouthWidth": 0.381,
+      "noseDepth": 0.273
+    },
+    "features": {
+      "eyeWidth": 0.172,
+      "eyeOpen": 0.321,
+      "eyeTilt": 0.094,
+      "browArch": 0.209,
+      "browGap": 0.671,
+      "noseWidth": 0.164,
+      "lipFullness": 0.262,
+      "smile": 0.114,
+      "jawRatio": 0.771
+    }
+  },
+  {
+    "id": "6",
+    "name": "倉野尾 成美",
+    "generation": "Team 8",
+    "heightCm": 152.1,
+    "heightScale": 0.9684,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/mobile/member/83100846.jpg",
+    "referenceFile": "Narumi Kuranoo.jpg",
+    "referenceSkin": "#fdd8cd",
+    "proportions": {
+      "faceRatio": 0.804,
+      "eyeSpacing": 0.455,
+      "mouthWidth": 0.399,
+      "noseDepth": 0.259
+    },
+    "features": {
+      "eyeWidth": 0.168,
+      "eyeOpen": 0.318,
+      "eyeTilt": 0.081,
+      "browArch": 0.237,
+      "browGap": 0.713,
+      "noseWidth": 0.164,
+      "lipFullness": 0.278,
+      "smile": 0.07,
+      "jawRatio": 0.768
+    }
+  },
+  {
+    "id": "7",
+    "name": "坂川 陽香",
+    "generation": "Team 8",
+    "heightCm": 161.1,
+    "heightScale": 1.0044,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/mobile/member/83100997.jpg",
+    "referenceFile": "Hiyuka Sakagawa.jpg",
+    "referenceSkin": "#f8dbd1",
+    "proportions": {
+      "faceRatio": 0.721,
+      "eyeSpacing": 0.482,
+      "mouthWidth": 0.468,
+      "noseDepth": 0.246
+    },
+    "features": {
+      "eyeWidth": 0.175,
+      "eyeOpen": 0.332,
+      "eyeTilt": 0.102,
+      "browArch": 0.273,
+      "browGap": 0.755,
+      "noseWidth": 0.182,
+      "lipFullness": 0.381,
+      "smile": 0.115,
+      "jawRatio": 0.767
+    }
+  },
+  {
+    "id": "8",
+    "name": "下尾 みう",
+    "generation": "Team 8",
+    "heightCm": 161.3,
+    "heightScale": 1.0052,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/mobile/member/83100838.jpg",
+    "referenceFile": "Miu Shitao.jpg",
+    "referenceSkin": "#f8dcd5",
+    "proportions": {
+      "faceRatio": 0.695,
+      "eyeSpacing": 0.499,
+      "mouthWidth": 0.441,
+      "noseDepth": 0.264
+    },
+    "features": {
+      "eyeWidth": 0.178,
+      "eyeOpen": 0.34,
+      "eyeTilt": 0.069,
+      "browArch": 0.242,
+      "browGap": 0.698,
+      "noseWidth": 0.166,
+      "lipFullness": 0.257,
+      "smile": 0.054,
+      "jawRatio": 0.766
+    }
+  },
+  {
+    "id": "9",
+    "name": "髙橋 彩音",
+    "generation": "Team 8",
+    "heightCm": 152.9,
+    "heightScale": 0.9716,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/mobile/member/83100814.jpg",
+    "referenceFile": "Ayane Takahashi.jpg",
+    "referenceSkin": "#f8dad0",
+    "proportions": {
+      "faceRatio": 0.791,
+      "eyeSpacing": 0.504,
+      "mouthWidth": 0.397,
+      "noseDepth": 0.255
+    },
+    "features": {
+      "eyeWidth": 0.18,
+      "eyeOpen": 0.355,
+      "eyeTilt": 0.084,
+      "browArch": 0.27,
+      "browGap": 0.764,
+      "noseWidth": 0.158,
+      "lipFullness": 0.243,
+      "smile": 0.032,
+      "jawRatio": 0.76
+    }
+  },
+  {
+    "id": "10",
+    "name": "徳永 羚海",
+    "generation": "Team 8",
+    "heightCm": 158.7,
+    "heightScale": 0.9948,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/mobile/member/83100993.jpg",
+    "referenceFile": "Remi Tokunaga.jpg",
+    "referenceSkin": "#f8d8d3",
+    "proportions": {
+      "faceRatio": 0.744,
+      "eyeSpacing": 0.453,
+      "mouthWidth": 0.401,
+      "noseDepth": 0.265
+    },
+    "features": {
+      "eyeWidth": 0.167,
+      "eyeOpen": 0.296,
+      "eyeTilt": 0.135,
+      "browArch": 0.234,
+      "browGap": 0.807,
+      "noseWidth": 0.159,
+      "lipFullness": 0.247,
+      "smile": 0.118,
+      "jawRatio": 0.766
+    }
+  },
+  {
+    "id": "11",
+    "name": "永野 芹佳",
+    "generation": "Team 8",
+    "heightCm": 157.5,
+    "heightScale": 0.99,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/mobile/member/83100828.jpg",
+    "referenceFile": "Serika Nagano.jpg",
+    "referenceSkin": "#f7ddd6",
+    "proportions": {
+      "faceRatio": 0.774,
+      "eyeSpacing": 0.457,
+      "mouthWidth": 0.4,
+      "noseDepth": 0.256
+    },
+    "features": {
+      "eyeWidth": 0.166,
+      "eyeOpen": 0.354,
+      "eyeTilt": 0.069,
+      "browArch": 0.239,
+      "browGap": 0.694,
+      "noseWidth": 0.16,
+      "lipFullness": 0.248,
+      "smile": 0.068,
+      "jawRatio": 0.779
+    }
+  },
+  {
+    "id": "12",
+    "name": "橋本 陽菜",
+    "generation": "Team 8",
+    "heightCm": 150,
+    "heightScale": 0.96,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/mobile/member/83100824.jpg",
+    "referenceFile": "Haruna Hashimoto.jpg",
+    "referenceSkin": "#fae3dd",
+    "proportions": {
+      "faceRatio": 0.805,
+      "eyeSpacing": 0.47,
+      "mouthWidth": 0.41,
+      "noseDepth": 0.277
+    },
+    "features": {
+      "eyeWidth": 0.174,
+      "eyeOpen": 0.314,
+      "eyeTilt": 0.099,
+      "browArch": 0.244,
+      "browGap": 0.762,
+      "noseWidth": 0.169,
+      "lipFullness": 0.345,
+      "smile": 0.104,
+      "jawRatio": 0.775
+    }
+  },
+  {
+    "id": "13",
+    "name": "行天 優莉奈",
+    "generation": "Team 8",
+    "heightCm": 162,
+    "heightScale": 1.008,
+    "heightSource": "https://wpb.shueisha.co.jp/gravure/20240901-124332/",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/mobile/member/83100840.jpg",
+    "referenceFile": "Yurina Gyoten.jpg",
+    "referenceSkin": "#fdded3",
+    "proportions": {
+      "faceRatio": 0.753,
+      "eyeSpacing": 0.471,
+      "mouthWidth": 0.415,
+      "noseDepth": 0.225
+    },
+    "features": {
+      "eyeWidth": 0.169,
+      "eyeOpen": 0.311,
+      "eyeTilt": 0.061,
+      "browArch": 0.246,
+      "browGap": 0.745,
+      "noseWidth": 0.163,
+      "lipFullness": 0.411,
+      "smile": 0.057,
+      "jawRatio": 0.774
+    }
+  },
+  {
+    "id": "14",
+    "name": "千葉 恵里",
+    "generation": "ドラフト2期生",
+    "heightCm": 164.2,
+    "heightScale": 1.0168,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/mobile/member/83100927.jpg",
+    "referenceFile": "Erii Chiba.jpg",
+    "referenceSkin": "#f6d7d0",
+    "proportions": {
+      "faceRatio": 0.783,
+      "eyeSpacing": 0.482,
+      "mouthWidth": 0.427,
+      "noseDepth": 0.266
+    },
+    "features": {
+      "eyeWidth": 0.176,
+      "eyeOpen": 0.344,
+      "eyeTilt": 0.069,
+      "browArch": 0.262,
+      "browGap": 0.737,
+      "noseWidth": 0.166,
+      "lipFullness": 0.215,
+      "smile": 0.048,
+      "jawRatio": 0.771
+    }
+  },
+  {
+    "id": "18",
+    "name": "長友 彩海",
+    "generation": "16期生",
+    "heightCm": 161.2,
+    "heightScale": 1.0048,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/mobile/member/83100943.jpg",
+    "referenceFile": "Ayami Nagatomo.jpg",
+    "referenceSkin": "#f6d0c9",
+    "proportions": {
+      "faceRatio": 0.797,
+      "eyeSpacing": 0.45,
+      "mouthWidth": 0.409,
+      "noseDepth": 0.281
+    },
+    "features": {
+      "eyeWidth": 0.17,
+      "eyeOpen": 0.321,
+      "eyeTilt": 0.076,
+      "browArch": 0.216,
+      "browGap": 0.64,
+      "noseWidth": 0.171,
+      "lipFullness": 0.351,
+      "smile": 0.112,
+      "jawRatio": 0.766
+    }
+  },
+  {
+    "id": "19",
+    "name": "武藤 小麟",
+    "generation": "16期生",
+    "heightCm": 153.5,
+    "heightScale": 0.974,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/mobile/member/83100949.jpg",
+    "referenceFile": "Orin Muto.jpg",
+    "referenceSkin": "#fadbd2",
+    "proportions": {
+      "faceRatio": 0.752,
+      "eyeSpacing": 0.497,
+      "mouthWidth": 0.441,
+      "noseDepth": 0.26
+    },
+    "features": {
+      "eyeWidth": 0.174,
+      "eyeOpen": 0.333,
+      "eyeTilt": 0.084,
+      "browArch": 0.256,
+      "browGap": 0.761,
+      "noseWidth": 0.165,
+      "lipFullness": 0.239,
+      "smile": 0.053,
+      "jawRatio": 0.78
+    }
+  },
+  {
+    "id": "20",
+    "name": "山内 瑞葵",
+    "generation": "16期生",
+    "heightCm": 161.5,
+    "heightScale": 1.006,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/mobile/member/83100951.jpg",
+    "referenceFile": "Mizuki Yamauchi.jpg",
+    "referenceSkin": "#fad9d0",
+    "proportions": {
+      "faceRatio": 0.764,
+      "eyeSpacing": 0.471,
+      "mouthWidth": 0.416,
+      "noseDepth": 0.257
+    },
+    "features": {
+      "eyeWidth": 0.168,
+      "eyeOpen": 0.3,
+      "eyeTilt": 0.107,
+      "browArch": 0.206,
+      "browGap": 0.705,
+      "noseWidth": 0.166,
+      "lipFullness": 0.357,
+      "smile": 0.107,
+      "jawRatio": 0.792
+    }
+  },
+  {
+    "id": "21",
+    "name": "黒須 遥香",
+    "generation": "16期生",
+    "heightCm": 161,
+    "heightScale": 1.004,
+    "heightSource": "https://www.mtown.my/interview/harukakurosu20251211/",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/mobile/member/83100937.jpg",
+    "referenceFile": "Haruka Kurosu.jpg",
+    "referenceSkin": "#f5d1c7",
+    "proportions": {
+      "faceRatio": 0.787,
+      "eyeSpacing": 0.451,
+      "mouthWidth": 0.424,
+      "noseDepth": 0.27
+    },
+    "features": {
+      "eyeWidth": 0.166,
+      "eyeOpen": 0.327,
+      "eyeTilt": 0.093,
+      "browArch": 0.268,
+      "browGap": 0.836,
+      "noseWidth": 0.167,
+      "lipFullness": 0.366,
+      "smile": 0.107,
+      "jawRatio": 0.793
+    }
+  },
+  {
+    "id": "22",
+    "name": "山根 涼羽",
+    "generation": "16期生",
+    "heightCm": 158,
+    "heightScale": 0.992,
+    "heightSource": "https://wpb.shueisha.co.jp/gravure/news/20260806-132387/",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/mobile/member/83100952.jpg",
+    "referenceFile": "Suzuha Yamane.jpg",
+    "referenceSkin": "#f6d8ce",
+    "proportions": {
+      "faceRatio": 0.794,
+      "eyeSpacing": 0.463,
+      "mouthWidth": 0.381,
+      "noseDepth": 0.241
+    },
+    "features": {
+      "eyeWidth": 0.169,
+      "eyeOpen": 0.329,
+      "eyeTilt": 0.07,
+      "browArch": 0.247,
+      "browGap": 0.756,
+      "noseWidth": 0.162,
+      "lipFullness": 0.261,
+      "smile": 0.058,
+      "jawRatio": 0.775
+    }
+  },
+  {
+    "id": "23",
+    "name": "太田 有紀",
+    "generation": "17期生",
+    "heightCm": 159,
+    "heightScale": 0.996,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/mobile/member/83100998.jpg",
+    "referenceFile": "Yuki Ota.jpg",
+    "referenceSkin": "#fbdcda",
+    "proportions": {
+      "faceRatio": 0.779,
+      "eyeSpacing": 0.474,
+      "mouthWidth": 0.384,
+      "noseDepth": 0.253
+    },
+    "features": {
+      "eyeWidth": 0.168,
+      "eyeOpen": 0.323,
+      "eyeTilt": 0.097,
+      "browArch": 0.234,
+      "browGap": 0.748,
+      "noseWidth": 0.15,
+      "lipFullness": 0.299,
+      "smile": 0.036,
+      "jawRatio": 0.768
+    }
+  },
+  {
+    "id": "24",
+    "name": "佐藤 綺星",
+    "generation": "17期生",
+    "heightCm": 153.8,
+    "heightScale": 0.9752,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/mobile/member/83101000.jpg",
+    "referenceFile": "Airi Sato.jpg",
+    "referenceSkin": "#f8dcd2",
+    "proportions": {
+      "faceRatio": 0.733,
+      "eyeSpacing": 0.499,
+      "mouthWidth": 0.406,
+      "noseDepth": 0.269
+    },
+    "features": {
+      "eyeWidth": 0.174,
+      "eyeOpen": 0.331,
+      "eyeTilt": 0.086,
+      "browArch": 0.206,
+      "browGap": 0.611,
+      "noseWidth": 0.161,
+      "lipFullness": 0.263,
+      "smile": 0.086,
+      "jawRatio": 0.767
+    }
+  },
+  {
+    "id": "25",
+    "name": "橋本 恵理子",
+    "generation": "17期生",
+    "heightCm": 156.9,
+    "heightScale": 0.9876,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/mobile/member/83101001.jpg",
+    "referenceFile": "Eriko Hashimoto.jpg",
+    "referenceSkin": "#f5d1c6",
+    "proportions": {
+      "faceRatio": 0.767,
+      "eyeSpacing": 0.462,
+      "mouthWidth": 0.393,
+      "noseDepth": 0.262
+    },
+    "features": {
+      "eyeWidth": 0.165,
+      "eyeOpen": 0.312,
+      "eyeTilt": 0.074,
+      "browArch": 0.209,
+      "browGap": 0.675,
+      "noseWidth": 0.161,
+      "lipFullness": 0.272,
+      "smile": 0.054,
+      "jawRatio": 0.789
+    }
+  },
+  {
+    "id": "26",
+    "name": "畠山 希美",
+    "generation": "17期生",
+    "heightCm": 159,
+    "heightScale": 0.996,
+    "heightSource": "https://wpb.shueisha.co.jp/gravure/news/20240704-123754/",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/mobile/member/83101003.jpg",
+    "referenceFile": "Nozomi Hatayama.jpg",
+    "referenceSkin": "#fadbd4",
+    "proportions": {
+      "faceRatio": 0.841,
+      "eyeSpacing": 0.453,
+      "mouthWidth": 0.387,
+      "noseDepth": 0.231
+    },
+    "features": {
+      "eyeWidth": 0.167,
+      "eyeOpen": 0.296,
+      "eyeTilt": 0.061,
+      "browArch": 0.232,
+      "browGap": 0.751,
+      "noseWidth": 0.155,
+      "lipFullness": 0.211,
+      "smile": 0.019,
+      "jawRatio": 0.787
+    }
+  },
+  {
+    "id": "27",
+    "name": "平田 侑希",
+    "generation": "17期生",
+    "heightCm": 155.4,
+    "heightScale": 0.9816,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/mobile/member/83101004.jpg",
+    "referenceFile": "Yuki Hirata.jpg",
+    "referenceSkin": "#f8ded8",
+    "proportions": {
+      "faceRatio": 0.811,
+      "eyeSpacing": 0.473,
+      "mouthWidth": 0.4,
+      "noseDepth": 0.277
+    },
+    "features": {
+      "eyeWidth": 0.171,
+      "eyeOpen": 0.339,
+      "eyeTilt": 0.082,
+      "browArch": 0.24,
+      "browGap": 0.704,
+      "noseWidth": 0.158,
+      "lipFullness": 0.273,
+      "smile": 0.051,
+      "jawRatio": 0.781
+    }
+  },
+  {
+    "id": "28",
+    "name": "布袋 百椛",
+    "generation": "17期生",
+    "heightCm": 150.6,
+    "heightScale": 0.9624,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/mobile/member/83101005.jpg",
+    "referenceFile": "Moka Hotei.jpg",
+    "referenceSkin": "#f6d6cd",
+    "proportions": {
+      "faceRatio": 0.803,
+      "eyeSpacing": 0.443,
+      "mouthWidth": 0.353,
+      "noseDepth": 0.246
+    },
+    "features": {
+      "eyeWidth": 0.165,
+      "eyeOpen": 0.331,
+      "eyeTilt": 0.092,
+      "browArch": 0.262,
+      "browGap": 0.824,
+      "noseWidth": 0.149,
+      "lipFullness": 0.266,
+      "smile": 0.038,
+      "jawRatio": 0.786
+    }
+  },
+  {
+    "id": "29",
+    "name": "正鋳 真優",
+    "generation": "17期生",
+    "heightCm": 152.3,
+    "heightScale": 0.9692,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/mobile/member/83101006.jpg",
+    "referenceFile": "Mayuu Masai.jpg",
+    "referenceSkin": "#f8d8ce",
+    "proportions": {
+      "faceRatio": 0.789,
+      "eyeSpacing": 0.444,
+      "mouthWidth": 0.411,
+      "noseDepth": 0.225
+    },
+    "features": {
+      "eyeWidth": 0.165,
+      "eyeOpen": 0.336,
+      "eyeTilt": 0.071,
+      "browArch": 0.306,
+      "browGap": 0.915,
+      "noseWidth": 0.163,
+      "lipFullness": 0.203,
+      "smile": 0.052,
+      "jawRatio": 0.797
+    }
+  },
+  {
+    "id": "30",
+    "name": "水島 美結",
+    "generation": "17期生",
+    "heightCm": 156.1,
+    "heightScale": 0.9844,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/mobile/member/83101007.jpg",
+    "referenceFile": "Miyuu Mizushima.jpg",
+    "referenceSkin": "#f9d7cd",
+    "proportions": {
+      "faceRatio": 0.77,
+      "eyeSpacing": 0.468,
+      "mouthWidth": 0.401,
+      "noseDepth": 0.26
+    },
+    "features": {
+      "eyeWidth": 0.17,
+      "eyeOpen": 0.338,
+      "eyeTilt": 0.098,
+      "browArch": 0.207,
+      "browGap": 0.645,
+      "noseWidth": 0.16,
+      "lipFullness": 0.33,
+      "smile": 0.093,
+      "jawRatio": 0.777
+    }
+  },
+  {
+    "id": "31",
+    "name": "山﨑 空",
+    "generation": "17期生",
+    "heightCm": 151.2,
+    "heightScale": 0.9648,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/mobile/member/83101008.jpg",
+    "referenceFile": "Sora Yamazaki.jpg",
+    "referenceSkin": "#f8e2da",
+    "proportions": {
+      "faceRatio": 0.867,
+      "eyeSpacing": 0.471,
+      "mouthWidth": 0.351,
+      "noseDepth": 0.283
+    },
+    "features": {
+      "eyeWidth": 0.172,
+      "eyeOpen": 0.333,
+      "eyeTilt": 0.105,
+      "browArch": 0.265,
+      "browGap": 0.823,
+      "noseWidth": 0.151,
+      "lipFullness": 0.289,
+      "smile": 0.03,
+      "jawRatio": 0.775
+    }
+  },
+  {
+    "id": "32",
+    "name": "秋山 由奈",
+    "generation": "18期生",
+    "heightCm": 157.1,
+    "heightScale": 0.9884,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/hashiranokai/member/83101009.jpg",
+    "referenceFile": "Yuna Akiyama.jpg",
+    "referenceSkin": "#f9d9d6",
+    "proportions": {
+      "faceRatio": 0.817,
+      "eyeSpacing": 0.469,
+      "mouthWidth": 0.43,
+      "noseDepth": 0.264
+    },
+    "features": {
+      "eyeWidth": 0.174,
+      "eyeOpen": 0.336,
+      "eyeTilt": 0.084,
+      "browArch": 0.254,
+      "browGap": 0.742,
+      "noseWidth": 0.174,
+      "lipFullness": 0.333,
+      "smile": 0.102,
+      "jawRatio": 0.779
+    }
+  },
+  {
+    "id": "33",
+    "name": "新井 彩永",
+    "generation": "18期生",
+    "heightCm": 162.2,
+    "heightScale": 1.0088,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/hashiranokai/member/83101010.jpg",
+    "referenceFile": "Sae Arai.jpg",
+    "referenceSkin": "#fadad2",
+    "proportions": {
+      "faceRatio": 0.781,
+      "eyeSpacing": 0.475,
+      "mouthWidth": 0.453,
+      "noseDepth": 0.25
+    },
+    "features": {
+      "eyeWidth": 0.17,
+      "eyeOpen": 0.311,
+      "eyeTilt": 0.079,
+      "browArch": 0.222,
+      "browGap": 0.679,
+      "noseWidth": 0.174,
+      "lipFullness": 0.345,
+      "smile": 0.097,
+      "jawRatio": 0.792
+    }
+  },
+  {
+    "id": "34",
+    "name": "工藤 華純",
+    "generation": "18期生",
+    "heightCm": 158,
+    "heightScale": 0.992,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/hashiranokai/member/83101011.jpg",
+    "referenceFile": "Kasumi Kudo.jpg",
+    "referenceSkin": "#f9d5c8",
+    "proportions": {
+      "faceRatio": 0.776,
+      "eyeSpacing": 0.463,
+      "mouthWidth": 0.447,
+      "noseDepth": 0.263
+    },
+    "features": {
+      "eyeWidth": 0.172,
+      "eyeOpen": 0.324,
+      "eyeTilt": 0.082,
+      "browArch": 0.24,
+      "browGap": 0.695,
+      "noseWidth": 0.179,
+      "lipFullness": 0.353,
+      "smile": 0.139,
+      "jawRatio": 0.772
+    }
+  },
+  {
+    "id": "35",
+    "name": "久保 姫菜乃",
+    "generation": "18期生",
+    "heightCm": 163.7,
+    "heightScale": 1.0148,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/hashiranokai/member/83101012.jpg",
+    "referenceFile": "Hinano Kubo.jpg",
+    "referenceSkin": "#fbe7e1",
+    "proportions": {
+      "faceRatio": 0.819,
+      "eyeSpacing": 0.459,
+      "mouthWidth": 0.402,
+      "noseDepth": 0.241
+    },
+    "features": {
+      "eyeWidth": 0.166,
+      "eyeOpen": 0.312,
+      "eyeTilt": 0.071,
+      "browArch": 0.209,
+      "browGap": 0.65,
+      "noseWidth": 0.155,
+      "lipFullness": 0.235,
+      "smile": 0.059,
+      "jawRatio": 0.777
+    }
+  },
+  {
+    "id": "36",
+    "name": "迫 由芽実",
+    "generation": "18期生",
+    "heightCm": 163,
+    "heightScale": 1.012,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/hashiranokai/member/83101013.jpg",
+    "referenceFile": "Yumemi Sako.jpg",
+    "referenceSkin": "#f9dbd3",
+    "proportions": {
+      "faceRatio": 0.766,
+      "eyeSpacing": 0.494,
+      "mouthWidth": 0.412,
+      "noseDepth": 0.268
+    },
+    "features": {
+      "eyeWidth": 0.174,
+      "eyeOpen": 0.33,
+      "eyeTilt": 0.087,
+      "browArch": 0.216,
+      "browGap": 0.648,
+      "noseWidth": 0.165,
+      "lipFullness": 0.224,
+      "smile": 0.089,
+      "jawRatio": 0.78
+    }
+  },
+  {
+    "id": "37",
+    "name": "成田 香姫奈",
+    "generation": "18期生",
+    "heightCm": 158.4,
+    "heightScale": 0.9936,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/hashiranokai/member/83101014.jpg",
+    "referenceFile": "Kohina Narita.jpg",
+    "referenceSkin": "#f5dad0",
+    "proportions": {
+      "faceRatio": 0.732,
+      "eyeSpacing": 0.504,
+      "mouthWidth": 0.378,
+      "noseDepth": 0.25
+    },
+    "features": {
+      "eyeWidth": 0.175,
+      "eyeOpen": 0.356,
+      "eyeTilt": 0.099,
+      "browArch": 0.262,
+      "browGap": 0.763,
+      "noseWidth": 0.16,
+      "lipFullness": 0.3,
+      "smile": 0.059,
+      "jawRatio": 0.76
+    }
+  },
+  {
+    "id": "38",
+    "name": "八木 愛月",
+    "generation": "18期生",
+    "heightCm": 159.2,
+    "heightScale": 0.9968,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/hashiranokai/member/83101015.jpg",
+    "referenceFile": "Azuki Yagi.jpg",
+    "referenceSkin": "#f9e0dc",
+    "proportions": {
+      "faceRatio": 0.779,
+      "eyeSpacing": 0.452,
+      "mouthWidth": 0.322,
+      "noseDepth": 0.244
+    },
+    "features": {
+      "eyeWidth": 0.167,
+      "eyeOpen": 0.327,
+      "eyeTilt": 0.083,
+      "browArch": 0.229,
+      "browGap": 0.741,
+      "noseWidth": 0.146,
+      "lipFullness": 0.386,
+      "smile": 0.004,
+      "jawRatio": 0.77
+    }
+  },
+  {
+    "id": "39",
+    "name": "山口 結愛",
+    "generation": "18期生",
+    "heightCm": 160,
+    "heightScale": 1,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/hashiranokai/member/83101016.jpg",
+    "referenceFile": "Yui Yamaguchi.jpg",
+    "referenceSkin": "#f7ded4",
+    "proportions": {
+      "faceRatio": 0.753,
+      "eyeSpacing": 0.501,
+      "mouthWidth": 0.407,
+      "noseDepth": 0.272
+    },
+    "features": {
+      "eyeWidth": 0.176,
+      "eyeOpen": 0.329,
+      "eyeTilt": 0.11,
+      "browArch": 0.234,
+      "browGap": 0.691,
+      "noseWidth": 0.168,
+      "lipFullness": 0.261,
+      "smile": 0.084,
+      "jawRatio": 0.774
+    }
+  },
+  {
+    "id": "40",
+    "name": "伊藤 百花",
+    "generation": "19期生",
+    "heightCm": 156.2,
+    "heightScale": 0.9848,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/hashiranokai/member/83101017.jpg",
+    "referenceFile": "Momoka Ito.jpg",
+    "referenceSkin": "#fbdfdb",
+    "proportions": {
+      "faceRatio": 0.829,
+      "eyeSpacing": 0.484,
+      "mouthWidth": 0.396,
+      "noseDepth": 0.258
+    },
+    "features": {
+      "eyeWidth": 0.17,
+      "eyeOpen": 0.32,
+      "eyeTilt": 0.088,
+      "browArch": 0.242,
+      "browGap": 0.752,
+      "noseWidth": 0.159,
+      "lipFullness": 0.269,
+      "smile": 0.058,
+      "jawRatio": 0.775
+    }
+  },
+  {
+    "id": "41",
+    "name": "奥本 カイリ",
+    "generation": "19期生",
+    "heightCm": 155.4,
+    "heightScale": 0.9816,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/hashiranokai/member/83101018.jpg",
+    "referenceFile": "Kairi Okumoto.jpg",
+    "referenceSkin": "#fbe3de",
+    "proportions": {
+      "faceRatio": 0.772,
+      "eyeSpacing": 0.475,
+      "mouthWidth": 0.392,
+      "noseDepth": 0.27
+    },
+    "features": {
+      "eyeWidth": 0.172,
+      "eyeOpen": 0.344,
+      "eyeTilt": 0.09,
+      "browArch": 0.273,
+      "browGap": 0.823,
+      "noseWidth": 0.162,
+      "lipFullness": 0.269,
+      "smile": 0.06,
+      "jawRatio": 0.781
+    }
+  },
+  {
+    "id": "42",
+    "name": "川村 結衣",
+    "generation": "19期生",
+    "heightCm": 154.8,
+    "heightScale": 0.9792,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/hashiranokai/member/83101019.jpg",
+    "referenceFile": "Yui Kawamura.jpg",
+    "referenceSkin": "#f8e1d8",
+    "proportions": {
+      "faceRatio": 0.775,
+      "eyeSpacing": 0.479,
+      "mouthWidth": 0.41,
+      "noseDepth": 0.247
+    },
+    "features": {
+      "eyeWidth": 0.168,
+      "eyeOpen": 0.307,
+      "eyeTilt": 0.102,
+      "browArch": 0.232,
+      "browGap": 0.721,
+      "noseWidth": 0.168,
+      "lipFullness": 0.245,
+      "smile": 0.059,
+      "jawRatio": 0.774
+    }
+  },
+  {
+    "id": "45",
+    "name": "大賀 彩姫",
+    "generation": "20期生",
+    "heightCm": 168.2,
+    "heightScale": 1.0328,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/hashiranokai/member/83101022.jpg",
+    "referenceFile": "Saki Oga.jpg",
+    "referenceSkin": "#fae2d8",
+    "proportions": {
+      "faceRatio": 0.803,
+      "eyeSpacing": 0.489,
+      "mouthWidth": 0.39,
+      "noseDepth": 0.247
+    },
+    "features": {
+      "eyeWidth": 0.178,
+      "eyeOpen": 0.313,
+      "eyeTilt": 0.107,
+      "browArch": 0.255,
+      "browGap": 0.75,
+      "noseWidth": 0.168,
+      "lipFullness": 0.317,
+      "smile": 0.075,
+      "jawRatio": 0.765
+    }
+  },
+  {
+    "id": "46",
+    "name": "近藤 沙樹",
+    "generation": "20期生",
+    "heightCm": 155.7,
+    "heightScale": 0.9828,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/hashiranokai/member/83101023.jpg",
+    "referenceFile": "Saki Kondo.jpg",
+    "referenceSkin": "#f4dfd8",
+    "proportions": {
+      "faceRatio": 0.803,
+      "eyeSpacing": 0.471,
+      "mouthWidth": 0.448,
+      "noseDepth": 0.245
+    },
+    "features": {
+      "eyeWidth": 0.167,
+      "eyeOpen": 0.288,
+      "eyeTilt": 0.077,
+      "browArch": 0.239,
+      "browGap": 0.753,
+      "noseWidth": 0.176,
+      "lipFullness": 0.321,
+      "smile": 0.097,
+      "jawRatio": 0.809
+    }
+  },
+  {
+    "id": "47",
+    "name": "丸山 ひなた",
+    "generation": "20期生",
+    "heightCm": 158.1,
+    "heightScale": 0.9924,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/hashiranokai/member/83101024.jpg",
+    "referenceFile": "Hinata Maruyama.jpg",
+    "referenceSkin": "#fbddd4",
+    "proportions": {
+      "faceRatio": 0.739,
+      "eyeSpacing": 0.476,
+      "mouthWidth": 0.399,
+      "noseDepth": 0.249
+    },
+    "features": {
+      "eyeWidth": 0.173,
+      "eyeOpen": 0.346,
+      "eyeTilt": 0.093,
+      "browArch": 0.24,
+      "browGap": 0.692,
+      "noseWidth": 0.16,
+      "lipFullness": 0.278,
+      "smile": 0.076,
+      "jawRatio": 0.774
+    }
+  },
+  {
+    "id": "48",
+    "name": "髙橋 舞桜",
+    "generation": "21期生",
+    "heightCm": 156,
+    "heightScale": 0.984,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/hashiranokai/member/83101025.jpg",
+    "referenceFile": "Mao Takahashi.jpg",
+    "referenceSkin": "#f6dcd2",
+    "proportions": {
+      "faceRatio": 0.737,
+      "eyeSpacing": 0.496,
+      "mouthWidth": 0.458,
+      "noseDepth": 0.267
+    },
+    "features": {
+      "eyeWidth": 0.175,
+      "eyeOpen": 0.322,
+      "eyeTilt": 0.09,
+      "browArch": 0.278,
+      "browGap": 0.824,
+      "noseWidth": 0.173,
+      "lipFullness": 0.229,
+      "smile": 0.1,
+      "jawRatio": 0.784
+    }
+  },
+  {
+    "id": "49",
+    "name": "田中 沙友利",
+    "generation": "21期生",
+    "heightCm": 165,
+    "heightScale": 1.02,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/hashiranokai/member/83101026.jpg",
+    "referenceFile": "Sayuri Tanaka.jpg",
+    "referenceSkin": "#f8d2c6",
+    "proportions": {
+      "faceRatio": 0.801,
+      "eyeSpacing": 0.45,
+      "mouthWidth": 0.413,
+      "noseDepth": 0.261
+    },
+    "features": {
+      "eyeWidth": 0.172,
+      "eyeOpen": 0.323,
+      "eyeTilt": 0.059,
+      "browArch": 0.254,
+      "browGap": 0.75,
+      "noseWidth": 0.166,
+      "lipFullness": 0.339,
+      "smile": 0.086,
+      "jawRatio": 0.769
+    }
+  },
+  {
+    "id": "50",
+    "name": "牧戸 愛茉",
+    "generation": "21期生",
+    "heightCm": 156,
+    "heightScale": 0.984,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/hashiranokai/member/83101027.jpg",
+    "referenceFile": "Ema Makito.jpg",
+    "referenceSkin": "#f8dbd2",
+    "proportions": {
+      "faceRatio": 0.807,
+      "eyeSpacing": 0.481,
+      "mouthWidth": 0.393,
+      "noseDepth": 0.251
+    },
+    "features": {
+      "eyeWidth": 0.172,
+      "eyeOpen": 0.337,
+      "eyeTilt": 0.079,
+      "browArch": 0.256,
+      "browGap": 0.728,
+      "noseWidth": 0.161,
+      "lipFullness": 0.255,
+      "smile": 0.034,
+      "jawRatio": 0.78
+    }
+  },
+  {
+    "id": "51",
+    "name": "森川 優",
+    "generation": "21期生",
+    "heightCm": 161,
+    "heightScale": 1.004,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/hashiranokai/member/83101028.jpg",
+    "referenceFile": "Yu Morikawa.jpg",
+    "referenceSkin": "#f5d6cb",
+    "proportions": {
+      "faceRatio": 0.708,
+      "eyeSpacing": 0.504,
+      "mouthWidth": 0.427,
+      "noseDepth": 0.243
+    },
+    "features": {
+      "eyeWidth": 0.176,
+      "eyeOpen": 0.344,
+      "eyeTilt": 0.106,
+      "browArch": 0.242,
+      "browGap": 0.742,
+      "noseWidth": 0.166,
+      "lipFullness": 0.281,
+      "smile": 0.086,
+      "jawRatio": 0.77
+    }
+  },
+  {
+    "id": "52",
+    "name": "渡邉 葵心",
+    "generation": "21期生",
+    "heightCm": 160,
+    "heightScale": 1,
+    "heightSource": "data/memberPresentationProfiles.js",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/hashiranokai/member/83101029.jpg",
+    "referenceFile": "Kiko Watanabe.jpg",
+    "referenceSkin": "#f9dbd1",
+    "proportions": {
+      "faceRatio": 0.822,
+      "eyeSpacing": 0.47,
+      "mouthWidth": 0.396,
+      "noseDepth": 0.269
+    },
+    "features": {
+      "eyeWidth": 0.169,
+      "eyeOpen": 0.324,
+      "eyeTilt": 0.086,
+      "browArch": 0.271,
+      "browGap": 0.879,
+      "noseWidth": 0.158,
+      "lipFullness": 0.239,
+      "smile": 0.053,
+      "jawRatio": 0.78
+    }
+  },
+  {
+    "id": "53",
+    "name": "大西 ゆな",
+    "generation": "22期生",
+    "heightCm": 158,
+    "heightScale": 0.992,
+    "heightSource": "https://thetv.jp/news/detail/1443825/p2/",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/hashiranokai/member/83101030.jpg",
+    "referenceFile": "Yuna Oonishi.jpg",
+    "referenceSkin": "#f5d4cb",
+    "proportions": {
+      "faceRatio": 0.736,
+      "eyeSpacing": 0.459,
+      "mouthWidth": 0.429,
+      "noseDepth": 0.238
+    },
+    "features": {
+      "eyeWidth": 0.168,
+      "eyeOpen": 0.311,
+      "eyeTilt": 0.128,
+      "browArch": 0.245,
+      "browGap": 0.811,
+      "noseWidth": 0.17,
+      "lipFullness": 0.359,
+      "smile": 0.146,
+      "jawRatio": 0.779
+    }
+  },
+  {
+    "id": "54",
+    "name": "長谷川 百々花",
+    "generation": "22期生",
+    "heightCm": 161.5,
+    "heightScale": 1.006,
+    "heightSource": "https://thetv.jp/news/detail/1443825/p2/",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/hashiranokai/member/83101031.jpg",
+    "referenceFile": "Momoka Hasegawa.jpg",
+    "referenceSkin": "#f5d5ca",
+    "proportions": {
+      "faceRatio": 0.728,
+      "eyeSpacing": 0.478,
+      "mouthWidth": 0.476,
+      "noseDepth": 0.24
+    },
+    "features": {
+      "eyeWidth": 0.167,
+      "eyeOpen": 0.31,
+      "eyeTilt": 0.091,
+      "browArch": 0.239,
+      "browGap": 0.804,
+      "noseWidth": 0.169,
+      "lipFullness": 0.363,
+      "smile": 0.103,
+      "jawRatio": 0.795
+    }
+  },
+  {
+    "id": "55",
+    "name": "前田 衣澄",
+    "generation": "22期生",
+    "heightCm": 155,
+    "heightScale": 0.98,
+    "heightSource": "https://thetv.jp/news/detail/1443825/p2/",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/hashiranokai/member/83101032.jpg",
+    "referenceFile": "Izumi Maeda.jpg",
+    "referenceSkin": "#f7dfd6",
+    "proportions": {
+      "faceRatio": 0.773,
+      "eyeSpacing": 0.491,
+      "mouthWidth": 0.389,
+      "noseDepth": 0.255
+    },
+    "features": {
+      "eyeWidth": 0.174,
+      "eyeOpen": 0.337,
+      "eyeTilt": 0.09,
+      "browArch": 0.255,
+      "browGap": 0.757,
+      "noseWidth": 0.158,
+      "lipFullness": 0.285,
+      "smile": 0.036,
+      "jawRatio": 0.768
+    }
+  },
+  {
+    "id": "56",
+    "name": "山内 利乃明",
+    "generation": "22期生",
+    "heightCm": 158,
+    "heightScale": 0.992,
+    "heightSource": "https://thetv.jp/news/detail/1443825/p2/",
+    "portrait": "https://d2r1lkk9i7row.cloudfront.net/hashiranokai/member/83101033.jpg",
+    "referenceFile": "Rinoa Yamauchi.jpg",
+    "referenceSkin": "#f8e0d9",
+    "proportions": {
+      "faceRatio": 0.781,
+      "eyeSpacing": 0.505,
+      "mouthWidth": 0.475,
+      "noseDepth": 0.258
+    },
+    "features": {
+      "eyeWidth": 0.174,
+      "eyeOpen": 0.292,
+      "eyeTilt": 0.085,
+      "browArch": 0.273,
+      "browGap": 0.843,
+      "noseWidth": 0.181,
+      "lipFullness": 0.363,
+      "smile": 0.095,
+      "jawRatio": 0.783
+    }
+  }
+]

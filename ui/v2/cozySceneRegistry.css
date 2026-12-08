@@ -1,0 +1,390 @@
+/* Shared code-native backdrops and props for the V2 cozy scene director. */
+
+.cozy-scene[data-scene] {
+  --cozy-backdrop-sky: #e5f4ef;
+  --cozy-backdrop-wall: #fff9ed;
+  --cozy-backdrop-floor: #d9c3a6;
+  --cozy-backdrop-accent: #67c2a3;
+  --cozy-backdrop-accent-soft: #cdeadd;
+  --cozy-backdrop-trim: #b89c7e;
+  --cozy-backdrop-ink: #665748;
+  background:
+    radial-gradient(circle at 19% 16%, color-mix(in srgb, var(--cozy-backdrop-accent-soft) 72%, transparent), transparent 24%),
+    linear-gradient(162deg, var(--cozy-backdrop-sky), var(--cozy-backdrop-wall) 58%, var(--cozy-backdrop-floor));
+}
+
+.cozy-scene[data-scene] .cozy-scene__backdrop {
+  overflow: hidden;
+}
+
+.cozy-scene[data-scene] .cozy-scene__backdrop::before,
+.cozy-scene[data-scene] .cozy-scene__backdrop::after {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+}
+
+.cozy-scene[data-scene] .cozy-scene__floor {
+  inset: auto 5% 14px;
+  height: 104px;
+  background:
+    repeating-linear-gradient(90deg, transparent 0 38px, color-mix(in srgb, var(--cozy-backdrop-trim) 18%, transparent) 39px 41px),
+    color-mix(in srgb, var(--cozy-backdrop-floor) 88%, white);
+  border: 3px solid color-mix(in srgb, var(--cozy-backdrop-trim) 38%, transparent);
+  box-shadow: inset 0 12px 24px color-mix(in srgb, white 24%, transparent);
+}
+
+/* Office: window light, corkboard and gentle stationery dots. */
+.cozy-scene[data-scene='office'] .cozy-scene__backdrop::before {
+  inset: 0;
+  opacity: 0.52;
+  background-image: radial-gradient(color-mix(in srgb, var(--cozy-backdrop-accent) 32%, transparent) 2px, transparent 2.5px);
+  background-size: 22px 22px;
+}
+
+.cozy-scene[data-scene='office'] .cozy-scene__backdrop::after {
+  top: 36px;
+  left: 7%;
+  width: 116px;
+  height: 82px;
+  background:
+    linear-gradient(90deg, transparent 48%, var(--cozy-backdrop-trim) 49% 53%, transparent 54%),
+    linear-gradient(transparent 48%, var(--cozy-backdrop-trim) 49% 53%, transparent 54%),
+    linear-gradient(145deg, #d9f1f4, #fff8d6);
+  border: 7px solid color-mix(in srgb, var(--cozy-backdrop-trim) 84%, white);
+  border-radius: 8px;
+  box-shadow: 0 6px 0 color-mix(in srgb, var(--cozy-backdrop-trim) 24%, transparent);
+}
+
+/* Theater: velvet curtains and a softly lit stage arch. */
+.cozy-scene[data-scene='theater'] {
+  background:
+    radial-gradient(ellipse at 50% 6%, rgba(255, 240, 185, 0.54), transparent 34%),
+    linear-gradient(160deg, var(--cozy-backdrop-sky), var(--cozy-backdrop-wall) 68%);
+}
+
+.cozy-scene[data-scene='theater'] .cozy-scene__backdrop::before {
+  inset: 0;
+  opacity: 0.82;
+  background:
+    linear-gradient(104deg, rgba(38, 31, 55, 0.54) 0 13%, transparent 13.5% 86.5%, rgba(38, 31, 55, 0.54) 87%),
+    repeating-linear-gradient(90deg, rgba(229, 158, 174, 0.44) 0 18px, rgba(95, 69, 101, 0.4) 19px 36px);
+  clip-path: polygon(0 0, 100% 0, 92% 83%, 76% 46%, 24% 46%, 8% 83%);
+}
+
+.cozy-scene[data-scene='theater'] .cozy-scene__backdrop::after {
+  top: 19px;
+  left: 20%;
+  width: 60%;
+  height: 72%;
+  border: 8px solid color-mix(in srgb, var(--cozy-backdrop-accent) 76%, white);
+  border-bottom: 0;
+  border-radius: 50% 50% 0 0 / 20% 20% 0 0;
+  box-shadow: 0 0 32px rgba(255, 228, 151, 0.26), inset 0 0 28px rgba(255, 235, 168, 0.2);
+}
+
+.cozy-scene[data-scene='theater'] .cozy-scene__floor {
+  background:
+    repeating-linear-gradient(90deg, transparent 0 46px, rgba(70, 41, 48, 0.18) 47px 49px),
+    linear-gradient(#b98268, var(--cozy-backdrop-floor));
+}
+
+/* Media studio: acoustic wall panels, monitor and softbox glows. */
+.cozy-scene[data-scene='media_studio'] .cozy-scene__backdrop::before {
+  inset: 0;
+  opacity: 0.58;
+  background:
+    linear-gradient(90deg, transparent 49%, rgba(79, 119, 132, 0.2) 50% 51%, transparent 52%),
+    linear-gradient(transparent 49%, rgba(79, 119, 132, 0.16) 50% 51%, transparent 52%);
+  background-size: 70px 54px;
+}
+
+.cozy-scene[data-scene='media_studio'] .cozy-scene__backdrop::after {
+  top: 35px;
+  right: 7%;
+  width: 132px;
+  height: 74px;
+  background:
+    radial-gradient(circle at 72% 34%, rgba(255, 255, 255, 0.9) 0 4px, transparent 5px),
+    linear-gradient(145deg, #83cbe1, #d9f2f3);
+  border: 7px solid color-mix(in srgb, var(--cozy-backdrop-trim) 74%, #405a64);
+  border-radius: 10px;
+  box-shadow: -82px -10px 26px rgba(255, 255, 255, 0.32), 0 6px 0 rgba(55, 88, 98, 0.14);
+}
+
+.cozy-scene[data-scene='media_studio'] .cozy-scene__light {
+  width: 118px;
+  opacity: 0.32;
+  background: linear-gradient(to bottom, white, transparent);
+}
+
+/* Merch corner: striped awning, display counter and paper-confetti wall. */
+.cozy-scene[data-scene='merch_corner'] .cozy-scene__backdrop::before {
+  inset: 0 0 auto;
+  height: 62px;
+  opacity: 0.86;
+  background: repeating-linear-gradient(90deg, var(--cozy-backdrop-accent) 0 34px, #fff8ec 35px 68px);
+  clip-path: polygon(0 0, 100% 0, 100% 72%, 96% 100%, 92% 72%, 88% 100%, 84% 72%, 80% 100%, 76% 72%, 72% 100%, 68% 72%, 64% 100%, 60% 72%, 56% 100%, 52% 72%, 48% 100%, 44% 72%, 40% 100%, 36% 72%, 32% 100%, 28% 72%, 24% 100%, 20% 72%, 16% 100%, 12% 72%, 8% 100%, 4% 72%, 0 100%);
+}
+
+.cozy-scene[data-scene='merch_corner'] .cozy-scene__backdrop::after {
+  inset: 88px 5% auto;
+  height: 3px;
+  opacity: 0.52;
+  background: var(--cozy-backdrop-trim);
+  box-shadow: 0 72px 0 var(--cozy-backdrop-trim), 0 144px 0 var(--cozy-backdrop-trim);
+}
+
+/* Town event: open sky, bunting and distant rounded trees. */
+.cozy-scene[data-scene='town_event'] {
+  background:
+    radial-gradient(ellipse at 16% 18%, rgba(255, 255, 255, 0.88) 0 7%, transparent 7.5%),
+    radial-gradient(ellipse at 23% 19%, rgba(255, 255, 255, 0.74) 0 5%, transparent 5.5%),
+    radial-gradient(ellipse at 78% 24%, rgba(255, 255, 255, 0.82) 0 8%, transparent 8.5%),
+    linear-gradient(var(--cozy-backdrop-sky) 0 65%, var(--cozy-backdrop-wall) 66% 76%, var(--cozy-backdrop-floor) 77%);
+}
+
+.cozy-scene[data-scene='town_event'] .cozy-scene__backdrop::before {
+  top: 22px;
+  left: 2%;
+  width: 96%;
+  height: 38px;
+  background:
+    linear-gradient(8deg, transparent 46%, color-mix(in srgb, var(--cozy-backdrop-ink) 55%, transparent) 47% 50%, transparent 51%),
+    repeating-linear-gradient(108deg, transparent 0 28px, var(--cozy-backdrop-accent) 29px 42px, transparent 43px 58px);
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 56%);
+}
+
+.cozy-scene[data-scene='town_event'] .cozy-scene__backdrop::after {
+  right: 3%;
+  bottom: 60px;
+  width: 74px;
+  height: 82px;
+  background:
+    radial-gradient(circle at 28% 26%, #82bb72 0 24%, transparent 25%),
+    radial-gradient(circle at 70% 32%, #76af68 0 29%, transparent 30%),
+    radial-gradient(circle at 48% 53%, #8ac278 0 34%, transparent 35%),
+    linear-gradient(90deg, transparent 44%, #99765a 45% 57%, transparent 58%);
+}
+
+.cozy-scene[data-scene='town_event'] .cozy-scene__floor {
+  background:
+    radial-gradient(ellipse at 22% 38%, rgba(255, 246, 181, 0.56) 0 4px, transparent 5px),
+    radial-gradient(ellipse at 78% 64%, rgba(255, 255, 255, 0.46) 0 4px, transparent 5px),
+    color-mix(in srgb, var(--cozy-backdrop-floor) 84%, white);
+}
+
+/* Props shared by all scenes. Existing props inherit the same palette tokens. */
+.cozy-scene[data-scene] .cozy-prop--phone .cozy-prop__screen {
+  background: linear-gradient(160deg, var(--cozy-backdrop-accent), var(--cozy-backdrop-accent-soft));
+}
+
+.cozy-scene[data-scene] .cozy-prop--newspaper,
+.cozy-scene[data-scene] .cozy-prop--towel,
+.cozy-scene[data-scene] .cozy-prop--tshirt,
+.cozy-scene[data-scene] .cozy-prop--phone,
+.cozy-scene[data-scene] .cozy-prop--stage-lights,
+.cozy-scene[data-scene] .cozy-prop--microphone,
+.cozy-scene[data-scene] .cozy-prop--camera,
+.cozy-scene[data-scene] .cozy-prop--merch-shelf {
+  filter: drop-shadow(0 5px 3px rgba(72, 58, 48, 0.12));
+}
+
+.cozy-prop--microphone {
+  right: 14%;
+  bottom: 74px;
+  width: 24px;
+  height: 116px;
+  transform: rotate(-5deg);
+  transform-origin: bottom center;
+}
+
+.cozy-prop--microphone span {
+  position: absolute;
+  z-index: 2;
+  top: 0;
+  left: 1px;
+  width: 23px;
+  height: 34px;
+  background:
+    radial-gradient(circle at 34% 27%, rgba(255, 255, 255, 0.56) 0 2px, transparent 3px),
+    repeating-linear-gradient(45deg, #68747a 0 3px, #4f5d64 4px 6px);
+  border: 3px solid #fffdf7;
+  border-radius: 48% 48% 42% 42%;
+  box-sizing: border-box;
+}
+
+.cozy-prop--microphone::before {
+  content: '';
+  position: absolute;
+  top: 27px;
+  left: 9px;
+  width: 7px;
+  height: 75px;
+  background: #59656b;
+  border-radius: 999px;
+}
+
+.cozy-prop--microphone i {
+  position: absolute;
+  bottom: 0;
+  left: -11px;
+  width: 47px;
+  height: 10px;
+  background: #59656b;
+  border: 3px solid #fffdf7;
+  border-radius: 50%;
+  box-sizing: border-box;
+}
+
+.cozy-prop--camera {
+  left: 5%;
+  bottom: 62px;
+  width: 88px;
+  height: 58px;
+  background: #5d6b70;
+  border: 4px solid #fffdf7;
+  border-radius: 15px;
+  box-sizing: border-box;
+  transform: rotate(-3deg);
+}
+
+.cozy-prop--camera::before {
+  content: '';
+  position: absolute;
+  top: -18px;
+  left: 12px;
+  width: 32px;
+  height: 18px;
+  background: #5d6b70;
+  border: 4px solid #fffdf7;
+  border-bottom: 0;
+  border-radius: 8px 8px 0 0;
+  box-sizing: border-box;
+}
+
+.cozy-prop--camera span {
+  position: absolute;
+  top: 8px;
+  left: 28px;
+  width: 34px;
+  height: 34px;
+  background: radial-gradient(circle at 40% 35%, #d8f2f5 0 10%, #6db8d5 11% 35%, #384a51 36% 62%, #1e2d32 63%);
+  border: 3px solid #fffdf7;
+  border-radius: 50%;
+  box-sizing: border-box;
+}
+
+.cozy-prop--camera i {
+  position: absolute;
+  top: 6px;
+  left: 8px;
+  width: 11px;
+  height: 8px;
+  background: var(--cozy-backdrop-accent, #67c2a3);
+  border-radius: 3px;
+}
+
+.cozy-prop--camera b {
+  position: absolute;
+  top: 45px;
+  left: 40px;
+  width: 7px;
+  height: 64px;
+  background: #59656b;
+  border-radius: 999px;
+  transform-origin: top;
+  box-shadow: -19px 55px 0 -1px #59656b, 19px 55px 0 -1px #59656b;
+}
+
+.cozy-prop--merch-shelf {
+  right: 3%;
+  bottom: 48px;
+  width: 112px;
+  height: 140px;
+  background:
+    linear-gradient(90deg, var(--cozy-backdrop-trim, #b98e73) 0 8px, transparent 8px calc(100% - 8px), var(--cozy-backdrop-trim, #b98e73) calc(100% - 8px)),
+    repeating-linear-gradient(transparent 0 40px, var(--cozy-backdrop-trim, #b98e73) 41px 48px);
+  border-top: 8px solid var(--cozy-backdrop-trim, #b98e73);
+  box-sizing: border-box;
+}
+
+.cozy-prop--merch-shelf span,
+.cozy-prop--merch-shelf i,
+.cozy-prop--merch-shelf b {
+  position: absolute;
+  display: block;
+  width: 26px;
+  height: 28px;
+  background: var(--cozy-backdrop-accent, #ef9ca7);
+  border: 3px solid #fffdf7;
+  border-radius: 7px 7px 4px 4px;
+  box-sizing: border-box;
+}
+
+.cozy-prop--merch-shelf span { top: 11px; left: 14px; }
+.cozy-prop--merch-shelf i { top: 58px; right: 14px; background: var(--cozy-backdrop-accent-soft, #f8d7dc); }
+.cozy-prop--merch-shelf b { top: 101px; left: 39px; background: #f4c05f; }
+
+.cozy-scene[data-scene='theater'] .cozy-prop--microphone { right: 11%; }
+.cozy-scene[data-scene='media_studio'] .cozy-prop--camera { left: 4%; }
+.cozy-scene[data-scene='media_studio'] .cozy-prop--microphone { right: 7%; }
+.cozy-scene[data-scene='merch_corner'] .cozy-prop--merch-shelf { right: 2%; }
+.cozy-scene[data-scene='town_event'] .cozy-prop--camera { left: 3%; }
+
+@media (max-width: 620px) {
+  .cozy-scene[data-scene] .cozy-scene__floor {
+    right: 3%;
+    left: 3%;
+    height: 84px;
+  }
+
+  .cozy-scene[data-scene='office'] .cozy-scene__backdrop::after {
+    left: 12px;
+    width: 84px;
+    height: 62px;
+  }
+
+  .cozy-scene[data-scene='media_studio'] .cozy-scene__backdrop::after {
+    right: 10px;
+    width: 92px;
+    height: 56px;
+  }
+
+  .cozy-prop--microphone {
+    right: 8px;
+    bottom: 60px;
+    transform: scale(0.78) rotate(-5deg);
+    transform-origin: bottom right;
+  }
+
+  .cozy-prop--camera {
+    left: 8px;
+    bottom: 50px;
+    transform: scale(0.72) rotate(-3deg);
+    transform-origin: bottom left;
+  }
+
+  .cozy-prop--merch-shelf {
+    right: 7px;
+    bottom: 45px;
+    transform: scale(0.72);
+    transform-origin: bottom right;
+  }
+
+  .cozy-scene[data-scene='merch_corner'] .cozy-prop--towel {
+    top: 65px;
+  }
+}
+
+@media (prefers-contrast: more) {
+  .cozy-prop--microphone span,
+  .cozy-prop--microphone i,
+  .cozy-prop--camera,
+  .cozy-prop--camera span,
+  .cozy-prop--merch-shelf span,
+  .cozy-prop--merch-shelf i,
+  .cozy-prop--merch-shelf b {
+    border-color: #fff;
+  }
+}

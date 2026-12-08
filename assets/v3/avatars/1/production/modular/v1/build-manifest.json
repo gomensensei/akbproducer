@@ -1,0 +1,5292 @@
+{
+  "version": "1.3.1",
+  "memberId": "1",
+  "canvas": [
+    384,
+    768
+  ],
+  "sources": {
+    "base": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-base-parts-sheet-v1-alpha.png",
+    "face": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-face-reactions-sheet-v1-alpha.png",
+    "outfits": {
+      "handshake_tv": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-handshake_tv-sheet-v1-alpha.png",
+      "training": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-training-sheet-v1-alpha.png",
+      "concert_music": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-concert_music-sheet-v1-alpha.png",
+      "theater": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-theater-sheet-v1-alpha.png",
+      "mv_other": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-mv_other-sheet-v1-alpha.png"
+    },
+    "manual": {
+      "hairFront": "./assets/v3/avatars/1/production/modular/manual/hairFront-clean-v2.png",
+      "trainingPants": "./assets/v3/avatars/1/production/modular/manual/training-pants-full-v2.png"
+    }
+  },
+  "counts": {
+    "registeredLayers": 88,
+    "baseBodyAndHair": 16,
+    "faceChannels": 12,
+    "outfitAndAccessoryLayers": 60,
+    "png": 88,
+    "webp": 88
+  },
+  "layers": [
+    {
+      "kind": "base",
+      "partId": "hairBack",
+      "reaction": null,
+      "outfit": null,
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-base-parts-sheet-v1-alpha.png",
+        "cellIndex": 0,
+        "grid": [
+          4,
+          5
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "width": 193,
+          "height": 243
+        }
+      },
+      "target": {
+        "left": 53,
+        "top": 31,
+        "width": 278,
+        "height": 326
+      },
+      "placed": {
+        "left": 53,
+        "top": 31,
+        "width": 278,
+        "height": 326
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/base/hairBack.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/base/hairBack.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 232314,
+        "opaque": 60670,
+        "nonTransparent": 62598
+      }
+    },
+    {
+      "kind": "base",
+      "partId": "head",
+      "reaction": null,
+      "outfit": null,
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-base-parts-sheet-v1-alpha.png",
+        "cellIndex": 1,
+        "grid": [
+          4,
+          5
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "width": 206,
+          "height": 230
+        }
+      },
+      "target": {
+        "left": 91,
+        "top": 67,
+        "width": 202,
+        "height": 218
+      },
+      "placed": {
+        "left": 91,
+        "top": 67,
+        "width": 202,
+        "height": 218
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [
+          {
+            "left": 0,
+            "top": 256,
+            "width": 384,
+            "height": 512
+          }
+        ],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/base/head.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/base/head.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 266701,
+        "opaque": 27019,
+        "nonTransparent": 28211
+      }
+    },
+    {
+      "kind": "base",
+      "partId": "hairFront",
+      "reaction": null,
+      "outfit": null,
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/manual/hairFront-clean-v2.png",
+        "cellIndex": 0,
+        "grid": [
+          1,
+          1
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "width": 384,
+          "height": 768
+        }
+      },
+      "target": {
+        "left": 84,
+        "top": 35,
+        "width": 216,
+        "height": 205
+      },
+      "placed": {
+        "left": 0,
+        "top": 0,
+        "width": 384,
+        "height": 768
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/base/hairFront.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/base/hairFront.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 271624,
+        "opaque": 20655,
+        "nonTransparent": 23288
+      }
+    },
+    {
+      "kind": "base",
+      "partId": "torso",
+      "reaction": null,
+      "outfit": null,
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-base-parts-sheet-v1-alpha.png",
+        "cellIndex": 3,
+        "grid": [
+          4,
+          5
+        ],
+        "bounds": null
+      },
+      "target": {
+        "left": 126,
+        "top": 252,
+        "width": 132,
+        "height": 292
+      },
+      "placed": null,
+      "processing": {
+        "forceEmpty": true,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [
+          {
+            "d": "M174 246H210V272C210 282 220 288 236 294C248 299 256 312 258 330C252 344 246 352 238 356H146C138 352 132 344 126 330C128 312 136 299 148 294C164 288 174 282 174 272Z",
+            "fill": "#fbd5b1"
+          }
+        ],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/base/torso.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/base/torso.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 285382,
+        "opaque": 9265,
+        "nonTransparent": 9530
+      }
+    },
+    {
+      "kind": "base",
+      "partId": "upperArmL",
+      "reaction": null,
+      "outfit": null,
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-base-parts-sheet-v1-alpha.png",
+        "cellIndex": 9,
+        "grid": [
+          4,
+          5
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "width": 81,
+          "height": 128
+        }
+      },
+      "target": {
+        "left": 55,
+        "top": 300,
+        "width": 84,
+        "height": 190
+      },
+      "placed": {
+        "left": 55,
+        "top": 300,
+        "width": 84,
+        "height": 190
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0.18,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [
+          {
+            "left": 0,
+            "top": 414,
+            "width": 384,
+            "height": 354
+          }
+        ],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/base/upperArmL.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/base/upperArmL.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 291829,
+        "opaque": 2844,
+        "nonTransparent": 3083
+      }
+    },
+    {
+      "kind": "base",
+      "partId": "lowerArmL",
+      "reaction": null,
+      "outfit": null,
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-base-parts-sheet-v1-alpha.png",
+        "cellIndex": 9,
+        "grid": [
+          4,
+          5
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "width": 81,
+          "height": 128
+        }
+      },
+      "target": {
+        "left": 55,
+        "top": 300,
+        "width": 84,
+        "height": 190
+      },
+      "placed": {
+        "left": 55,
+        "top": 300,
+        "width": 84,
+        "height": 190
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0.18,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [
+          {
+            "left": 0,
+            "top": 0,
+            "width": 384,
+            "height": 390
+          },
+          {
+            "left": 0,
+            "top": 462,
+            "width": 384,
+            "height": 306
+          }
+        ],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false,
+        "wristRegistration": {
+          "from": 414,
+          "join": 450,
+          "overlapEnd": 462,
+          "canonicalSide": "left"
+        }
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/base/lowerArmL.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/base/lowerArmL.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 292275,
+        "opaque": 2327,
+        "nonTransparent": 2637
+      }
+    },
+    {
+      "kind": "base",
+      "partId": "handL",
+      "reaction": null,
+      "outfit": null,
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-base-parts-sheet-v1-alpha.png",
+        "cellIndex": 10,
+        "grid": [
+          4,
+          5
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "width": 57,
+          "height": 105
+        }
+      },
+      "target": {
+        "left": 56,
+        "top": 438,
+        "width": 50,
+        "height": 78
+      },
+      "placed": {
+        "left": 56,
+        "top": 438,
+        "width": 50,
+        "height": 78
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/base/handL.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/base/handL.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 292405,
+        "opaque": 2121,
+        "nonTransparent": 2507
+      }
+    },
+    {
+      "kind": "base",
+      "partId": "upperArmR",
+      "reaction": null,
+      "outfit": null,
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-base-parts-sheet-v1-alpha.png",
+        "cellIndex": 9,
+        "grid": [
+          4,
+          5
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "width": 81,
+          "height": 128
+        }
+      },
+      "target": {
+        "left": 245,
+        "top": 300,
+        "width": 84,
+        "height": 190
+      },
+      "placed": {
+        "left": 245,
+        "top": 300,
+        "width": 84,
+        "height": 190
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0.18,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [
+          {
+            "left": 0,
+            "top": 414,
+            "width": 384,
+            "height": 354
+          }
+        ],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": true,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/base/upperArmR.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/base/upperArmR.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 291821,
+        "opaque": 2850,
+        "nonTransparent": 3091
+      }
+    },
+    {
+      "kind": "base",
+      "partId": "lowerArmR",
+      "reaction": null,
+      "outfit": null,
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-base-parts-sheet-v1-alpha.png",
+        "cellIndex": 9,
+        "grid": [
+          4,
+          5
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "width": 81,
+          "height": 128
+        }
+      },
+      "target": {
+        "left": 245,
+        "top": 300,
+        "width": 84,
+        "height": 190
+      },
+      "placed": {
+        "left": 245,
+        "top": 300,
+        "width": 84,
+        "height": 190
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0.18,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [
+          {
+            "left": 0,
+            "top": 0,
+            "width": 384,
+            "height": 390
+          },
+          {
+            "left": 0,
+            "top": 462,
+            "width": 384,
+            "height": 306
+          }
+        ],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": true,
+        "rowShift": null,
+        "stretch": false,
+        "wristRegistration": {
+          "from": 414,
+          "join": 450,
+          "overlapEnd": 462,
+          "canonicalSide": "left"
+        }
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/base/lowerArmR.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/base/lowerArmR.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 292275,
+        "opaque": 2327,
+        "nonTransparent": 2637
+      }
+    },
+    {
+      "kind": "base",
+      "partId": "handR",
+      "reaction": null,
+      "outfit": null,
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-base-parts-sheet-v1-alpha.png",
+        "cellIndex": 10,
+        "grid": [
+          4,
+          5
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "width": 57,
+          "height": 105
+        }
+      },
+      "target": {
+        "left": 278,
+        "top": 438,
+        "width": 50,
+        "height": 78
+      },
+      "placed": {
+        "left": 278,
+        "top": 438,
+        "width": 50,
+        "height": 78
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": true,
+        "rowShift": null,
+        "stretch": false,
+        "wristRegistration": {
+          "from": 414,
+          "join": 450,
+          "overlapEnd": 462,
+          "canonicalSide": "left"
+        }
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/base/handR.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/base/handR.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 292405,
+        "opaque": 2121,
+        "nonTransparent": 2507
+      }
+    },
+    {
+      "kind": "base",
+      "partId": "upperLegL",
+      "reaction": null,
+      "outfit": null,
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-base-parts-sheet-v1-alpha.png",
+        "cellIndex": 15,
+        "grid": [
+          4,
+          5
+        ],
+        "bounds": null
+      },
+      "target": {
+        "left": 112,
+        "top": 522,
+        "width": 82,
+        "height": 195
+      },
+      "placed": null,
+      "processing": {
+        "forceEmpty": true,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [
+          {
+            "d": "M126 520C127 552 128 584 129 616C130 650 132 682 134 708H172C174 682 176 650 177 616C178 584 179 552 180 520Z",
+            "fill": "#fbd5b1",
+            "stroke": "#5a4638",
+            "strokeWidth": 2
+          }
+        ],
+        "eraseRegions": [
+          {
+            "left": 0,
+            "top": 0,
+            "width": 384,
+            "height": 522
+          },
+          {
+            "left": 0,
+            "top": 632,
+            "width": 384,
+            "height": 136
+          }
+        ],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/base/upperLegL.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/base/upperLegL.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 289040,
+        "opaque": 5652,
+        "nonTransparent": 5872
+      }
+    },
+    {
+      "kind": "base",
+      "partId": "lowerLegL",
+      "reaction": null,
+      "outfit": null,
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-base-parts-sheet-v1-alpha.png",
+        "cellIndex": 15,
+        "grid": [
+          4,
+          5
+        ],
+        "bounds": null
+      },
+      "target": {
+        "left": 112,
+        "top": 522,
+        "width": 82,
+        "height": 195
+      },
+      "placed": null,
+      "processing": {
+        "forceEmpty": true,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [
+          {
+            "d": "M126 520C127 552 128 584 129 616C130 650 132 682 134 708H172C174 682 176 650 177 616C178 584 179 552 180 520Z",
+            "fill": "#fbd5b1",
+            "stroke": "#5a4638",
+            "strokeWidth": 2
+          }
+        ],
+        "eraseRegions": [
+          {
+            "left": 0,
+            "top": 0,
+            "width": 384,
+            "height": 610
+          }
+        ],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/base/lowerLegL.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/base/lowerLegL.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 290268,
+        "opaque": 4448,
+        "nonTransparent": 4644
+      }
+    },
+    {
+      "kind": "base",
+      "partId": "footL",
+      "reaction": null,
+      "outfit": null,
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-base-parts-sheet-v1-alpha.png",
+        "cellIndex": 16,
+        "grid": [
+          4,
+          5
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "width": 72,
+          "height": 118
+        }
+      },
+      "target": {
+        "left": 103,
+        "top": 674,
+        "width": 91,
+        "height": 84
+      },
+      "placed": {
+        "left": 103,
+        "top": 674,
+        "width": 91,
+        "height": 84
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/base/footL.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/base/footL.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 292104,
+        "opaque": 2255,
+        "nonTransparent": 2808
+      }
+    },
+    {
+      "kind": "base",
+      "partId": "upperLegR",
+      "reaction": null,
+      "outfit": null,
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-base-parts-sheet-v1-alpha.png",
+        "cellIndex": 18,
+        "grid": [
+          4,
+          5
+        ],
+        "bounds": null
+      },
+      "target": {
+        "left": 190,
+        "top": 522,
+        "width": 82,
+        "height": 195
+      },
+      "placed": null,
+      "processing": {
+        "forceEmpty": true,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [
+          {
+            "d": "M204 520C205 552 206 584 207 616C208 650 210 682 212 708H250C252 682 254 650 255 616C256 584 257 552 258 520Z",
+            "fill": "#fbd5b1",
+            "stroke": "#5a4638",
+            "strokeWidth": 2
+          }
+        ],
+        "eraseRegions": [
+          {
+            "left": 0,
+            "top": 0,
+            "width": 384,
+            "height": 522
+          },
+          {
+            "left": 0,
+            "top": 632,
+            "width": 384,
+            "height": 136
+          }
+        ],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/base/upperLegR.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/base/upperLegR.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 289040,
+        "opaque": 5652,
+        "nonTransparent": 5872
+      }
+    },
+    {
+      "kind": "base",
+      "partId": "lowerLegR",
+      "reaction": null,
+      "outfit": null,
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-base-parts-sheet-v1-alpha.png",
+        "cellIndex": 18,
+        "grid": [
+          4,
+          5
+        ],
+        "bounds": null
+      },
+      "target": {
+        "left": 190,
+        "top": 522,
+        "width": 82,
+        "height": 195
+      },
+      "placed": null,
+      "processing": {
+        "forceEmpty": true,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [
+          {
+            "d": "M204 520C205 552 206 584 207 616C208 650 210 682 212 708H250C252 682 254 650 255 616C256 584 257 552 258 520Z",
+            "fill": "#fbd5b1",
+            "stroke": "#5a4638",
+            "strokeWidth": 2
+          }
+        ],
+        "eraseRegions": [
+          {
+            "left": 0,
+            "top": 0,
+            "width": 384,
+            "height": 610
+          }
+        ],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/base/lowerLegR.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/base/lowerLegR.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 290268,
+        "opaque": 4448,
+        "nonTransparent": 4644
+      }
+    },
+    {
+      "kind": "base",
+      "partId": "footR",
+      "reaction": null,
+      "outfit": null,
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-base-parts-sheet-v1-alpha.png",
+        "cellIndex": 19,
+        "grid": [
+          4,
+          5
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "width": 70,
+          "height": 120
+        }
+      },
+      "target": {
+        "left": 190,
+        "top": 674,
+        "width": 91,
+        "height": 84
+      },
+      "placed": {
+        "left": 190,
+        "top": 674,
+        "width": 91,
+        "height": 84
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/base/footR.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/base/footR.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 292034,
+        "opaque": 2465,
+        "nonTransparent": 2878
+      }
+    },
+    {
+      "kind": "face",
+      "partId": "eyes",
+      "reaction": "neutral",
+      "outfit": null,
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-face-reactions-sheet-v1-alpha.png",
+        "cellIndex": 0,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 94,
+          "top": 201,
+          "width": 226,
+          "height": 58
+        }
+      },
+      "target": {
+        "left": 136,
+        "top": 143,
+        "width": 112,
+        "height": 40
+      },
+      "placed": {
+        "left": 136,
+        "top": 143,
+        "width": 112,
+        "height": 40
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0.35,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/face/neutral/eyes.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/face/neutral/eyes.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 293672,
+        "opaque": 760,
+        "nonTransparent": 1240
+      }
+    },
+    {
+      "kind": "face",
+      "partId": "brows",
+      "reaction": "neutral",
+      "outfit": null,
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-face-reactions-sheet-v1-alpha.png",
+        "cellIndex": 1,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 80,
+          "top": 192,
+          "width": 236,
+          "height": 25
+        }
+      },
+      "target": {
+        "left": 142,
+        "top": 121,
+        "width": 100,
+        "height": 28
+      },
+      "placed": {
+        "left": 142,
+        "top": 121,
+        "width": 100,
+        "height": 28
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/face/neutral/brows.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/face/neutral/brows.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 294395,
+        "opaque": 201,
+        "nonTransparent": 517
+      }
+    },
+    {
+      "kind": "face",
+      "partId": "nose",
+      "reaction": "neutral",
+      "outfit": null,
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-face-reactions-sheet-v1-alpha.png",
+        "cellIndex": 2,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 143,
+          "top": 218,
+          "width": 60,
+          "height": 31
+        }
+      },
+      "target": {
+        "left": 180,
+        "top": 181,
+        "width": 24,
+        "height": 22
+      },
+      "placed": {
+        "left": 180,
+        "top": 181,
+        "width": 24,
+        "height": 22
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/face/neutral/nose.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/face/neutral/nose.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 294659,
+        "opaque": 168,
+        "nonTransparent": 253
+      }
+    },
+    {
+      "kind": "face",
+      "partId": "mouth",
+      "reaction": "neutral",
+      "outfit": null,
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-face-reactions-sheet-v1-alpha.png",
+        "cellIndex": 3,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 83,
+          "top": 223,
+          "width": 132,
+          "height": 31
+        }
+      },
+      "target": {
+        "left": 162,
+        "top": 207,
+        "width": 60,
+        "height": 30
+      },
+      "placed": {
+        "left": 162,
+        "top": 207,
+        "width": 60,
+        "height": 30
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/face/neutral/mouth.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/face/neutral/mouth.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 294447,
+        "opaque": 230,
+        "nonTransparent": 465
+      }
+    },
+    {
+      "kind": "face",
+      "partId": "eyes",
+      "reaction": "pleased",
+      "outfit": null,
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-face-reactions-sheet-v1-alpha.png",
+        "cellIndex": 4,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 95,
+          "top": 148,
+          "width": 225,
+          "height": 55
+        }
+      },
+      "target": {
+        "left": 130,
+        "top": 139,
+        "width": 124,
+        "height": 50
+      },
+      "placed": {
+        "left": 130,
+        "top": 139,
+        "width": 124,
+        "height": 50
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/face/pleased/eyes.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/face/pleased/eyes.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 293834,
+        "opaque": 394,
+        "nonTransparent": 1078
+      }
+    },
+    {
+      "kind": "face",
+      "partId": "brows",
+      "reaction": "pleased",
+      "outfit": null,
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-face-reactions-sheet-v1-alpha.png",
+        "cellIndex": 5,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 77,
+          "top": 99,
+          "width": 240,
+          "height": 31
+        }
+      },
+      "target": {
+        "left": 142,
+        "top": 121,
+        "width": 100,
+        "height": 28
+      },
+      "placed": {
+        "left": 142,
+        "top": 121,
+        "width": 100,
+        "height": 28
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/face/pleased/brows.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/face/pleased/brows.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 294426,
+        "opaque": 183,
+        "nonTransparent": 486
+      }
+    },
+    {
+      "kind": "face",
+      "partId": "nose",
+      "reaction": "pleased",
+      "outfit": null,
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-face-reactions-sheet-v1-alpha.png",
+        "cellIndex": 6,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 143,
+          "top": 165,
+          "width": 59,
+          "height": 31
+        }
+      },
+      "target": {
+        "left": 180,
+        "top": 181,
+        "width": 24,
+        "height": 22
+      },
+      "placed": {
+        "left": 180,
+        "top": 181,
+        "width": 24,
+        "height": 22
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/face/pleased/nose.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/face/pleased/nose.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 294647,
+        "opaque": 175,
+        "nonTransparent": 265
+      }
+    },
+    {
+      "kind": "face",
+      "partId": "mouth",
+      "reaction": "pleased",
+      "outfit": null,
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-face-reactions-sheet-v1-alpha.png",
+        "cellIndex": 7,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 86,
+          "top": 161,
+          "width": 126,
+          "height": 64
+        }
+      },
+      "target": {
+        "left": 162,
+        "top": 207,
+        "width": 60,
+        "height": 30
+      },
+      "placed": {
+        "left": 162,
+        "top": 207,
+        "width": 60,
+        "height": 30
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/face/pleased/mouth.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/face/pleased/mouth.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 293435,
+        "opaque": 1209,
+        "nonTransparent": 1477
+      }
+    },
+    {
+      "kind": "face",
+      "partId": "eyes",
+      "reaction": "worried",
+      "outfit": null,
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-face-reactions-sheet-v1-alpha.png",
+        "cellIndex": 8,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 90,
+          "top": 90,
+          "width": 230,
+          "height": 63
+        }
+      },
+      "target": {
+        "left": 136,
+        "top": 143,
+        "width": 112,
+        "height": 40
+      },
+      "placed": {
+        "left": 136,
+        "top": 143,
+        "width": 112,
+        "height": 40
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0.35,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/face/worried/eyes.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/face/worried/eyes.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 293650,
+        "opaque": 788,
+        "nonTransparent": 1262
+      }
+    },
+    {
+      "kind": "face",
+      "partId": "brows",
+      "reaction": "worried",
+      "outfit": null,
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-face-reactions-sheet-v1-alpha.png",
+        "cellIndex": 9,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 71,
+          "top": 77,
+          "width": 247,
+          "height": 42
+        }
+      },
+      "target": {
+        "left": 142,
+        "top": 121,
+        "width": 100,
+        "height": 28
+      },
+      "placed": {
+        "left": 142,
+        "top": 121,
+        "width": 100,
+        "height": 28
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/face/worried/brows.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/face/worried/brows.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 294420,
+        "opaque": 172,
+        "nonTransparent": 492
+      }
+    },
+    {
+      "kind": "face",
+      "partId": "nose",
+      "reaction": "worried",
+      "outfit": null,
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-face-reactions-sheet-v1-alpha.png",
+        "cellIndex": 10,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 139,
+          "top": 117,
+          "width": 57,
+          "height": 30
+        }
+      },
+      "target": {
+        "left": 180,
+        "top": 181,
+        "width": 24,
+        "height": 22
+      },
+      "placed": {
+        "left": 180,
+        "top": 181,
+        "width": 24,
+        "height": 22
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/face/worried/nose.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/face/worried/nose.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 294643,
+        "opaque": 192,
+        "nonTransparent": 269
+      }
+    },
+    {
+      "kind": "face",
+      "partId": "mouth",
+      "reaction": "worried",
+      "outfit": null,
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-face-reactions-sheet-v1-alpha.png",
+        "cellIndex": 11,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 101,
+          "top": 114,
+          "width": 90,
+          "height": 27
+        }
+      },
+      "target": {
+        "left": 162,
+        "top": 207,
+        "width": 60,
+        "height": 30
+      },
+      "placed": {
+        "left": 162,
+        "top": 207,
+        "width": 60,
+        "height": 30
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/face/worried/mouth.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/face/worried/mouth.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 294204,
+        "opaque": 417,
+        "nonTransparent": 708
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitTorso",
+      "reaction": null,
+      "outfit": "handshake_tv",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-handshake_tv-sheet-v1-alpha.png",
+        "cellIndex": 0,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "width": 324,
+          "height": 312
+        }
+      },
+      "target": {
+        "left": 92,
+        "top": 265,
+        "width": 200,
+        "height": 225
+      },
+      "placed": {
+        "left": 92,
+        "top": 265,
+        "width": 200,
+        "height": 225
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/handshake_tv/outfitTorso.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/handshake_tv/outfitTorso.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 269126,
+        "opaque": 24085,
+        "nonTransparent": 25786
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitUpperArmL",
+      "reaction": null,
+      "outfit": "handshake_tv",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-handshake_tv-sheet-v1-alpha.png",
+        "cellIndex": 1,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": null
+      },
+      "target": {
+        "left": 88,
+        "top": 286,
+        "width": 66,
+        "height": 109
+      },
+      "placed": null,
+      "processing": {
+        "forceEmpty": true,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": true,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/handshake_tv/outfitUpperArmL.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/handshake_tv/outfitUpperArmL.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 294912,
+        "opaque": 0,
+        "nonTransparent": 0
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitLowerArmL",
+      "reaction": null,
+      "outfit": "handshake_tv",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-handshake_tv-sheet-v1-alpha.png",
+        "cellIndex": 2,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": null
+      },
+      "target": {
+        "left": 61,
+        "top": 371,
+        "width": 66,
+        "height": 121
+      },
+      "placed": null,
+      "processing": {
+        "forceEmpty": true,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": true,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/handshake_tv/outfitLowerArmL.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/handshake_tv/outfitLowerArmL.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 294912,
+        "opaque": 0,
+        "nonTransparent": 0
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitUpperArmR",
+      "reaction": null,
+      "outfit": "handshake_tv",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-handshake_tv-sheet-v1-alpha.png",
+        "cellIndex": 3,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": null
+      },
+      "target": {
+        "left": 230,
+        "top": 286,
+        "width": 66,
+        "height": 109
+      },
+      "placed": null,
+      "processing": {
+        "forceEmpty": true,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": true,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/handshake_tv/outfitUpperArmR.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/handshake_tv/outfitUpperArmR.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 294912,
+        "opaque": 0,
+        "nonTransparent": 0
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitLowerArmR",
+      "reaction": null,
+      "outfit": "handshake_tv",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-handshake_tv-sheet-v1-alpha.png",
+        "cellIndex": 4,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": null
+      },
+      "target": {
+        "left": 257,
+        "top": 371,
+        "width": 66,
+        "height": 121
+      },
+      "placed": null,
+      "processing": {
+        "forceEmpty": true,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": true,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/handshake_tv/outfitLowerArmR.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/handshake_tv/outfitLowerArmR.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 294912,
+        "opaque": 0,
+        "nonTransparent": 0
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitUpperLegL",
+      "reaction": null,
+      "outfit": "handshake_tv",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-handshake_tv-sheet-v1-alpha.png",
+        "cellIndex": 5,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "width": 270,
+          "height": 219
+        }
+      },
+      "target": {
+        "left": 90,
+        "top": 418,
+        "width": 204,
+        "height": 180
+      },
+      "placed": {
+        "left": 90,
+        "top": 418,
+        "width": 204,
+        "height": 180
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/handshake_tv/outfitUpperLegL.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/handshake_tv/outfitUpperLegL.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 269046,
+        "opaque": 24547,
+        "nonTransparent": 25866
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitLowerLegL",
+      "reaction": null,
+      "outfit": "handshake_tv",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-handshake_tv-sheet-v1-alpha.png",
+        "cellIndex": 6,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": null
+      },
+      "target": {
+        "left": 112,
+        "top": 552,
+        "width": 87,
+        "height": 143
+      },
+      "placed": null,
+      "processing": {
+        "forceEmpty": true,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": true,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/handshake_tv/outfitLowerLegL.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/handshake_tv/outfitLowerLegL.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 294912,
+        "opaque": 0,
+        "nonTransparent": 0
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitUpperLegR",
+      "reaction": null,
+      "outfit": "handshake_tv",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-handshake_tv-sheet-v1-alpha.png",
+        "cellIndex": 7,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": null
+      },
+      "target": {
+        "left": 181,
+        "top": 426,
+        "width": 100,
+        "height": 174
+      },
+      "placed": null,
+      "processing": {
+        "forceEmpty": true,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": true,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/handshake_tv/outfitUpperLegR.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/handshake_tv/outfitUpperLegR.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 294912,
+        "opaque": 0,
+        "nonTransparent": 0
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitLowerLegR",
+      "reaction": null,
+      "outfit": "handshake_tv",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-handshake_tv-sheet-v1-alpha.png",
+        "cellIndex": 8,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": null
+      },
+      "target": {
+        "left": 185,
+        "top": 552,
+        "width": 87,
+        "height": 143
+      },
+      "placed": null,
+      "processing": {
+        "forceEmpty": true,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": true,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/handshake_tv/outfitLowerLegR.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/handshake_tv/outfitLowerLegR.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 294912,
+        "opaque": 0,
+        "nonTransparent": 0
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitFootL",
+      "reaction": null,
+      "outfit": "handshake_tv",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-handshake_tv-sheet-v1-alpha.png",
+        "cellIndex": 9,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "width": 120,
+          "height": 158
+        }
+      },
+      "target": {
+        "left": 101,
+        "top": 662,
+        "width": 96,
+        "height": 96
+      },
+      "placed": {
+        "left": 101,
+        "top": 662,
+        "width": 96,
+        "height": 96
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/handshake_tv/outfitFootL.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/handshake_tv/outfitFootL.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 288833,
+        "opaque": 5523,
+        "nonTransparent": 6079
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitFootR",
+      "reaction": null,
+      "outfit": "handshake_tv",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-handshake_tv-sheet-v1-alpha.png",
+        "cellIndex": 10,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "width": 120,
+          "height": 157
+        }
+      },
+      "target": {
+        "left": 187,
+        "top": 662,
+        "width": 96,
+        "height": 96
+      },
+      "placed": {
+        "left": 187,
+        "top": 662,
+        "width": 96,
+        "height": 96
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/handshake_tv/outfitFootR.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/handshake_tv/outfitFootR.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 288771,
+        "opaque": 5653,
+        "nonTransparent": 6141
+      }
+    },
+    {
+      "kind": "accessory",
+      "partId": "outfitAccessory",
+      "reaction": null,
+      "outfit": "handshake_tv",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-handshake_tv-sheet-v1-alpha.png",
+        "cellIndex": 11,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "width": 70,
+          "height": 126
+        }
+      },
+      "target": {
+        "left": 249,
+        "top": 36,
+        "width": 82,
+        "height": 102
+      },
+      "placed": {
+        "left": 249,
+        "top": 36,
+        "width": 82,
+        "height": 102
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/handshake_tv/outfitAccessory.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/handshake_tv/outfitAccessory.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 291010,
+        "opaque": 3280,
+        "nonTransparent": 3902
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitTorso",
+      "reaction": null,
+      "outfit": "training",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-training-sheet-v1-alpha.png",
+        "cellIndex": 0,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "width": 411,
+          "height": 375
+        }
+      },
+      "target": {
+        "left": 92,
+        "top": 265,
+        "width": 200,
+        "height": 225
+      },
+      "placed": {
+        "left": 92,
+        "top": 265,
+        "width": 200,
+        "height": 225
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/training/outfitTorso.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/training/outfitTorso.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 268317,
+        "opaque": 23877,
+        "nonTransparent": 26595
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitUpperArmL",
+      "reaction": null,
+      "outfit": "training",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-training-sheet-v1-alpha.png",
+        "cellIndex": 1,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": null
+      },
+      "target": {
+        "left": 88,
+        "top": 286,
+        "width": 66,
+        "height": 109
+      },
+      "placed": null,
+      "processing": {
+        "forceEmpty": true,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": true,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/training/outfitUpperArmL.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/training/outfitUpperArmL.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 294912,
+        "opaque": 0,
+        "nonTransparent": 0
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitLowerArmL",
+      "reaction": null,
+      "outfit": "training",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-training-sheet-v1-alpha.png",
+        "cellIndex": 2,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": null
+      },
+      "target": {
+        "left": 61,
+        "top": 371,
+        "width": 66,
+        "height": 121
+      },
+      "placed": null,
+      "processing": {
+        "forceEmpty": true,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": true,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/training/outfitLowerArmL.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/training/outfitLowerArmL.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 294912,
+        "opaque": 0,
+        "nonTransparent": 0
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitUpperArmR",
+      "reaction": null,
+      "outfit": "training",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-training-sheet-v1-alpha.png",
+        "cellIndex": 3,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": null
+      },
+      "target": {
+        "left": 230,
+        "top": 286,
+        "width": 66,
+        "height": 109
+      },
+      "placed": null,
+      "processing": {
+        "forceEmpty": true,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": true,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/training/outfitUpperArmR.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/training/outfitUpperArmR.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 294912,
+        "opaque": 0,
+        "nonTransparent": 0
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitLowerArmR",
+      "reaction": null,
+      "outfit": "training",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-training-sheet-v1-alpha.png",
+        "cellIndex": 4,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": null
+      },
+      "target": {
+        "left": 257,
+        "top": 371,
+        "width": 66,
+        "height": 121
+      },
+      "placed": null,
+      "processing": {
+        "forceEmpty": true,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": true,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/training/outfitLowerArmR.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/training/outfitLowerArmR.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 294912,
+        "opaque": 0,
+        "nonTransparent": 0
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitUpperLegL",
+      "reaction": null,
+      "outfit": "training",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/manual/training-pants-full-v2.png",
+        "cellIndex": 0,
+        "grid": [
+          1,
+          1
+        ],
+        "bounds": {
+          "left": 170,
+          "top": 74,
+          "width": 683,
+          "height": 1350
+        }
+      },
+      "target": {
+        "left": 101,
+        "top": 410,
+        "width": 182,
+        "height": 292
+      },
+      "placed": {
+        "left": 101,
+        "top": 410,
+        "width": 182,
+        "height": 292
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/training/outfitUpperLegL.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/training/outfitUpperLegL.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 256264,
+        "opaque": 25733,
+        "nonTransparent": 38648
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitLowerLegL",
+      "reaction": null,
+      "outfit": "training",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-training-sheet-v1-alpha.png",
+        "cellIndex": 6,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": null
+      },
+      "target": {
+        "left": 112,
+        "top": 552,
+        "width": 87,
+        "height": 143
+      },
+      "placed": null,
+      "processing": {
+        "forceEmpty": true,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": true,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/training/outfitLowerLegL.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/training/outfitLowerLegL.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 294912,
+        "opaque": 0,
+        "nonTransparent": 0
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitUpperLegR",
+      "reaction": null,
+      "outfit": "training",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-training-sheet-v1-alpha.png",
+        "cellIndex": 7,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": null
+      },
+      "target": {
+        "left": 181,
+        "top": 426,
+        "width": 100,
+        "height": 174
+      },
+      "placed": null,
+      "processing": {
+        "forceEmpty": true,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": true,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/training/outfitUpperLegR.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/training/outfitUpperLegR.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 294912,
+        "opaque": 0,
+        "nonTransparent": 0
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitLowerLegR",
+      "reaction": null,
+      "outfit": "training",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-training-sheet-v1-alpha.png",
+        "cellIndex": 8,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": null
+      },
+      "target": {
+        "left": 185,
+        "top": 552,
+        "width": 87,
+        "height": 143
+      },
+      "placed": null,
+      "processing": {
+        "forceEmpty": true,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": true,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/training/outfitLowerLegR.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/training/outfitLowerLegR.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 294912,
+        "opaque": 0,
+        "nonTransparent": 0
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitFootL",
+      "reaction": null,
+      "outfit": "training",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-training-sheet-v1-alpha.png",
+        "cellIndex": 9,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "width": 170,
+          "height": 199
+        }
+      },
+      "target": {
+        "left": 101,
+        "top": 662,
+        "width": 96,
+        "height": 96
+      },
+      "placed": {
+        "left": 101,
+        "top": 662,
+        "width": 96,
+        "height": 96
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/training/outfitFootL.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/training/outfitFootL.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 288281,
+        "opaque": 5169,
+        "nonTransparent": 6631
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitFootR",
+      "reaction": null,
+      "outfit": "training",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-training-sheet-v1-alpha.png",
+        "cellIndex": 10,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "width": 166,
+          "height": 201
+        }
+      },
+      "target": {
+        "left": 187,
+        "top": 662,
+        "width": 96,
+        "height": 96
+      },
+      "placed": {
+        "left": 187,
+        "top": 662,
+        "width": 96,
+        "height": 96
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/training/outfitFootR.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/training/outfitFootR.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 288590,
+        "opaque": 4888,
+        "nonTransparent": 6322
+      }
+    },
+    {
+      "kind": "accessory",
+      "partId": "outfitAccessory",
+      "reaction": null,
+      "outfit": "training",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-training-sheet-v1-alpha.png",
+        "cellIndex": 11,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "width": 102,
+          "height": 151
+        }
+      },
+      "target": {
+        "left": 249,
+        "top": 36,
+        "width": 82,
+        "height": 102
+      },
+      "placed": {
+        "left": 249,
+        "top": 36,
+        "width": 82,
+        "height": 102
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/training/outfitAccessory.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/training/outfitAccessory.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 290299,
+        "opaque": 2041,
+        "nonTransparent": 4613
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitTorso",
+      "reaction": null,
+      "outfit": "concert_music",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-concert_music-sheet-v1-alpha.png",
+        "cellIndex": 0,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "width": 302,
+          "height": 383
+        }
+      },
+      "target": {
+        "left": 82,
+        "top": 253,
+        "width": 220,
+        "height": 330
+      },
+      "placed": {
+        "left": 82,
+        "top": 253,
+        "width": 220,
+        "height": 330
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/concert_music/outfitTorso.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/concert_music/outfitTorso.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 255557,
+        "opaque": 36999,
+        "nonTransparent": 39355
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitUpperArmL",
+      "reaction": null,
+      "outfit": "concert_music",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-concert_music-sheet-v1-alpha.png",
+        "cellIndex": 1,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": null
+      },
+      "target": {
+        "left": 88,
+        "top": 286,
+        "width": 66,
+        "height": 109
+      },
+      "placed": null,
+      "processing": {
+        "forceEmpty": true,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": true,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/concert_music/outfitUpperArmL.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/concert_music/outfitUpperArmL.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 294912,
+        "opaque": 0,
+        "nonTransparent": 0
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitLowerArmL",
+      "reaction": null,
+      "outfit": "concert_music",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-concert_music-sheet-v1-alpha.png",
+        "cellIndex": 2,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": null
+      },
+      "target": {
+        "left": 61,
+        "top": 371,
+        "width": 66,
+        "height": 121
+      },
+      "placed": null,
+      "processing": {
+        "forceEmpty": true,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": true,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/concert_music/outfitLowerArmL.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/concert_music/outfitLowerArmL.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 294912,
+        "opaque": 0,
+        "nonTransparent": 0
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitUpperArmR",
+      "reaction": null,
+      "outfit": "concert_music",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-concert_music-sheet-v1-alpha.png",
+        "cellIndex": 3,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": null
+      },
+      "target": {
+        "left": 230,
+        "top": 286,
+        "width": 66,
+        "height": 109
+      },
+      "placed": null,
+      "processing": {
+        "forceEmpty": true,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": true,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/concert_music/outfitUpperArmR.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/concert_music/outfitUpperArmR.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 294912,
+        "opaque": 0,
+        "nonTransparent": 0
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitLowerArmR",
+      "reaction": null,
+      "outfit": "concert_music",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-concert_music-sheet-v1-alpha.png",
+        "cellIndex": 4,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": null
+      },
+      "target": {
+        "left": 257,
+        "top": 371,
+        "width": 66,
+        "height": 121
+      },
+      "placed": null,
+      "processing": {
+        "forceEmpty": true,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": true,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/concert_music/outfitLowerArmR.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/concert_music/outfitLowerArmR.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 294912,
+        "opaque": 0,
+        "nonTransparent": 0
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitUpperLegL",
+      "reaction": null,
+      "outfit": "concert_music",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-concert_music-sheet-v1-alpha.png",
+        "cellIndex": 5,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": null
+      },
+      "target": {
+        "left": 103,
+        "top": 426,
+        "width": 100,
+        "height": 174
+      },
+      "placed": null,
+      "processing": {
+        "forceEmpty": true,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": true,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/concert_music/outfitUpperLegL.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/concert_music/outfitUpperLegL.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 294912,
+        "opaque": 0,
+        "nonTransparent": 0
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitLowerLegL",
+      "reaction": null,
+      "outfit": "concert_music",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-concert_music-sheet-v1-alpha.png",
+        "cellIndex": 6,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": null
+      },
+      "target": {
+        "left": 112,
+        "top": 552,
+        "width": 87,
+        "height": 143
+      },
+      "placed": null,
+      "processing": {
+        "forceEmpty": true,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": true,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/concert_music/outfitLowerLegL.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/concert_music/outfitLowerLegL.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 294912,
+        "opaque": 0,
+        "nonTransparent": 0
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitUpperLegR",
+      "reaction": null,
+      "outfit": "concert_music",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-concert_music-sheet-v1-alpha.png",
+        "cellIndex": 7,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": null
+      },
+      "target": {
+        "left": 181,
+        "top": 426,
+        "width": 100,
+        "height": 174
+      },
+      "placed": null,
+      "processing": {
+        "forceEmpty": true,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": true,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/concert_music/outfitUpperLegR.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/concert_music/outfitUpperLegR.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 294912,
+        "opaque": 0,
+        "nonTransparent": 0
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitLowerLegR",
+      "reaction": null,
+      "outfit": "concert_music",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-concert_music-sheet-v1-alpha.png",
+        "cellIndex": 8,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": null
+      },
+      "target": {
+        "left": 185,
+        "top": 552,
+        "width": 87,
+        "height": 143
+      },
+      "placed": null,
+      "processing": {
+        "forceEmpty": true,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": true,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/concert_music/outfitLowerLegR.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/concert_music/outfitLowerLegR.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 294912,
+        "opaque": 0,
+        "nonTransparent": 0
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitFootL",
+      "reaction": null,
+      "outfit": "concert_music",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-concert_music-sheet-v1-alpha.png",
+        "cellIndex": 9,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "width": 90,
+          "height": 233
+        }
+      },
+      "target": {
+        "left": 109,
+        "top": 570,
+        "width": 82,
+        "height": 188
+      },
+      "placed": {
+        "left": 109,
+        "top": 570,
+        "width": 82,
+        "height": 188
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/concert_music/outfitFootL.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/concert_music/outfitFootL.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 283122,
+        "opaque": 10731,
+        "nonTransparent": 11790
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitFootR",
+      "reaction": null,
+      "outfit": "concert_music",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-concert_music-sheet-v1-alpha.png",
+        "cellIndex": 10,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "width": 89,
+          "height": 233
+        }
+      },
+      "target": {
+        "left": 193,
+        "top": 570,
+        "width": 82,
+        "height": 188
+      },
+      "placed": {
+        "left": 193,
+        "top": 570,
+        "width": 82,
+        "height": 188
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/concert_music/outfitFootR.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/concert_music/outfitFootR.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 283122,
+        "opaque": 10831,
+        "nonTransparent": 11790
+      }
+    },
+    {
+      "kind": "accessory",
+      "partId": "outfitAccessory",
+      "reaction": null,
+      "outfit": "concert_music",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-concert_music-sheet-v1-alpha.png",
+        "cellIndex": 11,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "width": 153,
+          "height": 249
+        }
+      },
+      "target": {
+        "left": 249,
+        "top": 36,
+        "width": 82,
+        "height": 102
+      },
+      "placed": {
+        "left": 249,
+        "top": 36,
+        "width": 82,
+        "height": 102
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/concert_music/outfitAccessory.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/concert_music/outfitAccessory.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 291446,
+        "opaque": 2889,
+        "nonTransparent": 3466
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitTorso",
+      "reaction": null,
+      "outfit": "theater",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-theater-sheet-v1-alpha.png",
+        "cellIndex": 0,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "width": 286,
+          "height": 303
+        }
+      },
+      "target": {
+        "left": 92,
+        "top": 265,
+        "width": 200,
+        "height": 225
+      },
+      "placed": {
+        "left": 92,
+        "top": 265,
+        "width": 200,
+        "height": 225
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/theater/outfitTorso.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/theater/outfitTorso.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 266670,
+        "opaque": 26447,
+        "nonTransparent": 28242
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitUpperArmL",
+      "reaction": null,
+      "outfit": "theater",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-theater-sheet-v1-alpha.png",
+        "cellIndex": 1,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "width": 123,
+          "height": 276
+        }
+      },
+      "target": {
+        "left": 70,
+        "top": 294,
+        "width": 80,
+        "height": 206
+      },
+      "placed": {
+        "left": 70,
+        "top": 294,
+        "width": 80,
+        "height": 206
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/theater/outfitUpperArmL.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/theater/outfitUpperArmL.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 287142,
+        "opaque": 6929,
+        "nonTransparent": 7770
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitLowerArmL",
+      "reaction": null,
+      "outfit": "theater",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-theater-sheet-v1-alpha.png",
+        "cellIndex": 2,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": null
+      },
+      "target": {
+        "left": 61,
+        "top": 371,
+        "width": 66,
+        "height": 121
+      },
+      "placed": null,
+      "processing": {
+        "forceEmpty": true,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": true,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/theater/outfitLowerArmL.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/theater/outfitLowerArmL.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 294912,
+        "opaque": 0,
+        "nonTransparent": 0
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitUpperArmR",
+      "reaction": null,
+      "outfit": "theater",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-theater-sheet-v1-alpha.png",
+        "cellIndex": 3,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "width": 123,
+          "height": 265
+        }
+      },
+      "target": {
+        "left": 234,
+        "top": 294,
+        "width": 80,
+        "height": 206
+      },
+      "placed": {
+        "left": 234,
+        "top": 294,
+        "width": 80,
+        "height": 206
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/theater/outfitUpperArmR.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/theater/outfitUpperArmR.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 287544,
+        "opaque": 6563,
+        "nonTransparent": 7368
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitLowerArmR",
+      "reaction": null,
+      "outfit": "theater",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-theater-sheet-v1-alpha.png",
+        "cellIndex": 4,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": null
+      },
+      "target": {
+        "left": 257,
+        "top": 371,
+        "width": 66,
+        "height": 121
+      },
+      "placed": null,
+      "processing": {
+        "forceEmpty": true,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": true,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/theater/outfitLowerArmR.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/theater/outfitLowerArmR.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 294912,
+        "opaque": 0,
+        "nonTransparent": 0
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitUpperLegL",
+      "reaction": null,
+      "outfit": "theater",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-theater-sheet-v1-alpha.png",
+        "cellIndex": 5,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "width": 343,
+          "height": 231
+        }
+      },
+      "target": {
+        "left": 90,
+        "top": 420,
+        "width": 204,
+        "height": 172
+      },
+      "placed": {
+        "left": 90,
+        "top": 420,
+        "width": 204,
+        "height": 172
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/theater/outfitUpperLegL.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/theater/outfitUpperLegL.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 274075,
+        "opaque": 19583,
+        "nonTransparent": 20837
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitLowerLegL",
+      "reaction": null,
+      "outfit": "theater",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-theater-sheet-v1-alpha.png",
+        "cellIndex": 6,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "width": 108,
+          "height": 229
+        }
+      },
+      "target": {
+        "left": 105,
+        "top": 535,
+        "width": 90,
+        "height": 175
+      },
+      "placed": {
+        "left": 105,
+        "top": 535,
+        "width": 90,
+        "height": 175
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/theater/outfitLowerLegL.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/theater/outfitLowerLegL.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 283613,
+        "opaque": 10186,
+        "nonTransparent": 11299
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitUpperLegR",
+      "reaction": null,
+      "outfit": "theater",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-theater-sheet-v1-alpha.png",
+        "cellIndex": 7,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": null
+      },
+      "target": {
+        "left": 181,
+        "top": 426,
+        "width": 100,
+        "height": 174
+      },
+      "placed": null,
+      "processing": {
+        "forceEmpty": true,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": true,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/theater/outfitUpperLegR.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/theater/outfitUpperLegR.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 294912,
+        "opaque": 0,
+        "nonTransparent": 0
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitLowerLegR",
+      "reaction": null,
+      "outfit": "theater",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-theater-sheet-v1-alpha.png",
+        "cellIndex": 8,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "width": 107,
+          "height": 229
+        }
+      },
+      "target": {
+        "left": 189,
+        "top": 535,
+        "width": 90,
+        "height": 175
+      },
+      "placed": {
+        "left": 189,
+        "top": 535,
+        "width": 90,
+        "height": 175
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/theater/outfitLowerLegR.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/theater/outfitLowerLegR.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 283303,
+        "opaque": 10526,
+        "nonTransparent": 11609
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitFootL",
+      "reaction": null,
+      "outfit": "theater",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-theater-sheet-v1-alpha.png",
+        "cellIndex": 10,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "width": 128,
+          "height": 176
+        }
+      },
+      "target": {
+        "left": 101,
+        "top": 662,
+        "width": 96,
+        "height": 96
+      },
+      "placed": {
+        "left": 101,
+        "top": 662,
+        "width": 96,
+        "height": 96
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/theater/outfitFootL.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/theater/outfitFootL.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 289762,
+        "opaque": 4545,
+        "nonTransparent": 5150
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitFootR",
+      "reaction": null,
+      "outfit": "theater",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-theater-sheet-v1-alpha.png",
+        "cellIndex": 9,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "width": 125,
+          "height": 175
+        }
+      },
+      "target": {
+        "left": 187,
+        "top": 662,
+        "width": 96,
+        "height": 96
+      },
+      "placed": {
+        "left": 187,
+        "top": 662,
+        "width": 96,
+        "height": 96
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/theater/outfitFootR.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/theater/outfitFootR.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 289900,
+        "opaque": 4470,
+        "nonTransparent": 5012
+      }
+    },
+    {
+      "kind": "accessory",
+      "partId": "outfitAccessory",
+      "reaction": null,
+      "outfit": "theater",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-theater-sheet-v1-alpha.png",
+        "cellIndex": 11,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "width": 120,
+          "height": 159
+        }
+      },
+      "target": {
+        "left": 249,
+        "top": 36,
+        "width": 82,
+        "height": 102
+      },
+      "placed": {
+        "left": 249,
+        "top": 36,
+        "width": 82,
+        "height": 102
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/theater/outfitAccessory.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/theater/outfitAccessory.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 290295,
+        "opaque": 3966,
+        "nonTransparent": 4617
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitTorso",
+      "reaction": null,
+      "outfit": "mv_other",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-mv_other-sheet-v1-alpha.png",
+        "cellIndex": 0,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "width": 370,
+          "height": 259
+        }
+      },
+      "target": {
+        "left": 96,
+        "top": 287,
+        "width": 196,
+        "height": 148
+      },
+      "placed": {
+        "left": 96,
+        "top": 287,
+        "width": 196,
+        "height": 148
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": true
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/mv_other/outfitTorso.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/mv_other/outfitTorso.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 276473,
+        "opaque": 16887,
+        "nonTransparent": 18439
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitUpperArmL",
+      "reaction": null,
+      "outfit": "mv_other",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-mv_other-sheet-v1-alpha.png",
+        "cellIndex": 1,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "width": 145,
+          "height": 162
+        }
+      },
+      "target": {
+        "left": 104,
+        "top": 300,
+        "width": 48,
+        "height": 90
+      },
+      "placed": {
+        "left": 104,
+        "top": 300,
+        "width": 48,
+        "height": 90
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/mv_other/outfitUpperArmL.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/mv_other/outfitUpperArmL.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 292971,
+        "opaque": 1600,
+        "nonTransparent": 1941
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitLowerArmL",
+      "reaction": null,
+      "outfit": "mv_other",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-mv_other-sheet-v1-alpha.png",
+        "cellIndex": 2,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": null
+      },
+      "target": {
+        "left": 61,
+        "top": 371,
+        "width": 66,
+        "height": 121
+      },
+      "placed": null,
+      "processing": {
+        "forceEmpty": true,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": true,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/mv_other/outfitLowerArmL.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/mv_other/outfitLowerArmL.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 294912,
+        "opaque": 0,
+        "nonTransparent": 0
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitUpperArmR",
+      "reaction": null,
+      "outfit": "mv_other",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-mv_other-sheet-v1-alpha.png",
+        "cellIndex": 3,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "width": 123,
+          "height": 168
+        }
+      },
+      "target": {
+        "left": 232,
+        "top": 300,
+        "width": 48,
+        "height": 90
+      },
+      "placed": {
+        "left": 232,
+        "top": 300,
+        "width": 48,
+        "height": 90
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/mv_other/outfitUpperArmR.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/mv_other/outfitUpperArmR.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 292392,
+        "opaque": 2124,
+        "nonTransparent": 2520
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitLowerArmR",
+      "reaction": null,
+      "outfit": "mv_other",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-mv_other-sheet-v1-alpha.png",
+        "cellIndex": 4,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": null
+      },
+      "target": {
+        "left": 257,
+        "top": 371,
+        "width": 66,
+        "height": 121
+      },
+      "placed": null,
+      "processing": {
+        "forceEmpty": true,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": true,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/mv_other/outfitLowerArmR.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/mv_other/outfitLowerArmR.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 294912,
+        "opaque": 0,
+        "nonTransparent": 0
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitUpperLegL",
+      "reaction": null,
+      "outfit": "mv_other",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-mv_other-sheet-v1-alpha.png",
+        "cellIndex": 5,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "width": 282,
+          "height": 290
+        }
+      },
+      "target": {
+        "left": 90,
+        "top": 410,
+        "width": 204,
+        "height": 190
+      },
+      "placed": {
+        "left": 90,
+        "top": 410,
+        "width": 204,
+        "height": 190
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": {
+          "fromY": 410,
+          "toY": 600,
+          "fromX": -32,
+          "toX": 0
+        },
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/mv_other/outfitUpperLegL.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/mv_other/outfitUpperLegL.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 268229,
+        "opaque": 25113,
+        "nonTransparent": 26683
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitLowerLegL",
+      "reaction": null,
+      "outfit": "mv_other",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-mv_other-sheet-v1-alpha.png",
+        "cellIndex": 6,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": null
+      },
+      "target": {
+        "left": 112,
+        "top": 552,
+        "width": 87,
+        "height": 143
+      },
+      "placed": null,
+      "processing": {
+        "forceEmpty": true,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": true,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/mv_other/outfitLowerLegL.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/mv_other/outfitLowerLegL.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 294912,
+        "opaque": 0,
+        "nonTransparent": 0
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitUpperLegR",
+      "reaction": null,
+      "outfit": "mv_other",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-mv_other-sheet-v1-alpha.png",
+        "cellIndex": 7,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": null
+      },
+      "target": {
+        "left": 181,
+        "top": 426,
+        "width": 100,
+        "height": 174
+      },
+      "placed": null,
+      "processing": {
+        "forceEmpty": true,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": true,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/mv_other/outfitUpperLegR.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/mv_other/outfitUpperLegR.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 294912,
+        "opaque": 0,
+        "nonTransparent": 0
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitLowerLegR",
+      "reaction": null,
+      "outfit": "mv_other",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-mv_other-sheet-v1-alpha.png",
+        "cellIndex": 8,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": null
+      },
+      "target": {
+        "left": 185,
+        "top": 552,
+        "width": 87,
+        "height": 143
+      },
+      "placed": null,
+      "processing": {
+        "forceEmpty": true,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": true,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/mv_other/outfitLowerLegR.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/mv_other/outfitLowerLegR.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 294912,
+        "opaque": 0,
+        "nonTransparent": 0
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitFootL",
+      "reaction": null,
+      "outfit": "mv_other",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-mv_other-sheet-v1-alpha.png",
+        "cellIndex": 9,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "width": 158,
+          "height": 225
+        }
+      },
+      "target": {
+        "left": 101,
+        "top": 662,
+        "width": 96,
+        "height": 96
+      },
+      "placed": {
+        "left": 101,
+        "top": 662,
+        "width": 96,
+        "height": 96
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": {
+          "fromY": 662,
+          "toY": 758,
+          "fromX": -10,
+          "toX": 0
+        },
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/mv_other/outfitFootL.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/mv_other/outfitFootL.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 289709,
+        "opaque": 4549,
+        "nonTransparent": 5203
+      }
+    },
+    {
+      "kind": "outfit",
+      "partId": "outfitFootR",
+      "reaction": null,
+      "outfit": "mv_other",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-mv_other-sheet-v1-alpha.png",
+        "cellIndex": 9,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "width": 158,
+          "height": 225
+        }
+      },
+      "target": {
+        "left": 187,
+        "top": 662,
+        "width": 96,
+        "height": 96
+      },
+      "placed": {
+        "left": 187,
+        "top": 662,
+        "width": 96,
+        "height": 96
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": true,
+        "rowShift": {
+          "fromY": 662,
+          "toY": 758,
+          "fromX": 10,
+          "toX": 0
+        },
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/mv_other/outfitFootR.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/mv_other/outfitFootR.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 289709,
+        "opaque": 4549,
+        "nonTransparent": 5203
+      }
+    },
+    {
+      "kind": "accessory",
+      "partId": "outfitAccessory",
+      "reaction": null,
+      "outfit": "mv_other",
+      "source": {
+        "sheet": "./assets/v3/avatars/1/production/modular/source-sheets/member-1-outfit-mv_other-sheet-v1-alpha.png",
+        "cellIndex": 11,
+        "grid": [
+          4,
+          3
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "width": 126,
+          "height": 243
+        }
+      },
+      "target": {
+        "left": 249,
+        "top": 36,
+        "width": 82,
+        "height": 102
+      },
+      "placed": {
+        "left": 249,
+        "top": 36,
+        "width": 82,
+        "height": 102
+      },
+      "processing": {
+        "forceEmpty": false,
+        "sourceTrimTopRatio": 0,
+        "sourceTrimBottomRatio": 0,
+        "solidFill": null,
+        "underlayShapes": [],
+        "underlayPaths": [],
+        "eraseRegions": [],
+        "alphaFadeOut": null,
+        "alphaClipPath": null,
+        "flipX": false,
+        "rowShift": null,
+        "stretch": false
+      },
+      "empty": false,
+      "png": "./assets/v3/avatars/1/production/modular/v1/outfits/mv_other/outfitAccessory.png",
+      "webp": "./assets/v3/avatars/1/production/modular/v1/outfits/mv_other/outfitAccessory.webp",
+      "alpha": {
+        "width": 384,
+        "height": 768,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparent": 291610,
+        "opaque": 2668,
+        "nonTransparent": 3302
+      }
+    }
+  ]
+}

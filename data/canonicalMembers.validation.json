@@ -1,0 +1,1850 @@
+{
+    "schemaVersion":  "1.0.0",
+    "builtAt":  "2026-04-14T06:37:55.2611271Z",
+    "sourcePaths":  {
+                        "fanQuest":  "C:\\Users\\Jason\\Desktop\\AKB_mini_games_2026\\members.json",
+                        "penlight":  "C:\\Users\\Jason\\Desktop\\AKB48 ペンライトカラー表\\members.json",
+                        "ticketGenerator":  "C:\\Users\\Jason\\Desktop\\48-ticket-generator\\members.json",
+                        "mbtiGemini":  "C:\\Users\\Jason\\Desktop\\AKB MBTI\\Gemini\\members.json",
+                        "mbtiChatgpt":  "C:\\Users\\Jason\\Desktop\\AKB MBTI\\CHATGPT\\members.json"
+                    },
+    "acceptance":  {
+                       "passed":  true,
+                       "blockingIssueCount":  0,
+                       "warningCount":  1
+                   },
+    "summary":  {
+                    "fanQuestCount":  51,
+                    "penlightCount":  51,
+                    "ticketGeneratorCount":  52,
+                    "mbtiGeminiCount":  51,
+                    "mbtiChatgptCount":  48,
+                    "canonicalCount":  51,
+                    "validCount":  51,
+                    "invalidCount":  0,
+                    "warningCount":  0,
+                    "membersWithWarningsCount":  0,
+                    "runtimeValidCount":  51,
+                    "runtimeInvalidCount":  0,
+                    "runtimeWarningCount":  0,
+                    "runtimeMembersWithWarningsCount":  0,
+                    "projectionValidCount":  51,
+                    "projectionInvalidCount":  0,
+                    "projectionWarningCount":  0,
+                    "projectionMembersWithWarningsCount":  0
+                },
+    "duplicates":  {
+                       "officialIds":  [
+
+                                       ],
+                       "canonicalKeys":  [
+
+                                         ],
+                       "profileIds":  [
+
+                                      ]
+                   },
+    "missing":  {
+                    "officialId":  [
+
+                                   ],
+                    "image":  [
+
+                              ],
+                    "penlightColors":  [
+
+                                       ],
+                    "personality":  [
+
+                                    ],
+                    "bySource":  {
+                                     "fanQuest":  {
+
+                                                  },
+                                     "penlight":  {
+
+                                                  },
+                                     "ticketGenerator":  {
+
+                                                         },
+                                     "mbtiGemini":  {
+
+                                                    },
+                                     "mbtiChatgpt":  [
+                                                         {
+                                                             "canonicalKey":  "行天優莉奈",
+                                                             "profileId":  "13",
+                                                             "officialId":  "13",
+                                                             "name_ja":  "行天 優莉奈",
+                                                             "generation":  "Team 8"
+                                                         },
+                                                         {
+                                                             "canonicalKey":  "黒須遥香",
+                                                             "profileId":  "21",
+                                                             "officialId":  "21",
+                                                             "name_ja":  "黒須 遥香",
+                                                             "generation":  "16期生"
+                                                         },
+                                                         {
+                                                             "canonicalKey":  "山根涼羽",
+                                                             "profileId":  "22",
+                                                             "officialId":  "22",
+                                                             "name_ja":  "山根 涼羽",
+                                                             "generation":  "16期生"
+                                                         }
+                                                     ]
+                                 }
+                },
+    "coverage":  {
+                     "bySource":  {
+                                      "fanQuest":  51,
+                                      "penlight":  51,
+                                      "ticketGenerator":  51,
+                                      "mbtiGemini":  51,
+                                      "mbtiChatgpt":  48
+                                  },
+                     "generationBreakdown":  {
+                                                 "13期生":  1,
+                                                 "15期生":  2,
+                                                 "Team 8":  9,
+                                                 "ドラフト":  2,
+                                                 "16期生":  7,
+                                                 "17期生":  9,
+                                                 "18期生":  8,
+                                                 "19期生":  5,
+                                                 "20期生":  3,
+                                                 "21期生":  5
+                                             },
+                     "sourceOnlyMembers":  [
+
+                                           ],
+                     "coverageMatrix":  [
+                                            {
+                                                "canonicalKey":  "岩立沙穂",
+                                                "profileId":  "1",
+                                                "officialId":  "1",
+                                                "name_ja":  "岩立 沙穂",
+                                                "generation":  "13期生",
+                                                "generationGroup":  "13期生",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "福岡聖菜",
+                                                "profileId":  "3",
+                                                "officialId":  "3",
+                                                "name_ja":  "福岡 聖菜",
+                                                "generation":  "15期生",
+                                                "generationGroup":  "15期生",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "向井地美音",
+                                                "profileId":  "4",
+                                                "officialId":  "4",
+                                                "name_ja":  "向井地 美音",
+                                                "generation":  "15期生",
+                                                "generationGroup":  "15期生",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "小栗有以",
+                                                "profileId":  "5",
+                                                "officialId":  "5",
+                                                "name_ja":  "小栗 有以",
+                                                "generation":  "Team 8",
+                                                "generationGroup":  "Team 8",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "倉野尾成美",
+                                                "profileId":  "6",
+                                                "officialId":  "6",
+                                                "name_ja":  "倉野尾 成美",
+                                                "generation":  "Team 8",
+                                                "generationGroup":  "Team 8",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "下尾みう",
+                                                "profileId":  "8",
+                                                "officialId":  "8",
+                                                "name_ja":  "下尾 みう",
+                                                "generation":  "Team 8",
+                                                "generationGroup":  "Team 8",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "髙橋彩音",
+                                                "profileId":  "9",
+                                                "officialId":  "9",
+                                                "name_ja":  "髙橋 彩音",
+                                                "generation":  "Team 8",
+                                                "generationGroup":  "Team 8",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "永野芹佳",
+                                                "profileId":  "11",
+                                                "officialId":  "11",
+                                                "name_ja":  "永野 芹佳",
+                                                "generation":  "Team 8",
+                                                "generationGroup":  "Team 8",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "橋本陽菜",
+                                                "profileId":  "12",
+                                                "officialId":  "12",
+                                                "name_ja":  "橋本 陽菜",
+                                                "generation":  "Team 8",
+                                                "generationGroup":  "Team 8",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "行天優莉奈",
+                                                "profileId":  "13",
+                                                "officialId":  "13",
+                                                "name_ja":  "行天 優莉奈",
+                                                "generation":  "Team 8",
+                                                "generationGroup":  "Team 8",
+                                                "sourceCount":  4,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "千葉恵里",
+                                                "profileId":  "14",
+                                                "officialId":  "14",
+                                                "name_ja":  "千葉 恵里",
+                                                "generation":  "ドラフト2期生",
+                                                "generationGroup":  "ドラフト",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "鈴木くるみ",
+                                                "profileId":  "16",
+                                                "officialId":  "16",
+                                                "name_ja":  "鈴木 くるみ",
+                                                "generation":  "16期生",
+                                                "generationGroup":  "16期生",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "田口愛佳",
+                                                "profileId":  "17",
+                                                "officialId":  "17",
+                                                "name_ja":  "田口 愛佳",
+                                                "generation":  "16期生",
+                                                "generationGroup":  "16期生",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "長友彩海",
+                                                "profileId":  "18",
+                                                "officialId":  "18",
+                                                "name_ja":  "長友 彩海",
+                                                "generation":  "16期生",
+                                                "generationGroup":  "16期生",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "武藤小麟",
+                                                "profileId":  "19",
+                                                "officialId":  "19",
+                                                "name_ja":  "武藤 小麟",
+                                                "generation":  "16期生",
+                                                "generationGroup":  "16期生",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "山内瑞葵",
+                                                "profileId":  "20",
+                                                "officialId":  "20",
+                                                "name_ja":  "山内 瑞葵",
+                                                "generation":  "16期生",
+                                                "generationGroup":  "16期生",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "黒須遥香",
+                                                "profileId":  "21",
+                                                "officialId":  "21",
+                                                "name_ja":  "黒須 遥香",
+                                                "generation":  "16期生",
+                                                "generationGroup":  "16期生",
+                                                "sourceCount":  4,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "山根涼羽",
+                                                "profileId":  "22",
+                                                "officialId":  "22",
+                                                "name_ja":  "山根 涼羽",
+                                                "generation":  "16期生",
+                                                "generationGroup":  "16期生",
+                                                "sourceCount":  4,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "大盛真歩",
+                                                "profileId":  "15",
+                                                "officialId":  "15",
+                                                "name_ja":  "大盛 真歩",
+                                                "generation":  "ドラフト3期生",
+                                                "generationGroup":  "ドラフト",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "坂川陽香",
+                                                "profileId":  "7",
+                                                "officialId":  "7",
+                                                "name_ja":  "坂川 陽香",
+                                                "generation":  "Team 8",
+                                                "generationGroup":  "Team 8",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "徳永羚海",
+                                                "profileId":  "10",
+                                                "officialId":  "10",
+                                                "name_ja":  "徳永 羚海",
+                                                "generation":  "Team 8",
+                                                "generationGroup":  "Team 8",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "太田有紀",
+                                                "profileId":  "23",
+                                                "officialId":  "23",
+                                                "name_ja":  "太田 有紀",
+                                                "generation":  "17期生",
+                                                "generationGroup":  "17期生",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "佐藤綺星",
+                                                "profileId":  "24",
+                                                "officialId":  "24",
+                                                "name_ja":  "佐藤 綺星",
+                                                "generation":  "17期生",
+                                                "generationGroup":  "17期生",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "橋本恵理子",
+                                                "profileId":  "25",
+                                                "officialId":  "25",
+                                                "name_ja":  "橋本 恵理子",
+                                                "generation":  "17期生",
+                                                "generationGroup":  "17期生",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "畠山希美",
+                                                "profileId":  "26",
+                                                "officialId":  "26",
+                                                "name_ja":  "畠山 希美",
+                                                "generation":  "17期生",
+                                                "generationGroup":  "17期生",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "平田侑希",
+                                                "profileId":  "27",
+                                                "officialId":  "27",
+                                                "name_ja":  "平田 侑希",
+                                                "generation":  "17期生",
+                                                "generationGroup":  "17期生",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "布袋百椛",
+                                                "profileId":  "28",
+                                                "officialId":  "28",
+                                                "name_ja":  "布袋 百椛",
+                                                "generation":  "17期生",
+                                                "generationGroup":  "17期生",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "正鋳真優",
+                                                "profileId":  "29",
+                                                "officialId":  "29",
+                                                "name_ja":  "正鋳 真優",
+                                                "generation":  "17期生",
+                                                "generationGroup":  "17期生",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "水島美結",
+                                                "profileId":  "30",
+                                                "officialId":  "30",
+                                                "name_ja":  "水島 美結",
+                                                "generation":  "17期生",
+                                                "generationGroup":  "17期生",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "山﨑空",
+                                                "profileId":  "31",
+                                                "officialId":  "31",
+                                                "name_ja":  "山﨑 空",
+                                                "generation":  "17期生",
+                                                "generationGroup":  "17期生",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "秋山由奈",
+                                                "profileId":  "32",
+                                                "officialId":  "32",
+                                                "name_ja":  "秋山 由奈",
+                                                "generation":  "18期生",
+                                                "generationGroup":  "18期生",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "新井彩永",
+                                                "profileId":  "33",
+                                                "officialId":  "33",
+                                                "name_ja":  "新井 彩永",
+                                                "generation":  "18期生",
+                                                "generationGroup":  "18期生",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "工藤華純",
+                                                "profileId":  "34",
+                                                "officialId":  "34",
+                                                "name_ja":  "工藤 華純",
+                                                "generation":  "18期生",
+                                                "generationGroup":  "18期生",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "久保姫菜乃",
+                                                "profileId":  "35",
+                                                "officialId":  "35",
+                                                "name_ja":  "久保 姫菜乃",
+                                                "generation":  "18期生",
+                                                "generationGroup":  "18期生",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "迫由芽実",
+                                                "profileId":  "36",
+                                                "officialId":  "36",
+                                                "name_ja":  "迫 由芽実",
+                                                "generation":  "18期生",
+                                                "generationGroup":  "18期生",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "成田香姫奈",
+                                                "profileId":  "37",
+                                                "officialId":  "37",
+                                                "name_ja":  "成田 香姫奈",
+                                                "generation":  "18期生",
+                                                "generationGroup":  "18期生",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "八木愛月",
+                                                "profileId":  "38",
+                                                "officialId":  "38",
+                                                "name_ja":  "八木 愛月",
+                                                "generation":  "18期生",
+                                                "generationGroup":  "18期生",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "山口結愛",
+                                                "profileId":  "39",
+                                                "officialId":  "39",
+                                                "name_ja":  "山口 結愛",
+                                                "generation":  "18期生",
+                                                "generationGroup":  "18期生",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "伊藤百花",
+                                                "profileId":  "40",
+                                                "officialId":  "40",
+                                                "name_ja":  "伊藤 百花",
+                                                "generation":  "19期生",
+                                                "generationGroup":  "19期生",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "奥本カイリ",
+                                                "profileId":  "41",
+                                                "officialId":  "41",
+                                                "name_ja":  "奥本 カイリ",
+                                                "generation":  "19期生",
+                                                "generationGroup":  "19期生",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "川村結衣",
+                                                "profileId":  "42",
+                                                "officialId":  "42",
+                                                "name_ja":  "川村 結衣",
+                                                "generation":  "19期生",
+                                                "generationGroup":  "19期生",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "白鳥沙怜",
+                                                "profileId":  "43",
+                                                "officialId":  "43",
+                                                "name_ja":  "白鳥 沙怜",
+                                                "generation":  "19期生",
+                                                "generationGroup":  "19期生",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "花田藍衣",
+                                                "profileId":  "44",
+                                                "officialId":  "44",
+                                                "name_ja":  "花田 藍衣",
+                                                "generation":  "19期生",
+                                                "generationGroup":  "19期生",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "大賀彩姫",
+                                                "profileId":  "45",
+                                                "officialId":  "45",
+                                                "name_ja":  "大賀 彩姫",
+                                                "generation":  "20期生",
+                                                "generationGroup":  "20期生",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "近藤沙樹",
+                                                "profileId":  "46",
+                                                "officialId":  "46",
+                                                "name_ja":  "近藤 沙樹",
+                                                "generation":  "20期生",
+                                                "generationGroup":  "20期生",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "丸山ひなた",
+                                                "profileId":  "47",
+                                                "officialId":  "47",
+                                                "name_ja":  "丸山 ひなた",
+                                                "generation":  "20期生",
+                                                "generationGroup":  "20期生",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "髙橋舞桜",
+                                                "profileId":  "48",
+                                                "officialId":  "48",
+                                                "name_ja":  "髙橋 舞桜",
+                                                "generation":  "21期生",
+                                                "generationGroup":  "21期生",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "田中沙友利",
+                                                "profileId":  "49",
+                                                "officialId":  "49",
+                                                "name_ja":  "田中 沙友利",
+                                                "generation":  "21期生",
+                                                "generationGroup":  "21期生",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "牧戸愛茉",
+                                                "profileId":  "50",
+                                                "officialId":  "50",
+                                                "name_ja":  "牧戸 愛茉",
+                                                "generation":  "21期生",
+                                                "generationGroup":  "21期生",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "森川優",
+                                                "profileId":  "51",
+                                                "officialId":  "51",
+                                                "name_ja":  "森川 優",
+                                                "generation":  "21期生",
+                                                "generationGroup":  "21期生",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            },
+                                            {
+                                                "canonicalKey":  "渡邉葵心",
+                                                "profileId":  "52",
+                                                "officialId":  "52",
+                                                "name_ja":  "渡邉 葵心",
+                                                "generation":  "21期生",
+                                                "generationGroup":  "21期生",
+                                                "sourceCount":  5,
+                                                "sources":  [
+                                                                "fanQuest",
+                                                                "penlight",
+                                                                "ticketGenerator",
+                                                                "mbtiGemini",
+                                                                "mbtiChatgpt"
+                                                            ]
+                                            }
+                                        ]
+                 },
+    "sourceCoverage":  {
+                           "fanQuest":  51,
+                           "penlight":  51,
+                           "ticketGenerator":  51,
+                           "mbtiGemini":  51,
+                           "mbtiChatgpt":  48
+                       },
+    "generationBreakdown":  {
+                                "13期生":  1,
+                                "15期生":  2,
+                                "Team 8":  9,
+                                "ドラフト":  2,
+                                "16期生":  7,
+                                "17期生":  9,
+                                "18期生":  8,
+                                "19期生":  5,
+                                "20期生":  3,
+                                "21期生":  5
+                            },
+    "membersMissingOfficialId":  [
+
+                                 ],
+    "membersMissingImage":  [
+
+                            ],
+    "membersMissingPenlightColors":  [
+
+                                     ],
+    "membersMissingPersonality":  [
+
+                                  ],
+    "membersMissingBySource":  {
+                                   "fanQuest":  {
+
+                                                },
+                                   "penlight":  {
+
+                                                },
+                                   "ticketGenerator":  {
+
+                                                       },
+                                   "mbtiGemini":  {
+
+                                                  },
+                                   "mbtiChatgpt":  [
+                                                       {
+                                                           "canonicalKey":  "行天優莉奈",
+                                                           "profileId":  "13",
+                                                           "officialId":  "13",
+                                                           "name_ja":  "行天 優莉奈",
+                                                           "generation":  "Team 8"
+                                                       },
+                                                       {
+                                                           "canonicalKey":  "黒須遥香",
+                                                           "profileId":  "21",
+                                                           "officialId":  "21",
+                                                           "name_ja":  "黒須 遥香",
+                                                           "generation":  "16期生"
+                                                       },
+                                                       {
+                                                           "canonicalKey":  "山根涼羽",
+                                                           "profileId":  "22",
+                                                           "officialId":  "22",
+                                                           "name_ja":  "山根 涼羽",
+                                                           "generation":  "16期生"
+                                                       }
+                                                   ]
+                               },
+    "sourceOnlyMembers":  [
+
+                          ],
+    "invalidMembers":  [
+
+                       ],
+    "membersWithWarnings":  [
+
+                            ],
+    "runtimeInvalidMembers":  [
+
+                              ],
+    "runtimeMembersWithWarnings":  [
+
+                                   ],
+    "projectionInvalidMembers":  [
+
+                                 ],
+    "projectionMembersWithWarnings":  [
+
+                                      ],
+    "duplicateOfficialIds":  [
+
+                             ],
+    "duplicateCanonicalKeys":  [
+
+                               ],
+    "duplicateProfileIds":  [
+
+                            ],
+    "coverageMatrix":  [
+                           {
+                               "canonicalKey":  "岩立沙穂",
+                               "profileId":  "1",
+                               "officialId":  "1",
+                               "name_ja":  "岩立 沙穂",
+                               "generation":  "13期生",
+                               "generationGroup":  "13期生",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "福岡聖菜",
+                               "profileId":  "3",
+                               "officialId":  "3",
+                               "name_ja":  "福岡 聖菜",
+                               "generation":  "15期生",
+                               "generationGroup":  "15期生",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "向井地美音",
+                               "profileId":  "4",
+                               "officialId":  "4",
+                               "name_ja":  "向井地 美音",
+                               "generation":  "15期生",
+                               "generationGroup":  "15期生",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "小栗有以",
+                               "profileId":  "5",
+                               "officialId":  "5",
+                               "name_ja":  "小栗 有以",
+                               "generation":  "Team 8",
+                               "generationGroup":  "Team 8",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "倉野尾成美",
+                               "profileId":  "6",
+                               "officialId":  "6",
+                               "name_ja":  "倉野尾 成美",
+                               "generation":  "Team 8",
+                               "generationGroup":  "Team 8",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "下尾みう",
+                               "profileId":  "8",
+                               "officialId":  "8",
+                               "name_ja":  "下尾 みう",
+                               "generation":  "Team 8",
+                               "generationGroup":  "Team 8",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "髙橋彩音",
+                               "profileId":  "9",
+                               "officialId":  "9",
+                               "name_ja":  "髙橋 彩音",
+                               "generation":  "Team 8",
+                               "generationGroup":  "Team 8",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "永野芹佳",
+                               "profileId":  "11",
+                               "officialId":  "11",
+                               "name_ja":  "永野 芹佳",
+                               "generation":  "Team 8",
+                               "generationGroup":  "Team 8",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "橋本陽菜",
+                               "profileId":  "12",
+                               "officialId":  "12",
+                               "name_ja":  "橋本 陽菜",
+                               "generation":  "Team 8",
+                               "generationGroup":  "Team 8",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "行天優莉奈",
+                               "profileId":  "13",
+                               "officialId":  "13",
+                               "name_ja":  "行天 優莉奈",
+                               "generation":  "Team 8",
+                               "generationGroup":  "Team 8",
+                               "sourceCount":  4,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "千葉恵里",
+                               "profileId":  "14",
+                               "officialId":  "14",
+                               "name_ja":  "千葉 恵里",
+                               "generation":  "ドラフト2期生",
+                               "generationGroup":  "ドラフト",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "鈴木くるみ",
+                               "profileId":  "16",
+                               "officialId":  "16",
+                               "name_ja":  "鈴木 くるみ",
+                               "generation":  "16期生",
+                               "generationGroup":  "16期生",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "田口愛佳",
+                               "profileId":  "17",
+                               "officialId":  "17",
+                               "name_ja":  "田口 愛佳",
+                               "generation":  "16期生",
+                               "generationGroup":  "16期生",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "長友彩海",
+                               "profileId":  "18",
+                               "officialId":  "18",
+                               "name_ja":  "長友 彩海",
+                               "generation":  "16期生",
+                               "generationGroup":  "16期生",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "武藤小麟",
+                               "profileId":  "19",
+                               "officialId":  "19",
+                               "name_ja":  "武藤 小麟",
+                               "generation":  "16期生",
+                               "generationGroup":  "16期生",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "山内瑞葵",
+                               "profileId":  "20",
+                               "officialId":  "20",
+                               "name_ja":  "山内 瑞葵",
+                               "generation":  "16期生",
+                               "generationGroup":  "16期生",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "黒須遥香",
+                               "profileId":  "21",
+                               "officialId":  "21",
+                               "name_ja":  "黒須 遥香",
+                               "generation":  "16期生",
+                               "generationGroup":  "16期生",
+                               "sourceCount":  4,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "山根涼羽",
+                               "profileId":  "22",
+                               "officialId":  "22",
+                               "name_ja":  "山根 涼羽",
+                               "generation":  "16期生",
+                               "generationGroup":  "16期生",
+                               "sourceCount":  4,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "大盛真歩",
+                               "profileId":  "15",
+                               "officialId":  "15",
+                               "name_ja":  "大盛 真歩",
+                               "generation":  "ドラフト3期生",
+                               "generationGroup":  "ドラフト",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "坂川陽香",
+                               "profileId":  "7",
+                               "officialId":  "7",
+                               "name_ja":  "坂川 陽香",
+                               "generation":  "Team 8",
+                               "generationGroup":  "Team 8",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "徳永羚海",
+                               "profileId":  "10",
+                               "officialId":  "10",
+                               "name_ja":  "徳永 羚海",
+                               "generation":  "Team 8",
+                               "generationGroup":  "Team 8",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "太田有紀",
+                               "profileId":  "23",
+                               "officialId":  "23",
+                               "name_ja":  "太田 有紀",
+                               "generation":  "17期生",
+                               "generationGroup":  "17期生",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "佐藤綺星",
+                               "profileId":  "24",
+                               "officialId":  "24",
+                               "name_ja":  "佐藤 綺星",
+                               "generation":  "17期生",
+                               "generationGroup":  "17期生",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "橋本恵理子",
+                               "profileId":  "25",
+                               "officialId":  "25",
+                               "name_ja":  "橋本 恵理子",
+                               "generation":  "17期生",
+                               "generationGroup":  "17期生",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "畠山希美",
+                               "profileId":  "26",
+                               "officialId":  "26",
+                               "name_ja":  "畠山 希美",
+                               "generation":  "17期生",
+                               "generationGroup":  "17期生",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "平田侑希",
+                               "profileId":  "27",
+                               "officialId":  "27",
+                               "name_ja":  "平田 侑希",
+                               "generation":  "17期生",
+                               "generationGroup":  "17期生",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "布袋百椛",
+                               "profileId":  "28",
+                               "officialId":  "28",
+                               "name_ja":  "布袋 百椛",
+                               "generation":  "17期生",
+                               "generationGroup":  "17期生",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "正鋳真優",
+                               "profileId":  "29",
+                               "officialId":  "29",
+                               "name_ja":  "正鋳 真優",
+                               "generation":  "17期生",
+                               "generationGroup":  "17期生",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "水島美結",
+                               "profileId":  "30",
+                               "officialId":  "30",
+                               "name_ja":  "水島 美結",
+                               "generation":  "17期生",
+                               "generationGroup":  "17期生",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "山﨑空",
+                               "profileId":  "31",
+                               "officialId":  "31",
+                               "name_ja":  "山﨑 空",
+                               "generation":  "17期生",
+                               "generationGroup":  "17期生",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "秋山由奈",
+                               "profileId":  "32",
+                               "officialId":  "32",
+                               "name_ja":  "秋山 由奈",
+                               "generation":  "18期生",
+                               "generationGroup":  "18期生",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "新井彩永",
+                               "profileId":  "33",
+                               "officialId":  "33",
+                               "name_ja":  "新井 彩永",
+                               "generation":  "18期生",
+                               "generationGroup":  "18期生",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "工藤華純",
+                               "profileId":  "34",
+                               "officialId":  "34",
+                               "name_ja":  "工藤 華純",
+                               "generation":  "18期生",
+                               "generationGroup":  "18期生",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "久保姫菜乃",
+                               "profileId":  "35",
+                               "officialId":  "35",
+                               "name_ja":  "久保 姫菜乃",
+                               "generation":  "18期生",
+                               "generationGroup":  "18期生",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "迫由芽実",
+                               "profileId":  "36",
+                               "officialId":  "36",
+                               "name_ja":  "迫 由芽実",
+                               "generation":  "18期生",
+                               "generationGroup":  "18期生",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "成田香姫奈",
+                               "profileId":  "37",
+                               "officialId":  "37",
+                               "name_ja":  "成田 香姫奈",
+                               "generation":  "18期生",
+                               "generationGroup":  "18期生",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "八木愛月",
+                               "profileId":  "38",
+                               "officialId":  "38",
+                               "name_ja":  "八木 愛月",
+                               "generation":  "18期生",
+                               "generationGroup":  "18期生",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "山口結愛",
+                               "profileId":  "39",
+                               "officialId":  "39",
+                               "name_ja":  "山口 結愛",
+                               "generation":  "18期生",
+                               "generationGroup":  "18期生",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "伊藤百花",
+                               "profileId":  "40",
+                               "officialId":  "40",
+                               "name_ja":  "伊藤 百花",
+                               "generation":  "19期生",
+                               "generationGroup":  "19期生",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "奥本カイリ",
+                               "profileId":  "41",
+                               "officialId":  "41",
+                               "name_ja":  "奥本 カイリ",
+                               "generation":  "19期生",
+                               "generationGroup":  "19期生",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "川村結衣",
+                               "profileId":  "42",
+                               "officialId":  "42",
+                               "name_ja":  "川村 結衣",
+                               "generation":  "19期生",
+                               "generationGroup":  "19期生",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "白鳥沙怜",
+                               "profileId":  "43",
+                               "officialId":  "43",
+                               "name_ja":  "白鳥 沙怜",
+                               "generation":  "19期生",
+                               "generationGroup":  "19期生",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "花田藍衣",
+                               "profileId":  "44",
+                               "officialId":  "44",
+                               "name_ja":  "花田 藍衣",
+                               "generation":  "19期生",
+                               "generationGroup":  "19期生",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "大賀彩姫",
+                               "profileId":  "45",
+                               "officialId":  "45",
+                               "name_ja":  "大賀 彩姫",
+                               "generation":  "20期生",
+                               "generationGroup":  "20期生",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "近藤沙樹",
+                               "profileId":  "46",
+                               "officialId":  "46",
+                               "name_ja":  "近藤 沙樹",
+                               "generation":  "20期生",
+                               "generationGroup":  "20期生",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "丸山ひなた",
+                               "profileId":  "47",
+                               "officialId":  "47",
+                               "name_ja":  "丸山 ひなた",
+                               "generation":  "20期生",
+                               "generationGroup":  "20期生",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "髙橋舞桜",
+                               "profileId":  "48",
+                               "officialId":  "48",
+                               "name_ja":  "髙橋 舞桜",
+                               "generation":  "21期生",
+                               "generationGroup":  "21期生",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "田中沙友利",
+                               "profileId":  "49",
+                               "officialId":  "49",
+                               "name_ja":  "田中 沙友利",
+                               "generation":  "21期生",
+                               "generationGroup":  "21期生",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "牧戸愛茉",
+                               "profileId":  "50",
+                               "officialId":  "50",
+                               "name_ja":  "牧戸 愛茉",
+                               "generation":  "21期生",
+                               "generationGroup":  "21期生",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "森川優",
+                               "profileId":  "51",
+                               "officialId":  "51",
+                               "name_ja":  "森川 優",
+                               "generation":  "21期生",
+                               "generationGroup":  "21期生",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           },
+                           {
+                               "canonicalKey":  "渡邉葵心",
+                               "profileId":  "52",
+                               "officialId":  "52",
+                               "name_ja":  "渡邉 葵心",
+                               "generation":  "21期生",
+                               "generationGroup":  "21期生",
+                               "sourceCount":  5,
+                               "sources":  [
+                                               "fanQuest",
+                                               "penlight",
+                                               "ticketGenerator",
+                                               "mbtiGemini",
+                                               "mbtiChatgpt"
+                                           ]
+                           }
+                       ]
+}

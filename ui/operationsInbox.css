@@ -1,0 +1,284 @@
+﻿.operations-inbox-root {
+  --ops-ink: #182333;
+  --ops-soft: rgba(24, 35, 51, 0.68);
+  --ops-line: rgba(24, 35, 51, 0.12);
+  --ops-rose: #d34374;
+  --ops-sky: #4b73d8;
+  --ops-mint: #2b9a7a;
+  --ops-alert: #c85e4f;
+}
+
+.operations-inbox-root,
+.operations-inbox-root * {
+  box-sizing: border-box;
+}
+
+.operations-inbox__shell {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.92fr) minmax(0, 1.5fr);
+  gap: 18px;
+  color: var(--ops-ink);
+}
+
+.operations-inbox__rail,
+.operations-inbox__detail {
+  border-radius: 28px;
+  border: 1px solid var(--ops-line);
+  background:
+    radial-gradient(circle at top right, rgba(75, 115, 216, 0.1), transparent 26%),
+    linear-gradient(145deg, rgba(255,255,255,0.9), rgba(246,241,236,0.82));
+  box-shadow: 0 24px 50px rgba(18, 28, 40, 0.08);
+}
+
+.operations-inbox__rail {
+  padding: 18px;
+  display: grid;
+  gap: 14px;
+  align-content: start;
+}
+
+.operations-inbox__detail {
+  padding: 20px;
+  display: grid;
+  gap: 18px;
+}
+
+.operations-inbox__head,
+.operations-inbox__views,
+.operations-inbox__mail-list,
+.operations-inbox__detail-grid,
+.operations-inbox__stack,
+.operations-inbox__quick,
+.operations-inbox__feed,
+.operations-inbox__queue,
+.operations-inbox__meta,
+.operations-inbox__cast,
+.operations-inbox__actions {
+  display: grid;
+  gap: 12px;
+}
+
+.operations-inbox__head h2,
+.operations-inbox__section h3,
+.operations-inbox__mail-title,
+.operations-inbox__detail-card h3,
+.operations-inbox__log-card h4,
+.operations-inbox__quick-card h4,
+.operations-inbox__empty strong {
+  margin: 0;
+}
+
+.operations-inbox__head p,
+.operations-inbox__mail-copy,
+.operations-inbox__mail-meta,
+.operations-inbox__detail-copy,
+.operations-inbox__meta span,
+.operations-inbox__log-card span,
+.operations-inbox__quick-card span,
+.operations-inbox__empty p {
+  margin: 0;
+  color: var(--ops-soft);
+  font: 500 0.92rem/1.55 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+.operations-inbox__head h2,
+.operations-inbox__section h3,
+.operations-inbox__detail-card h3 {
+  font: 800 1.16rem/1.2 "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif JP", serif;
+}
+
+.operations-inbox__eyebrow,
+.operations-inbox__chip,
+.operations-inbox__button,
+.operations-inbox__tag {
+  border-radius: 999px;
+  font: 700 0.76rem/1 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+.operations-inbox__eyebrow,
+.operations-inbox__tag {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  padding: 8px 12px;
+  background: rgba(255,255,255,0.78);
+  border: 1px solid rgba(24,35,51,0.08);
+  color: var(--ops-soft);
+}
+
+.operations-inbox__mail-item,
+.operations-inbox__detail-card,
+.operations-inbox__log-card,
+.operations-inbox__quick-card,
+.operations-inbox__view-button {
+  border-radius: 22px;
+  border: 1px solid rgba(24,35,51,0.08);
+  background: rgba(255,255,255,0.78);
+}
+
+.operations-inbox__views {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.operations-inbox__view-button {
+  appearance: none;
+  cursor: pointer;
+  padding: 10px 12px;
+  display: grid;
+  gap: 6px;
+  text-align: left;
+  color: var(--ops-ink);
+  background: rgba(255,255,255,0.68);
+}
+
+.operations-inbox__view-button strong {
+  font: 800 0.82rem/1.1 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+.operations-inbox__view-button span {
+  color: var(--ops-soft);
+  font: 700 0.76rem/1 "IBM Plex Mono", Consolas, monospace;
+}
+
+.operations-inbox__view-button.is-active {
+  border-color: rgba(211, 67, 116, 0.28);
+  background: linear-gradient(135deg, rgba(255,248,251,0.98), rgba(255,240,245,0.92));
+  box-shadow: 0 12px 24px rgba(211, 67, 116, 0.12);
+}
+
+.operations-inbox__mail-item {
+  appearance: none;
+  width: 100%;
+  padding: 14px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.operations-inbox__mail-item.is-active {
+  border-color: rgba(211, 67, 116, 0.28);
+  background: linear-gradient(135deg, rgba(255,248,251,0.98), rgba(255,240,245,0.92));
+  box-shadow: 0 12px 24px rgba(211, 67, 116, 0.12);
+}
+
+.operations-inbox__mail-top,
+.operations-inbox__detail-top,
+.operations-inbox__log-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: start;
+}
+
+.operations-inbox__badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font: 700 0.7rem/1 "IBM Plex Mono", Consolas, monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  background: rgba(75,115,216,0.12);
+  color: var(--ops-sky);
+}
+
+.operations-inbox__badge.is-brand { background: rgba(199,155,59,0.14); color: #91691f; }
+.operations-inbox__badge.is-tv { background: rgba(75,115,216,0.14); color: var(--ops-sky); }
+.operations-inbox__badge.is-shortVideo { background: rgba(43,154,122,0.14); color: var(--ops-mint); }
+.operations-inbox__badge.is-stream { background: rgba(211,67,116,0.14); color: var(--ops-rose); }
+
+.operations-inbox__detail-grid,
+.operations-inbox__quick,
+.operations-inbox__feed {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.operations-inbox__detail-card,
+.operations-inbox__quick-card,
+.operations-inbox__log-card {
+  padding: 16px;
+}
+
+.operations-inbox__meta {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.operations-inbox__meta strong {
+  display: block;
+  font: 800 1rem/1.1 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+.operations-inbox__cast {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.operations-inbox__chip {
+  padding: 8px 12px;
+  background: rgba(255,255,255,0.88);
+  border: 1px solid rgba(24,35,51,0.08);
+}
+
+.operations-inbox__actions {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.operations-inbox__button {
+  appearance: none;
+  border: 0;
+  cursor: pointer;
+  padding: 12px 16px;
+  color: #fff;
+  background: linear-gradient(135deg, #d34374, #7d5ad6);
+  box-shadow: 0 14px 28px rgba(125,90,214,0.18);
+}
+
+.operations-inbox__button[data-tone="reject"] {
+  background: linear-gradient(135deg, #d87057, #c85e4f);
+}
+
+.operations-inbox__button[data-tone="secondary"] {
+  color: var(--ops-ink);
+  background: linear-gradient(135deg, rgba(255,255,255,0.98), rgba(245,238,230,0.92));
+  border: 1px solid rgba(24,35,51,0.08);
+  box-shadow: none;
+}
+
+.operations-inbox__empty {
+  padding: 22px;
+  border-radius: 22px;
+  border: 1px dashed rgba(24,35,51,0.16);
+  background: rgba(255,255,255,0.56);
+}
+
+.operations-inbox__log-card.is-alert {
+  border-color: rgba(200, 94, 79, 0.24);
+  background: rgba(255,245,242,0.9);
+}
+
+.operations-inbox__log-card.is-good {
+  border-color: rgba(43,154,122,0.24);
+  background: rgba(240,251,246,0.92);
+}
+
+@media (max-width: 1120px) {
+  .operations-inbox__shell,
+  .operations-inbox__detail-grid,
+  .operations-inbox__quick,
+  .operations-inbox__feed {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .operations-inbox__rail,
+  .operations-inbox__detail {
+    padding: 16px;
+    border-radius: 22px;
+  }
+
+  .operations-inbox__meta,
+  .operations-inbox__actions {
+    grid-template-columns: 1fr;
+  }
+}

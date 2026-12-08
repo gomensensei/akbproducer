@@ -1,0 +1,407 @@
+.weekly-operations-planner-root,
+.weekly-operations-planner-root * {
+  box-sizing: border-box;
+}
+
+.weekly-operations-planner {
+  display: grid;
+  gap: 18px;
+}
+
+.weekly-operations-planner__hero,
+.weekly-operations-planner__toolbar,
+.weekly-operations-planner__detail,
+.weekly-operations-planner__day,
+.weekly-operations-planner__entry,
+.weekly-operations-planner__summary-card,
+.weekly-operations-planner__stat,
+.weekly-operations-planner__detail-stat,
+.weekly-operations-planner__detail-card,
+.weekly-operations-planner__member-card,
+.weekly-operations-planner__alert,
+.weekly-operations-planner__empty-card {
+  border-radius: 24px;
+  border: 1px solid rgba(18, 32, 46, 0.08);
+  background: rgba(255, 255, 255, 0.84);
+  box-shadow: 0 18px 38px rgba(18, 32, 46, 0.08);
+}
+
+.weekly-operations-planner__hero,
+.weekly-operations-planner__toolbar,
+.weekly-operations-planner__detail,
+.weekly-operations-planner__alert {
+  padding: 18px;
+}
+
+.weekly-operations-planner__eyebrow,
+.weekly-operations-planner__hero p,
+.weekly-operations-planner__field span,
+.weekly-operations-planner__note,
+.weekly-operations-planner__summary-card span,
+.weekly-operations-planner__summary-card p,
+.weekly-operations-planner__stat span,
+.weekly-operations-planner__detail-stat span,
+.weekly-operations-planner__detail-stat p,
+.weekly-operations-planner__day-head p,
+.weekly-operations-planner__entry-copy,
+.weekly-operations-planner__empty-card p,
+.weekly-operations-planner__alert p,
+.weekly-operations-planner__member-card p,
+.weekly-operations-planner__member-metrics span {
+  margin: 0;
+  color: rgba(18, 32, 46, 0.68);
+  font: 500 0.88rem/1.55 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+.weekly-operations-planner__hero h2,
+.weekly-operations-planner__summary-card strong,
+.weekly-operations-planner__stat strong,
+.weekly-operations-planner__detail-stat strong,
+.weekly-operations-planner__alert strong,
+.weekly-operations-planner__day-head strong,
+.weekly-operations-planner__entry h3,
+.weekly-operations-planner__detail-hero h3,
+.weekly-operations-planner__section-head h4,
+.weekly-operations-planner__empty-card strong,
+.weekly-operations-planner__member-card strong {
+  margin: 0;
+  color: #12202e;
+}
+
+.weekly-operations-planner__eyebrow {
+  display: inline-flex;
+  width: fit-content;
+  padding: 7px 11px;
+  border-radius: 999px;
+  background: rgba(52, 96, 188, 0.12);
+  font: 700 0.72rem/1 "IBM Plex Mono", Consolas, monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.weekly-operations-planner__hero-grid,
+.weekly-operations-planner__summary-grid,
+.weekly-operations-planner__detail-grid,
+.weekly-operations-planner__cast-grid {
+  display: grid;
+  gap: 12px;
+}
+
+.weekly-operations-planner__hero-grid,
+.weekly-operations-planner__summary-grid,
+.weekly-operations-planner__detail-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.weekly-operations-planner__toolbar {
+  display: grid;
+  gap: 14px;
+}
+
+.weekly-operations-planner__toolbar-grid {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: 14px;
+  align-items: start;
+}
+
+.weekly-operations-planner__field {
+  display: grid;
+  gap: 8px;
+}
+
+.weekly-operations-planner__select {
+  min-height: 44px;
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 16px;
+  border: 1px solid rgba(18, 32, 46, 0.12);
+  background: rgba(249, 251, 252, 0.94);
+  color: #12202e;
+  font: 600 0.94rem/1.2 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+.weekly-operations-planner__summary-card,
+.weekly-operations-planner__stat,
+.weekly-operations-planner__detail-stat,
+.weekly-operations-planner__detail-card,
+.weekly-operations-planner__member-card,
+.weekly-operations-planner__empty-card {
+  padding: 14px;
+}
+
+.weekly-operations-planner__summary-card strong,
+.weekly-operations-planner__stat strong,
+.weekly-operations-planner__detail-stat strong {
+  display: block;
+  margin-top: 8px;
+  font: 800 1rem/1.08 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+.weekly-operations-planner__alerts {
+  display: grid;
+  gap: 12px;
+}
+
+.weekly-operations-planner__alert {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  align-items: center;
+}
+
+.weekly-operations-planner__alert.is-alert {
+  background: linear-gradient(135deg, rgba(255, 245, 246, 0.96), rgba(255, 255, 255, 0.9));
+  border-color: rgba(211, 63, 113, 0.18);
+}
+
+.weekly-operations-planner__alert.is-warn {
+  background: linear-gradient(135deg, rgba(255, 250, 239, 0.96), rgba(255, 255, 255, 0.9));
+  border-color: rgba(205, 142, 49, 0.2);
+}
+
+.weekly-operations-planner__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(320px, 0.92fr);
+  gap: 18px;
+  align-items: start;
+}
+
+.weekly-operations-planner__calendar {
+  min-width: 0;
+}
+
+.weekly-operations-planner__day-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(220px, 1fr));
+  gap: 12px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.weekly-operations-planner__day {
+  min-height: 100%;
+  padding: 14px;
+  display: grid;
+  gap: 12px;
+  align-content: start;
+}
+
+.weekly-operations-planner__day.is-today {
+  background: linear-gradient(180deg, rgba(232, 241, 255, 0.92), rgba(255, 255, 255, 0.9));
+  border-color: rgba(73, 115, 205, 0.2);
+}
+
+.weekly-operations-planner__day-head,
+.weekly-operations-planner__day-meta,
+.weekly-operations-planner__entry-top,
+.weekly-operations-planner__detail-hero,
+.weekly-operations-planner__detail-actions,
+.weekly-operations-planner__entry-actions,
+.weekly-operations-planner__member-metrics,
+.weekly-operations-planner__badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.weekly-operations-planner__day-head,
+.weekly-operations-planner__entry-top,
+.weekly-operations-planner__detail-hero {
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.weekly-operations-planner__day-body,
+.weekly-operations-planner__member-list,
+.weekly-operations-planner__detail-wrap {
+  display: grid;
+  gap: 12px;
+}
+
+.weekly-operations-planner__entry {
+  padding: 12px;
+  display: grid;
+  gap: 10px;
+}
+
+.weekly-operations-planner__entry.is-selected {
+  box-shadow: 0 0 0 2px rgba(52, 96, 188, 0.14), 0 18px 38px rgba(18, 32, 46, 0.08);
+}
+
+.weekly-operations-planner__entry.is-alert {
+  background: linear-gradient(135deg, rgba(255, 244, 246, 0.96), rgba(255, 255, 255, 0.92));
+}
+
+.weekly-operations-planner__entry.is-warn {
+  background: linear-gradient(135deg, rgba(255, 249, 239, 0.96), rgba(255, 255, 255, 0.92));
+}
+
+.weekly-operations-planner__entry-hitbox {
+  appearance: none;
+  border: 0;
+  cursor: pointer;
+  width: 100%;
+  padding: 0;
+  background: transparent;
+  text-align: left;
+  display: grid;
+  gap: 10px;
+}
+
+.weekly-operations-planner__entry h3,
+.weekly-operations-planner__detail-hero h3 {
+  font: 800 1rem/1.15 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+.weekly-operations-planner__section-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: start;
+}
+
+.weekly-operations-planner__section-head p,
+.weekly-operations-planner__detail-copy,
+.weekly-operations-planner__detail-hero p {
+  margin: 0;
+  color: rgba(18, 32, 46, 0.68);
+  font: 500 0.88rem/1.55 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+.weekly-operations-planner__cast-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.weekly-operations-planner__member-card {
+  display: grid;
+  gap: 10px;
+}
+
+.weekly-operations-planner__member-card.is-risk {
+  background: linear-gradient(135deg, rgba(255, 246, 239, 0.94), rgba(255, 255, 255, 0.92));
+}
+
+.weekly-operations-planner__member-metrics span {
+  display: inline-flex;
+  padding: 6px 9px;
+  border-radius: 999px;
+  background: rgba(18, 32, 46, 0.06);
+  color: #12202e;
+  font: 700 0.72rem/1 "IBM Plex Mono", Consolas, monospace;
+}
+
+.weekly-operations-planner__pill,
+.weekly-operations-planner__day-chip {
+  display: inline-flex;
+  width: fit-content;
+  padding: 7px 10px;
+  border-radius: 999px;
+  color: #12202e;
+  font: 700 0.72rem/1 "IBM Plex Mono", Consolas, monospace;
+}
+
+.weekly-operations-planner__pill.is-kind {
+  background: rgba(73, 115, 205, 0.12);
+}
+
+.weekly-operations-planner__pill.is-good {
+  background: rgba(26, 143, 115, 0.12);
+}
+
+.weekly-operations-planner__pill.is-alert,
+.weekly-operations-planner__day-chip.is-alert {
+  background: rgba(211, 63, 113, 0.12);
+}
+
+.weekly-operations-planner__pill.is-warn {
+  background: rgba(205, 142, 49, 0.14);
+}
+
+.weekly-operations-planner__pill.is-muted {
+  background: rgba(18, 32, 46, 0.08);
+}
+
+.weekly-operations-planner__time {
+  display: inline-flex;
+  padding: 7px 10px;
+  border-radius: 999px;
+  background: rgba(18, 32, 46, 0.06);
+  color: #12202e;
+  font: 700 0.72rem/1 "IBM Plex Mono", Consolas, monospace;
+}
+
+.weekly-operations-planner__button {
+  appearance: none;
+  border: 0;
+  cursor: pointer;
+  padding: 10px 14px;
+  border-radius: 999px;
+  color: #fff;
+  font: 700 0.84rem/1 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+  background: linear-gradient(135deg, #365fb8, #2b9a7a);
+  box-shadow: 0 14px 26px rgba(43, 154, 122, 0.18);
+  transition: transform 160ms ease, box-shadow 180ms ease, filter 180ms ease;
+}
+
+.weekly-operations-planner__button:hover {
+  transform: translateY(-2px);
+}
+
+.weekly-operations-planner__button:active {
+  transform: translateY(1px) scale(0.985);
+}
+
+.weekly-operations-planner__button[data-tone="secondary"] {
+  color: #12202e;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(18, 32, 46, 0.1);
+  box-shadow: none;
+}
+
+.weekly-operations-planner__empty-card {
+  display: grid;
+  gap: 8px;
+}
+
+@media (max-width: 1280px) {
+  .weekly-operations-planner__layout {
+    grid-template-columns: 1fr;
+  }
+
+  .weekly-operations-planner__detail {
+    order: -1;
+  }
+}
+
+@media (max-width: 1080px) {
+  .weekly-operations-planner__hero-grid,
+  .weekly-operations-planner__detail-grid,
+  .weekly-operations-planner__summary-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .weekly-operations-planner__toolbar-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .weekly-operations-planner__cast-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .weekly-operations-planner__hero-grid,
+  .weekly-operations-planner__summary-grid,
+  .weekly-operations-planner__detail-grid,
+  .weekly-operations-planner__day-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .weekly-operations-planner__alert,
+  .weekly-operations-planner__detail-hero,
+  .weekly-operations-planner__day-head {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

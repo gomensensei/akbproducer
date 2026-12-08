@@ -1,0 +1,135 @@
+.dome-review {
+  --dome-paper: #fff7e5;
+  --dome-amber: #f6ca79;
+  --dome-green: #a7e7c7;
+  --dome-muted: #bac8c3;
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  box-sizing: border-box;
+  overflow: auto;
+  overscroll-behavior: contain;
+  background: #101e20;
+  color: var(--dome-paper);
+  color-scheme: dark;
+  font-family: inherit;
+}
+.dome-review::backdrop { background: #101e20; }
+.dome-review *, .dome-review *::before { box-sizing: border-box; }
+.dome-spread {
+  min-height: 100%;
+  display: grid;
+  grid-template-columns: minmax(16rem, 0.78fr) minmax(0, 1.22fr);
+  grid-template-rows: 1fr auto;
+  max-width: 100rem;
+  margin-inline: auto;
+}
+.dome-poster {
+  position: relative;
+  isolation: isolate;
+  grid-row: span 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 3rem;
+  padding: clamp(1.5rem, 4vw, 5rem);
+  overflow: hidden;
+  background: #182b31;
+}
+.dome-poster::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  content: '';
+  background-image: linear-gradient(180deg, rgb(11 22 26 / 76%), rgb(12 20 23 / 13%) 38%, rgb(13 23 25 / 91%) 85%),
+    url('../../assets/scene-illustrations/flat/34-theater-stage-left.png');
+  background-position: center, 52% center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.dome-review[data-dome-result="win"] .dome-poster::before {
+  background-image: linear-gradient(180deg, rgb(11 22 26 / 77%), rgb(12 20 23 / 12%) 38%, rgb(13 23 25 / 91%) 85%),
+    url('../../assets/scene-illustrations/flat/18-theater-penlights.png');
+}
+.dome-period { color: #ffe1a7; font-size: .95rem; font-weight: 750; letter-spacing: .08em; }
+.dome-title-block h1 { margin: 0; font-size: clamp(1.45rem, 2.55vw, 2.9rem); line-height: 1.25; color: #fff8e7; }
+.dome-title-block h1:focus { outline: none; }
+.dome-distance { display: flex; align-items: baseline; gap: .6rem; margin: .35rem 0 .6rem; color: var(--dome-amber); }
+.dome-distance strong { font-size: clamp(5.1rem, 11vw, 12rem); font-weight: 650; line-height: 1; letter-spacing: -.065em; }
+.dome-distance span { font-size: 1.4rem; }
+.dome-distance.is-verdict { display: block; font-size: clamp(2.7rem, 5.2vw, 5.75rem); line-height: 1.2; font-weight: 750; }
+.dome-poster-note { max-width: 24rem; margin: .7rem 0 0; color: #f2f0df; font-size: .95rem; line-height: 1.6; }
+.dome-sheet { padding: clamp(1.3rem, 3.5vw, 4.25rem) clamp(1rem, 3.4vw, 4rem) 1rem; align-self: center; min-width: 0; width: 100%; }
+.dome-sheet-heading { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: .4rem 1rem; border-bottom: 1px solid #74847b; padding-bottom: .7rem; }
+.dome-sheet-heading h2 { color: var(--dome-paper); margin: 0; font-size: clamp(1.45rem, 2.7vw, 2.5rem); line-height: 1.25; }
+.dome-sheet-heading span { color: var(--dome-amber); font-weight: 700; }
+.dome-stats { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); column-gap: clamp(.9rem, 2.2vw, 2rem); }
+.dome-stat { min-width: 0; padding: clamp(.85rem, 1.55vw, 1.45rem) 0; border-bottom: 1px solid #435553; }
+.dome-stat[data-dome-metric="stageSkills"] { grid-column: 1 / -1; }
+.dome-stat-heading { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: .15rem .5rem; }
+.dome-stat h3 { margin: 0; color: #f3efe3; font-size: 1rem; }
+.dome-stat [data-dome-gap] { font-size: .8rem; color: var(--dome-amber); }
+.dome-stat.is-met [data-dome-gap] { color: var(--dome-green); }
+.dome-figure { display: flex; align-items: baseline; flex-wrap: wrap; gap: .1rem .35rem; margin: .3rem 0; }
+.dome-figure strong { font-size: clamp(1.65rem, 2.7vw, 3.35rem); line-height: 1.15; font-weight: 650; color: #fff9eb; overflow-wrap: anywhere; }
+.dome-figure small { font-size: .85rem; color: var(--dome-muted); }
+.dome-review [data-dome-value], .dome-review [data-dome-change], .dome-review [data-dome-gap] { font-variant-numeric: tabular-nums; }
+.dome-stat-foot { display: flex; flex-wrap: wrap; gap: .15rem .6rem; color: var(--dome-muted); font-size: .78rem; line-height: 1.55; }
+.dome-components { display: flex; flex-wrap: wrap; gap: .2rem 1.2rem; margin: .45rem 0 0; color: #f3efe3; font-size: .9rem; line-height: 1.6; overflow-wrap: anywhere; }
+.dome-components b, .dome-distance strong { font-variant-numeric: tabular-nums; }
+.dome-cast { margin-top: 1rem; }
+.dome-cast p { margin: 0 0 .35rem; color: #dfebe5; font-weight: 650; overflow-wrap: anywhere; }
+.dome-cast summary { padding: .35rem 0; color: var(--dome-green); width: fit-content; font-size: .88rem; cursor: pointer; }
+.dome-cast ul { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .4rem 1rem; list-style: none; margin: .4rem 0 0; padding: 0; color: #dfe6df; font-size: .84rem; overflow-wrap: anywhere; }
+.dome-controls {
+  position: sticky;
+  bottom: 0;
+  display: flex;
+  justify-content: flex-end;
+  padding: .85rem clamp(1rem, 3.4vw, 4rem) max(1rem, env(safe-area-inset-bottom));
+  background: #101e20;
+  border-top: 1px solid #35494a;
+}
+.dome-controls button {
+  min-height: 2.8rem;
+  padding: .5rem 1.45rem;
+  border: 1px solid #ffda96;
+  border-radius: 2rem;
+  color: #25251c;
+  background: #f6ca79;
+  font: inherit;
+  font-weight: 750;
+  cursor: pointer;
+}
+.dome-review :is(button,summary):focus-visible { outline: 3px solid #fff7e5; outline-offset: 3px; }
+.dome-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (prefers-reduced-motion: no-preference) {
+  .dome-review[open] .dome-poster::before { animation: dome-stage-entrance 1.4s ease-out both; }
+  @keyframes dome-stage-entrance { from { opacity: .55; transform: scale(1.035); } to { opacity: 1; transform: scale(1); } }
+}
+@media (max-width: 760px) {
+  .dome-spread { display: flex; flex-direction: column; }
+  .dome-poster { min-height: 13rem; gap: 1.5rem; padding: max(1.1rem, env(safe-area-inset-top)) 1.1rem 1.2rem; }
+  .dome-poster::before { background-position: center, center 58%; }
+  .dome-title-block h1 { font-size: 1.55rem; }
+  .dome-distance { margin: .1rem 0; }
+  .dome-distance strong { font-size: 4.1rem; }
+  .dome-distance.is-verdict { font-size: 2.5rem; }
+  .dome-poster-note { margin-top: .25rem; font-size: .83rem; }
+  .dome-sheet { flex: 1; padding: 1.1rem 1rem; }
+  .dome-figure strong { font-size: clamp(1.12rem, 5.1vw, 1.8rem); }
+  .dome-stat-foot { display: grid; }
+  .dome-stat { padding: .7rem 0; }
+  .dome-controls { padding-top: .55rem; }
+}
+@media (max-width: 350px) {
+  .dome-stats { grid-template-columns: 1fr; }
+}

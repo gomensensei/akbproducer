@@ -1,0 +1,312 @@
+.promotion-room-root {
+  width: 100%;
+}
+
+.promotion-room {
+  display: grid;
+  gap: 1rem;
+  color: #fbf5e7;
+}
+
+.promotion-room__hero,
+.promotion-room__notice,
+.promotion-room__panel {
+  border: 1px solid rgba(241, 214, 159, 0.15);
+  background:
+    radial-gradient(circle at 12% 10%, rgba(236, 173, 84, 0.18), transparent 34%),
+    radial-gradient(circle at 92% 0%, rgba(88, 180, 153, 0.14), transparent 36%),
+    linear-gradient(180deg, rgba(31, 25, 20, 0.95), rgba(15, 18, 18, 0.96));
+}
+
+.promotion-room__hero,
+.promotion-room__notice,
+.promotion-room__panel {
+  border-radius: 18px;
+  padding: 1rem;
+}
+
+.promotion-room__hero {
+  display: grid;
+  gap: 1rem;
+}
+
+.promotion-room__hero h2,
+.promotion-room__section-head h3,
+.promotion-room__ledger h3 {
+  margin: 0;
+  font-family: "Segoe UI", "PingFang HK", sans-serif;
+  font-weight: 760;
+}
+
+.promotion-room__hero p,
+.promotion-room__notice p,
+.promotion-room__section-head p,
+.promotion-room__target-card p,
+.promotion-room__tier-card p,
+.promotion-room__recommendation p,
+.promotion-room__ledger-row p,
+.promotion-room__empty p,
+.promotion-room__formula p {
+  margin: 0;
+  color: rgba(247, 237, 216, 0.72);
+  line-height: 1.48;
+}
+
+.promotion-room__eyebrow {
+  display: inline-flex;
+  margin-bottom: 0.42rem;
+  color: #f3bd6b;
+  font-size: 0.74rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.promotion-room__hero-grid,
+.promotion-room__evaluation-grid {
+  display: grid;
+  gap: 0.72rem;
+  grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+}
+
+.promotion-room__stat,
+.promotion-room__mini-stat {
+  display: grid;
+  gap: 0.28rem;
+  padding: 0.78rem 0.86rem;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.052);
+  border: 1px solid rgba(241, 214, 159, 0.1);
+}
+
+.promotion-room__stat span,
+.promotion-room__mini-stat span,
+.promotion-room__target-card span,
+.promotion-room__tier-card span,
+.promotion-room__formula span {
+  color: rgba(247, 237, 216, 0.68);
+  font-size: 0.78rem;
+}
+
+.promotion-room__stat strong,
+.promotion-room__mini-stat strong,
+.promotion-room__notice strong,
+.promotion-room__member-card strong,
+.promotion-room__target-card strong,
+.promotion-room__tier-card strong,
+.promotion-room__recommendation strong,
+.promotion-room__ledger-row strong {
+  color: #fffaf0;
+}
+
+.promotion-room__mini-stat.is-good {
+  border-color: rgba(105, 204, 145, 0.28);
+  background: rgba(68, 142, 95, 0.12);
+}
+
+.promotion-room__mini-stat.is-warning {
+  border-color: rgba(238, 192, 87, 0.28);
+  background: rgba(165, 116, 38, 0.14);
+}
+
+.promotion-room__mini-stat.is-danger {
+  border-color: rgba(241, 105, 110, 0.3);
+  background: rgba(144, 48, 58, 0.16);
+}
+
+.promotion-room__notice {
+  display: grid;
+  gap: 0.28rem;
+}
+
+.promotion-room__notice.is-hot {
+  border-color: rgba(243, 189, 107, 0.36);
+  box-shadow: 0 0 0 1px rgba(243, 189, 107, 0.1) inset;
+}
+
+.promotion-room__layout {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: minmax(260px, 0.8fr) minmax(420px, 1.4fr) minmax(300px, 0.88fr);
+}
+
+.promotion-room__panel,
+.promotion-room__main,
+.promotion-room__member-list,
+.promotion-room__recommend-list,
+.promotion-room__ledger {
+  display: grid;
+  align-content: start;
+  gap: 0.75rem;
+}
+
+.promotion-room__side {
+  position: sticky;
+  top: 1rem;
+}
+
+.promotion-room__section-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.8rem;
+}
+
+.promotion-room__member-card,
+.promotion-room__target-card,
+.promotion-room__tier-card {
+  display: grid;
+  gap: 0.54rem;
+  border: 1px solid rgba(241, 214, 159, 0.1);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.045);
+  color: #fffaf0;
+  text-align: left;
+  cursor: pointer;
+}
+
+.promotion-room__member-card {
+  padding: 0.78rem;
+}
+
+.promotion-room__target-card,
+.promotion-room__tier-card {
+  min-height: 150px;
+  padding: 0.86rem;
+}
+
+.promotion-room__member-card:hover,
+.promotion-room__target-card:hover,
+.promotion-room__tier-card:hover,
+.promotion-room__member-card.is-selected,
+.promotion-room__target-card.is-selected,
+.promotion-room__tier-card.is-selected {
+  border-color: rgba(243, 189, 107, 0.38);
+  background: rgba(243, 189, 107, 0.09);
+}
+
+.promotion-room__target-card.is-locked,
+.promotion-room__tier-card.is-locked,
+.promotion-room__recommendation.is-locked {
+  opacity: 0.62;
+}
+
+.promotion-room__member-card span,
+.promotion-room__member-card small,
+.promotion-room__member-card em,
+.promotion-room__split em {
+  color: rgba(247, 237, 216, 0.66);
+  font-size: 0.78rem;
+  font-style: normal;
+}
+
+.promotion-room__bar {
+  overflow: hidden;
+  height: 0.46rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.promotion-room__bar span {
+  display: block;
+  width: clamp(0%, var(--value, 0%), 100%);
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #f3bd6b, #58b499);
+}
+
+.promotion-room__target-grid,
+.promotion-room__tier-row {
+  display: grid;
+  gap: 0.72rem;
+}
+
+.promotion-room__target-grid {
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+}
+
+.promotion-room__tier-row {
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+}
+
+.promotion-room__split,
+.promotion-room__nav-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.55rem;
+}
+
+.promotion-room__pitch-desk {
+  gap: 1rem;
+}
+
+.promotion-room__button,
+.promotion-room__nav-row button {
+  border: 1px solid rgba(241, 214, 159, 0.16);
+  border-radius: 12px;
+  padding: 0.68rem 0.86rem;
+  background: rgba(255, 255, 255, 0.055);
+  color: #fffaf0;
+  cursor: pointer;
+}
+
+.promotion-room__button.is-accent {
+  background: linear-gradient(135deg, rgba(243, 189, 107, 0.28), rgba(88, 180, 153, 0.2));
+}
+
+.promotion-room__button:hover:not(:disabled),
+.promotion-room__nav-row button:hover {
+  border-color: rgba(243, 189, 107, 0.36);
+  background: rgba(243, 189, 107, 0.14);
+}
+
+.promotion-room__button:disabled {
+  opacity: 0.46;
+  cursor: not-allowed;
+}
+
+.promotion-room__formula,
+.promotion-room__recommendation,
+.promotion-room__ledger-row,
+.promotion-room__empty {
+  display: grid;
+  gap: 0.4rem;
+  border: 1px solid rgba(241, 214, 159, 0.1);
+  border-radius: 14px;
+  padding: 0.78rem;
+  background: rgba(255, 255, 255, 0.045);
+}
+
+.promotion-room__ledger-row.is-success {
+  border-color: rgba(105, 204, 145, 0.26);
+  background: rgba(68, 142, 95, 0.12);
+}
+
+.promotion-room__ledger-row.is-failure {
+  border-color: rgba(241, 105, 110, 0.22);
+  background: rgba(144, 48, 58, 0.12);
+}
+
+@media (max-width: 1180px) {
+  .promotion-room__layout {
+    grid-template-columns: 1fr;
+  }
+
+  .promotion-room__side {
+    position: static;
+  }
+}
+
+@media (max-width: 760px) {
+  .promotion-room__section-head {
+    display: grid;
+  }
+
+  .promotion-room__hero-grid,
+  .promotion-room__evaluation-grid,
+  .promotion-room__target-grid,
+  .promotion-room__tier-row {
+    grid-template-columns: 1fr;
+  }
+}

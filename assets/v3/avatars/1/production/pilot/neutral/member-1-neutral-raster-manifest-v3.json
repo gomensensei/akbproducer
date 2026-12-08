@@ -1,0 +1,169 @@
+{
+  "version": "1.0.0",
+  "memberId": "1",
+  "reaction": "neutral",
+  "sourceSheet": "C:\\Users\\User\\OneDrive\\桌面\\AKB PRODUCER\\Phrase 2 - chatgpt\\assets\\v3\\avatars\\1\\production\\sheets\\member-1-neutral-outfits-extracted-v4.png",
+  "registration": {
+    "canvas": [
+      384,
+      768
+    ],
+    "pivot": [
+      0.5,
+      0.94
+    ],
+    "fit": "contain"
+  },
+  "alphaPolicy": {
+    "corners": 0,
+    "normalizeOpaqueAtOrAbove": 250,
+    "clearAtOrBelow": 2
+  },
+  "sprites": [
+    {
+      "reaction": "neutral",
+      "outfitId": "handshake_tv",
+      "pngPath": "assets\\v3\\avatars\\1\\production\\pilot\\neutral\\member-1-neutral-handshake_tv-v3.png",
+      "webpPath": "assets\\v3\\avatars\\1\\production\\pilot\\neutral\\member-1-neutral-handshake_tv-v3.webp",
+      "width": 384,
+      "height": 768,
+      "sourceComponent": {
+        "pixels": 110167,
+        "minX": 36,
+        "minY": 155,
+        "maxX": 286,
+        "maxY": 790,
+        "width": 251,
+        "height": 636
+      },
+      "alpha": {
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparentRatio": 0.5560336642795138,
+        "partialRatio": 0.010932074652777778,
+        "opaqueRatio": 0.4330342610677083,
+        "maximum": 255
+      }
+    },
+    {
+      "reaction": "neutral",
+      "outfitId": "training",
+      "pngPath": "assets\\v3\\avatars\\1\\production\\pilot\\neutral\\member-1-neutral-training-v3.png",
+      "webpPath": "assets\\v3\\avatars\\1\\production\\pilot\\neutral\\member-1-neutral-training-v3.webp",
+      "width": 384,
+      "height": 768,
+      "sourceComponent": {
+        "pixels": 105300,
+        "minX": 332,
+        "minY": 156,
+        "maxX": 589,
+        "maxY": 793,
+        "width": 258,
+        "height": 638
+      },
+      "alpha": {
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparentRatio": 0.5778978135850694,
+        "partialRatio": 0.010701497395833334,
+        "opaqueRatio": 0.4114006890190972,
+        "maximum": 255
+      }
+    },
+    {
+      "reaction": "neutral",
+      "outfitId": "concert_music",
+      "pngPath": "assets\\v3\\avatars\\1\\production\\pilot\\neutral\\member-1-neutral-concert_music-v3.png",
+      "webpPath": "assets\\v3\\avatars\\1\\production\\pilot\\neutral\\member-1-neutral-concert_music-v3.webp",
+      "width": 384,
+      "height": 768,
+      "sourceComponent": {
+        "pixels": 124643,
+        "minX": 621,
+        "minY": 152,
+        "maxX": 900,
+        "maxY": 794,
+        "width": 280,
+        "height": 643
+      },
+      "alpha": {
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparentRatio": 0.5087517632378472,
+        "partialRatio": 0.010813395182291666,
+        "opaqueRatio": 0.4804348415798611,
+        "maximum": 255
+      }
+    },
+    {
+      "reaction": "neutral",
+      "outfitId": "theater",
+      "pngPath": "assets\\v3\\avatars\\1\\production\\pilot\\neutral\\member-1-neutral-theater-v3.png",
+      "webpPath": "assets\\v3\\avatars\\1\\production\\pilot\\neutral\\member-1-neutral-theater-v3.webp",
+      "width": 384,
+      "height": 768,
+      "sourceComponent": {
+        "pixels": 107450,
+        "minX": 929,
+        "minY": 158,
+        "maxX": 1206,
+        "maxY": 795,
+        "width": 278,
+        "height": 638
+      },
+      "alpha": {
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparentRatio": 0.5701192220052084,
+        "partialRatio": 0.009362114800347222,
+        "opaqueRatio": 0.4205186631944444,
+        "maximum": 255
+      }
+    },
+    {
+      "reaction": "neutral",
+      "outfitId": "mv_other",
+      "pngPath": "assets\\v3\\avatars\\1\\production\\pilot\\neutral\\member-1-neutral-mv_other-v3.png",
+      "webpPath": "assets\\v3\\avatars\\1\\production\\pilot\\neutral\\member-1-neutral-mv_other-v3.webp",
+      "width": 384,
+      "height": 768,
+      "sourceComponent": {
+        "pixels": 102236,
+        "minX": 1232,
+        "minY": 159,
+        "maxX": 1495,
+        "maxY": 795,
+        "width": 264,
+        "height": 637
+      },
+      "alpha": {
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparentRatio": 0.5884535047743056,
+        "partialRatio": 0.011491563585069444,
+        "opaqueRatio": 0.400054931640625,
+        "maximum": 255
+      }
+    }
+  ]
+}

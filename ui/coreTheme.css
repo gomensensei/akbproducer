@@ -1,0 +1,2544 @@
+@import url("https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700;800&family=Zen+Maru+Gothic:wght@500;700;900&display=swap");
+
+:root {
+  --bg-dark-1: #0a0a0f;
+  --bg-dark-2: #120b1c;
+  --bg-dark-3: #1a1a2e;
+  --panel-bg: rgba(20, 20, 25, 0.65);
+  --panel-bg-strong: rgba(16, 16, 22, 0.88);
+  --panel-line: rgba(255, 255, 255, 0.08);
+  --panel-line-strong: rgba(255, 255, 255, 0.16);
+  --primary-neon: #ff4081;
+  --primary-glow: rgba(255, 64, 129, 0.4);
+  --accent-cyan: #00e5ff;
+  --accent-purple: #9b2de3;
+  --stat-excellent: #00e676;
+  --stat-warning: #ffd600;
+  --stat-danger: #ff5252;
+  --text-main: #ffffff;
+  --text-sec: #a0a0a0;
+  --text-dim: rgba(255, 255, 255, 0.64);
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: linear-gradient(-45deg, var(--bg-dark-1), var(--bg-dark-2), var(--bg-dark-3));
+  background-size: 400% 400%;
+  animation: gradientBG 20s ease infinite;
+  color: var(--text-main);
+  font-family: "Noto Sans JP", "IBM Plex Mono", "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+body {
+  min-height: 100dvh;
+  color: var(--text-main);
+  overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body::after {
+  content: " ";
+  display: block;
+  position: fixed;
+  inset: 0;
+  background:
+    linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.1) 50%),
+    linear-gradient(90deg, rgba(255, 0, 0, 0.03), rgba(0, 255, 0, 0.01), rgba(0, 0, 255, 0.03));
+  background-size: 100% 2px, 3px 100%;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+body.native-feel {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+body.native-feel img {
+  -webkit-user-drag: none;
+}
+
+body.native-feel input,
+body.native-feel textarea {
+  user-select: auto;
+}
+
+.allow-save {
+  -webkit-touch-callout: default !important;
+  pointer-events: auto;
+}
+
+#app,
+.phrase3-shell-root {
+  min-height: 100vh;
+}
+
+.phrase3-shell-root,
+.story-dashboard-root,
+.campaign-timeline-root,
+.finance-desk-root,
+.goods-studio-root,
+.jobs-execution-page-root,
+.live-replay-panel-root,
+.operations-inbox-root,
+.selection-panel-root,
+.single-project-studio-root,
+.training-center-root,
+.trend-intel-desk-root {
+  color: var(--text-main);
+}
+
+.phrase3-shell {
+  display: grid;
+  grid-template-columns: 276px minmax(0, 1fr);
+  min-height: 100%;
+  background:
+    radial-gradient(circle at top left, rgba(255, 64, 129, 0.14), transparent 20%),
+    radial-gradient(circle at bottom right, rgba(0, 229, 255, 0.12), transparent 22%),
+    linear-gradient(145deg, rgba(10, 10, 15, 0.92), rgba(12, 14, 24, 0.96) 38%, rgba(19, 17, 36, 0.98) 100%);
+}
+
+.phrase3-shell__sidebar,
+.phrase3-shell__topbar {
+  background: rgba(10, 12, 20, 0.58);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+.phrase3-shell__brand,
+.phrase3-shell__status,
+.phrase3-shell__producer,
+.phrase3-shell__pane,
+.phrase3-shell__notice,
+.phrase3-shell__metric,
+.phrase3-shell__nav button,
+.phrase3-shell__button {
+  color: var(--text-main) !important;
+}
+
+.phrase3-shell__brand p,
+.phrase3-shell__status p,
+.phrase3-shell__producer p,
+.phrase3-shell__metric span,
+.phrase3-shell__nav button span,
+.phrase3-shell__notice p,
+.phrase3-shell__brand-mark,
+.phrase3-shell__blocker-chip {
+  color: var(--text-sec) !important;
+}
+
+.phrase3-shell__content {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0));
+}
+
+.phrase3-shell__nav button,
+.phrase3-shell__button,
+.operations-inbox__button,
+.story-dashboard__action,
+.jobs-execution-page__button,
+.live-replay-panel__button,
+.goods-studio__button,
+.single-project-studio__button,
+.training-center__button,
+.member-directory-chip,
+.selection-panel__button,
+.selection-panel__chip {
+  color: var(--text-main);
+}
+
+.phrase3-shell__button[data-tone="secondary"],
+.operations-inbox__button[data-tone="secondary"],
+.story-dashboard__action[data-tone="secondary"],
+.jobs-execution-page__button[data-tone="secondary"],
+.live-replay-panel__button[data-tone="secondary"],
+.goods-studio__button:not(.is-accent),
+.single-project-studio__button:not(.is-accent),
+.training-center__button,
+.member-directory-chip,
+.selection-panel__button:not(.is-accent),
+.selection-panel__chip {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid var(--panel-line);
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.04);
+}
+
+.phrase3-shell__button,
+.operations-inbox__button.is-primary,
+.story-dashboard__action:not([data-tone="secondary"]),
+.jobs-execution-page__button.is-accent,
+.live-replay-panel__button.is-accent,
+.goods-studio__button.is-accent,
+.single-project-studio__button.is-accent,
+.selection-panel__button.is-accent {
+  background: linear-gradient(135deg, var(--primary-neon), var(--accent-purple));
+  box-shadow: 0 14px 26px rgba(155, 45, 227, 0.22);
+}
+
+.core-ui-button,
+.core-ui-form,
+.core-ui-text-main,
+.core-ui-text-sec,
+.apple-glass-3d,
+.hover-glow,
+.glitch-text,
+.float-anim,
+.cq-card,
+.cq-padding {
+  position: relative;
+}
+
+.apple-glass-3d {
+  background: linear-gradient(160deg, rgba(28, 28, 34, 0.9), rgba(12, 12, 18, 0.94)) !important;
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border-radius: 24px;
+  border: 1px solid var(--panel-line) !important;
+  border-top: 1px solid var(--panel-line-strong) !important;
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.6),
+    inset 0 1px 1px rgba(255, 255, 255, 0.05);
+  transform-style: preserve-3d;
+  transform: perspective(1000px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+  transition: transform 0.1s ease-out, border-color 0.3s, box-shadow 0.3s, background 0.3s;
+  overflow: hidden;
+  will-change: transform;
+}
+
+.apple-glass-3d.is-active {
+  border-color: var(--accent-cyan) !important;
+  box-shadow:
+    inset 0 0 20px rgba(0, 229, 255, 0.15),
+    0 20px 40px rgba(0, 0, 0, 0.6);
+}
+
+.apple-glass-3d.is-danger {
+  border-color: var(--stat-danger) !important;
+  animation: danger-pulse 2s infinite;
+}
+
+.hover-glow {
+  transition:
+    transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275),
+    box-shadow 0.3s,
+    border-color 0.3s;
+}
+
+.hover-glow:hover {
+  transform: translateY(-5px) scale(1.01);
+  box-shadow: 0 15px 35px var(--primary-glow);
+  border-color: var(--primary-neon) !important;
+  z-index: 2;
+}
+
+.glitch-text {
+  color: var(--text-main) !important;
+  font-weight: 900;
+}
+
+.glitch-text::before,
+.glitch-text::after {
+  content: attr(data-text);
+  position: absolute;
+  inset: 0;
+  background: transparent;
+  pointer-events: none;
+}
+
+.glitch-text::before {
+  left: 2px;
+  text-shadow: -1px 0 red;
+  clip: rect(24px, 9999px, 90px, 0);
+  animation: glitch-anim-2 3s infinite linear alternate-reverse;
+  opacity: 0.26;
+}
+
+.glitch-text::after {
+  left: -2px;
+  text-shadow: -1px 0 blue;
+  clip: rect(85px, 9999px, 140px, 0);
+  animation: glitch-anim 2.5s infinite linear alternate-reverse;
+  opacity: 0.26;
+}
+
+.float-anim {
+  animation: float 6s ease-in-out infinite;
+  will-change: transform;
+}
+
+.cq-card {
+  container-type: inline-size;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.cq-title {
+  font-size: 8cqw;
+  font-weight: 900;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: var(--text-main);
+}
+
+.cq-padding {
+  padding: 4cqw;
+}
+
+.core-ui-button {
+  color: var(--text-main) !important;
+}
+
+.core-ui-form {
+  background: rgba(255, 255, 255, 0.08) !important;
+  color: var(--text-main) !important;
+  border: 1px solid var(--panel-line) !important;
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.04);
+}
+
+.core-ui-form::placeholder {
+  color: var(--text-dim);
+}
+
+.core-ui-text-main {
+  color: var(--text-main) !important;
+}
+
+.core-ui-text-sec {
+  color: var(--text-sec) !important;
+}
+
+body.native-feel [class*="__stat"],
+body.native-feel [class*="__lane-card"],
+body.native-feel [class*="__signal-card"],
+body.native-feel [class*="__history-row"],
+body.native-feel [class*="__report-card"],
+body.native-feel [class*="__summary-card"],
+body.native-feel [class*="__entry-card"],
+body.native-feel [class*="__event-card"],
+body.native-feel [class*="__incident-card"],
+body.native-feel [class*="__mail-item"],
+body.native-feel [class*="__recommend-card"],
+body.native-feel [class*="__detail-card"],
+body.native-feel [class*="__log-card"],
+body.native-feel [class*="__quick-card"],
+body.native-feel [class*="__bullet"],
+body.native-feel [class*="__empty"] {
+  color: var(--text-main) !important;
+  background:
+    linear-gradient(160deg, rgba(28, 28, 34, 0.86), rgba(12, 12, 18, 0.92)) !important;
+  border-color: var(--panel-line) !important;
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.04),
+    0 14px 32px rgba(0, 0, 0, 0.36) !important;
+}
+
+body.native-feel [class*="__stat"] strong,
+body.native-feel [class*="__lane-card"] strong,
+body.native-feel [class*="__signal-card"] strong,
+body.native-feel [class*="__history-row"] strong,
+body.native-feel [class*="__report-card"] strong,
+body.native-feel [class*="__summary-card"] strong,
+body.native-feel [class*="__entry-card"] strong,
+body.native-feel [class*="__event-card"] strong,
+body.native-feel [class*="__incident-card"] strong,
+body.native-feel [class*="__mail-item"] strong,
+body.native-feel [class*="__recommend-card"] strong,
+body.native-feel [class*="__detail-card"] strong,
+body.native-feel [class*="__log-card"] strong,
+body.native-feel [class*="__quick-card"] strong,
+body.native-feel [class*="__empty"] strong {
+  color: var(--text-main) !important;
+}
+
+body.native-feel [class*="__stat"] span,
+body.native-feel [class*="__lane-card"] p,
+body.native-feel [class*="__lane-card"] span,
+body.native-feel [class*="__signal-card"] p,
+body.native-feel [class*="__signal-card"] span,
+body.native-feel [class*="__history-row"] p,
+body.native-feel [class*="__history-row"] span,
+body.native-feel [class*="__report-card"] p,
+body.native-feel [class*="__report-card"] span,
+body.native-feel [class*="__summary-card"] p,
+body.native-feel [class*="__summary-card"] span,
+body.native-feel [class*="__entry-card"] p,
+body.native-feel [class*="__entry-card"] span,
+body.native-feel [class*="__event-card"] p,
+body.native-feel [class*="__event-card"] span,
+body.native-feel [class*="__incident-card"] p,
+body.native-feel [class*="__incident-card"] span,
+body.native-feel [class*="__mail-item"] p,
+body.native-feel [class*="__mail-item"] span,
+body.native-feel [class*="__recommend-card"] p,
+body.native-feel [class*="__recommend-card"] span,
+body.native-feel [class*="__detail-card"] p,
+body.native-feel [class*="__detail-card"] span,
+body.native-feel [class*="__log-card"] p,
+body.native-feel [class*="__log-card"] span,
+body.native-feel [class*="__quick-card"] p,
+body.native-feel [class*="__quick-card"] span,
+body.native-feel [class*="__empty"] p,
+body.native-feel [class*="__bullet"] {
+  color: var(--text-sec) !important;
+}
+
+body.native-feel [class*="__axis-bar"],
+body.native-feel [class*="__progress"],
+body.native-feel [class*="__meter"] {
+  background: rgba(255, 255, 255, 0.08) !important;
+}
+
+body.native-feel [class*="__axis-bar"] span,
+body.native-feel [class*="__progress"] span,
+body.native-feel [class*="__meter"] span {
+  background: linear-gradient(90deg, #f67272, #8dd4b2) !important;
+}
+
+.global-ripple {
+  position: fixed;
+  border-radius: 999px;
+  transform: scale(0);
+  z-index: 9999;
+  background: rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(231, 194, 118, 0.3);
+  pointer-events: none;
+  animation: ripple-anim 0.6s ease-out forwards;
+  will-change: transform, opacity;
+}
+
+.screen-shake {
+  animation: shake 0.4s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+  transform: translate3d(0, 0, 0);
+  backface-visibility: hidden;
+}
+
+input[type="range"] {
+  touch-action: pan-y;
+  accent-color: var(--primary-neon);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.2);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-neon);
+  box-shadow: 0 0 10px var(--primary-neon);
+}
+
+@keyframes gradientBG {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes danger-pulse {
+  0%,
+  100% {
+    box-shadow: inset 0 0 10px rgba(255, 82, 82, 0.2);
+  }
+  50% {
+    box-shadow: inset 0 0 30px rgba(255, 82, 82, 0.5);
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes glitch-anim {
+  0% {
+    clip: rect(10px, 9999px, 81px, 0);
+  }
+  20% {
+    clip: rect(62px, 9999px, 12px, 0);
+  }
+  40% {
+    clip: rect(24px, 9999px, 54px, 0);
+  }
+  60% {
+    clip: rect(86px, 9999px, 20px, 0);
+  }
+  80% {
+    clip: rect(12px, 9999px, 90px, 0);
+  }
+  100% {
+    clip: rect(50px, 9999px, 30px, 0);
+  }
+}
+
+@keyframes glitch-anim-2 {
+  0% {
+    clip: rect(54px, 9999px, 84px, 0);
+  }
+  20% {
+    clip: rect(4px, 9999px, 44px, 0);
+  }
+  40% {
+    clip: rect(64px, 9999px, 98px, 0);
+  }
+  60% {
+    clip: rect(12px, 9999px, 72px, 0);
+  }
+  80% {
+    clip: rect(34px, 9999px, 116px, 0);
+  }
+  100% {
+    clip: rect(18px, 9999px, 62px, 0);
+  }
+}
+
+@keyframes ripple-anim {
+  to {
+    transform: scale(12);
+    opacity: 0;
+  }
+}
+
+@keyframes shake {
+  10%,
+  90% {
+    transform: translate3d(-2px, 0, 0);
+  }
+  20%,
+  80% {
+    transform: translate3d(4px, 0, 0);
+  }
+  30%,
+  50%,
+  70% {
+    transform: translate3d(-8px, 2px, 0);
+  }
+  40%,
+  60% {
+    transform: translate3d(8px, -2px, 0);
+  }
+}
+
+@media (max-width: 1120px) {
+  .phrase3-shell {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Nook-sensei Cozy UI layer: soft shell over the hardcore simulation. */
+:root {
+  --font-cozy: "M PLUS Rounded 1c", "Zen Maru Gothic", "BIZ UDPGothic", "Yu Gothic", "Noto Sans TC", sans-serif;
+  --nook-bg: #e8f5e9;
+  --panel-cream: #fffdf7;
+  --panel-cream-strong: #fff8e8;
+  --border-wood: #d4c4b7;
+  --shadow-wood: rgba(168, 132, 100, 0.34);
+  --nook-green: #67c2a3;
+  --nook-green-dark: #4c9f85;
+  --peach-pink: #f8a8a8;
+  --sky-blue: #7ac1e4;
+  --warning-orange: #f4c05f;
+  --nook-brown: #6b5b4b;
+  --nook-brown-soft: rgba(107, 91, 75, 0.68);
+  --bg-dark-1: var(--nook-bg);
+  --bg-dark-2: #f3fbef;
+  --bg-dark-3: #fff7e8;
+  --panel-bg: rgba(255, 253, 247, 0.9);
+  --panel-bg-strong: rgba(255, 253, 247, 0.98);
+  --panel-line: rgba(212, 196, 183, 0.72);
+  --panel-line-strong: rgba(107, 91, 75, 0.16);
+  --primary-neon: var(--nook-green);
+  --primary-glow: rgba(103, 194, 163, 0.22);
+  --accent-cyan: var(--sky-blue);
+  --accent-purple: #b79ad8;
+  --stat-excellent: var(--nook-green);
+  --stat-warning: var(--warning-orange);
+  --stat-danger: #e7837f;
+  --text-main: var(--nook-brown);
+  --text-sec: var(--nook-brown-soft);
+  --text-dim: rgba(107, 91, 75, 0.5);
+}
+
+html,
+body {
+  background:
+    linear-gradient(135deg, rgba(232, 245, 233, 0.96), rgba(255, 247, 232, 0.96)) !important;
+  background-size: auto !important;
+  animation: none !important;
+  color: var(--text-main) !important;
+  font-family: var(--font-cozy) !important;
+  letter-spacing: 0 !important;
+}
+
+body {
+  position: relative;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background-image:
+    radial-gradient(circle, rgba(103, 194, 163, 0.16) 0 5px, transparent 6px),
+    radial-gradient(circle, rgba(248, 168, 168, 0.14) 0 4px, transparent 5px),
+    radial-gradient(circle, rgba(122, 193, 228, 0.12) 0 4px, transparent 5px);
+  background-position: 0 0, 38px 34px, 76px 12px;
+  background-size: 112px 96px, 128px 116px, 148px 132px;
+  animation: cozyDrift 48s linear infinite;
+}
+
+body::after {
+  content: none !important;
+  display: none !important;
+}
+
+#app,
+.phrase3-shell-root {
+  position: relative;
+  z-index: 1;
+}
+
+.phrase3-shell-root,
+.story-dashboard-root,
+.campaign-timeline-root,
+.finance-desk-root,
+.goods-studio-root,
+.jobs-execution-page-root,
+.live-replay-panel-root,
+.operations-inbox-root,
+.selection-panel-root,
+.single-project-studio-root,
+.training-center-root,
+.trend-intel-desk-root {
+  color: var(--text-main) !important;
+  font-family: var(--font-cozy) !important;
+}
+
+.apple-glass-3d,
+body.native-feel [class*="__stat"],
+body.native-feel [class*="__lane-card"],
+body.native-feel [class*="__signal-card"],
+body.native-feel [class*="__history-row"],
+body.native-feel [class*="__report-card"],
+body.native-feel [class*="__summary-card"],
+body.native-feel [class*="__entry-card"],
+body.native-feel [class*="__event-card"],
+body.native-feel [class*="__incident-card"],
+body.native-feel [class*="__mail-item"],
+body.native-feel [class*="__recommend-card"],
+body.native-feel [class*="__detail-card"],
+body.native-feel [class*="__log-card"],
+body.native-feel [class*="__quick-card"],
+body.native-feel [class*="__bullet"],
+body.native-feel [class*="__empty"] {
+  color: var(--text-main) !important;
+  background: var(--panel-cream) !important;
+  border: 3px solid var(--border-wood) !important;
+  border-top-color: #eadfd2 !important;
+  border-radius: 30px !important;
+  box-shadow:
+    0 8px 0 var(--shadow-wood),
+    0 18px 34px rgba(107, 91, 75, 0.08) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  transform-style: flat !important;
+}
+
+.apple-glass-3d.is-active {
+  border-color: var(--nook-green) !important;
+  box-shadow:
+    0 8px 0 rgba(76, 159, 133, 0.32),
+    0 18px 34px rgba(103, 194, 163, 0.12) !important;
+}
+
+.apple-glass-3d.is-danger {
+  border-color: rgba(231, 131, 127, 0.72) !important;
+  animation: none !important;
+}
+
+.hover-glow {
+  transition: transform 160ms ease, box-shadow 180ms ease, border-color 180ms ease, background 180ms ease !important;
+}
+
+.hover-glow:hover {
+  transform: translateY(-2px) !important;
+  border-color: rgba(103, 194, 163, 0.82) !important;
+  box-shadow:
+    0 8px 0 rgba(76, 159, 133, 0.26),
+    0 18px 34px rgba(103, 194, 163, 0.13) !important;
+}
+
+.glitch-text {
+  color: var(--text-main) !important;
+  text-shadow: none !important;
+}
+
+.glitch-text::before,
+.glitch-text::after {
+  display: none !important;
+  animation: none !important;
+}
+
+.float-anim {
+  animation: cozyFloat 7s ease-in-out infinite;
+}
+
+.core-ui-text-main,
+body.native-feel strong,
+body.native-feel h1,
+body.native-feel h2,
+body.native-feel h3 {
+  color: var(--text-main) !important;
+}
+
+.core-ui-text-sec,
+body.native-feel p,
+body.native-feel small,
+body.native-feel [class*="__note"],
+body.native-feel [class*="__meta"],
+body.native-feel [class*="__copy"],
+body.native-feel [class*="__label"],
+body.native-feel [class*="__eyebrow"] {
+  color: var(--text-sec) !important;
+}
+
+.core-ui-button,
+.phrase3-shell__button,
+.operations-inbox__button,
+.story-dashboard__action,
+.jobs-execution-page__button,
+.live-replay-panel__button,
+.goods-studio__button,
+.single-project-studio__button,
+.training-center__button,
+.member-directory-chip,
+.selection-panel__button,
+.selection-panel__chip {
+  color: #fffdf7 !important;
+  background: var(--nook-green) !important;
+  border: 0 !important;
+  border-radius: 999px !important;
+  box-shadow: 0 6px 0 var(--nook-green-dark) !important;
+  font-family: var(--font-cozy) !important;
+  font-weight: 800 !important;
+}
+
+.core-ui-button:hover,
+.phrase3-shell__button:hover,
+.operations-inbox__button:hover,
+.story-dashboard__action:hover,
+.jobs-execution-page__button:hover,
+.live-replay-panel__button:hover,
+.goods-studio__button:hover,
+.single-project-studio__button:hover,
+.training-center__button:hover,
+.selection-panel__button:hover {
+  transform: translateY(-2px) !important;
+}
+
+.core-ui-button:active,
+.phrase3-shell__button:active,
+.operations-inbox__button:active,
+.story-dashboard__action:active,
+.jobs-execution-page__button:active,
+.live-replay-panel__button:active,
+.goods-studio__button:active,
+.single-project-studio__button:active,
+.training-center__button:active,
+.selection-panel__button:active {
+  transform: translateY(6px) !important;
+  box-shadow: 0 0 0 transparent !important;
+}
+
+.phrase3-shell__button[data-tone="secondary"],
+.operations-inbox__button[data-tone="secondary"],
+.story-dashboard__action[data-tone="secondary"],
+.jobs-execution-page__button[data-tone="secondary"],
+.live-replay-panel__button[data-tone="secondary"],
+.goods-studio__button:not(.is-accent),
+.single-project-studio__button:not(.is-accent),
+.training-center__button,
+.member-directory-chip,
+.selection-panel__button:not(.is-accent),
+.selection-panel__chip {
+  color: var(--nook-brown) !important;
+  background: var(--panel-cream-strong) !important;
+  border: 2px solid var(--border-wood) !important;
+  box-shadow: 0 4px 0 rgba(168, 132, 100, 0.28) !important;
+}
+
+.phrase3-shell__button.is-blocked,
+.operations-inbox__button.is-danger,
+.single-project-studio__button.is-danger {
+  color: #fffdf7 !important;
+  background: var(--warning-orange) !important;
+  box-shadow: 0 6px 0 rgba(190, 132, 43, 0.48) !important;
+}
+
+.core-ui-form,
+body.native-feel input,
+body.native-feel select,
+body.native-feel textarea {
+  color: var(--text-main) !important;
+  background: #fffaf0 !important;
+  border: 2px solid var(--border-wood) !important;
+  border-radius: 18px !important;
+  box-shadow: inset 0 2px 0 rgba(107, 91, 75, 0.05) !important;
+  font-family: var(--font-cozy) !important;
+}
+
+.core-ui-form::placeholder,
+body.native-feel input::placeholder,
+body.native-feel textarea::placeholder {
+  color: var(--text-dim) !important;
+}
+
+body.native-feel [class*="__axis-bar"],
+body.native-feel [class*="__progress"],
+body.native-feel [class*="__meter"] {
+  background: rgba(212, 196, 183, 0.34) !important;
+  border-radius: 999px !important;
+}
+
+body.native-feel [class*="__axis-bar"] span,
+body.native-feel [class*="__progress"] span,
+body.native-feel [class*="__meter"] span {
+  background: linear-gradient(90deg, var(--nook-green), var(--sky-blue)) !important;
+  border-radius: 999px !important;
+}
+
+.global-ripple {
+  background: transparent !important;
+  border: 4px solid rgba(103, 194, 163, 0.68) !important;
+  animation: cozyRipple 0.52s ease-out forwards !important;
+}
+
+.screen-shake {
+  animation: cozyShake 0.34s ease-out both !important;
+}
+
+input[type="range"] {
+  accent-color: var(--nook-green) !important;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 253, 247, 0.62) !important;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(103, 194, 163, 0.58) !important;
+  border-radius: 999px !important;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--nook-green) !important;
+  box-shadow: none !important;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 4px solid rgba(122, 193, 228, 0.65) !important;
+  outline-offset: 4px !important;
+}
+
+@keyframes cozyDrift {
+  from {
+    background-position: 0 0, 38px 34px, 76px 12px;
+  }
+  to {
+    background-position: 112px 96px, 166px 150px, 224px 144px;
+  }
+}
+
+@keyframes cozyFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-3px);
+  }
+}
+
+@keyframes cozyRipple {
+  to {
+    transform: scale(3);
+    opacity: 0;
+    border-width: 0;
+  }
+}
+
+@keyframes cozyShake {
+  20% {
+    transform: translate3d(-3px, 0, 0);
+  }
+  40% {
+    transform: translate3d(3px, 0, 0);
+  }
+  60% {
+    transform: translate3d(-2px, 0, 0);
+  }
+  80% {
+    transform: translate3d(2px, 0, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* Stronger Animal Crossing-inspired pass, based on the supplied crisis-center sample. */
+body::after {
+  content: "" !important;
+  display: block !important;
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.55;
+  background-image:
+    radial-gradient(circle, rgba(244, 192, 95, 0.16) 0 2px, transparent 3px),
+    radial-gradient(circle, rgba(103, 194, 163, 0.13) 0 2px, transparent 3px);
+  background-size: 24px 24px, 30px 30px;
+  background-position: 0 0, 15px 10px;
+  animation: cozyTinyDots 36s linear infinite;
+}
+
+body.native-feel :is(
+  .producer-profile__hero,
+  .producer-profile__backgrounds,
+  .producer-profile__allocation,
+  .producer-profile__summary,
+  .producer-profile__panel,
+  .producer-profile__stat-card,
+  .producer-profile__background-card,
+  .producer-profile__metric,
+  .producer-profile__chip,
+  .producer-profile__facet,
+  .producer-profile__summary-card,
+  .operations-inbox__layout,
+  .operations-inbox__hero,
+  .operations-inbox__mail-item,
+  .operations-inbox__detail,
+  .operations-inbox__decision-card,
+  .story-dashboard__hero,
+  .story-dashboard__panel,
+  .story-dashboard__stat,
+  .story-dashboard__quick-card,
+  .achievement-collection,
+  .achievement-collection__item,
+  .fanbase-analytics__segment,
+  .fanbase-analytics__panel,
+  .contract-negotiation__shell,
+  .contract-negotiation__card,
+  .facilities-manager__shell,
+  .facilities-manager__card,
+  .promotion-room__shell,
+  .promotion-room__card,
+  .records-hall__shell,
+  .records-hall__card,
+  .recruit-graduation__shell,
+  .recruit-graduation__card,
+  [class*="__card"],
+  [class*="__panel"],
+  [class*="__item"],
+  [class*="__row"],
+  [class*="__entry"],
+  [class*="__option"],
+  [class*="__summary"],
+  [class*="__visual"],
+  [class*="__scene"],
+  [class*="__stage"],
+  [class*="__cell"]
+) {
+  color: var(--nook-brown) !important;
+  background:
+    linear-gradient(135deg, rgba(255, 253, 247, 0.98), rgba(255, 250, 240, 0.96)) !important;
+  border: 4px solid var(--border-wood) !important;
+  border-radius: 36px !important;
+  box-shadow:
+    0 8px 0 rgba(168, 132, 100, 0.32),
+    0 16px 28px rgba(107, 91, 75, 0.08) !important;
+  text-shadow: none !important;
+}
+
+body.native-feel :is(
+  .producer-profile__visual,
+  .sim-scene,
+  [class*="__visual"],
+  [class*="__scene"]
+) {
+  background:
+    radial-gradient(circle at 50% 42%, rgba(255, 253, 247, 0.78) 0 18%, transparent 19%),
+    radial-gradient(circle at 24% 20%, rgba(122, 193, 228, 0.16) 0 10%, transparent 11%),
+    linear-gradient(135deg, rgba(232, 245, 233, 0.9), rgba(255, 248, 232, 0.9)) !important;
+}
+
+body.native-feel .producer-profile__hero,
+body.native-feel .producer-profile__layout {
+  grid-template-columns: minmax(280px, 0.92fr) minmax(280px, 0.68fr) !important;
+  gap: 18px !important;
+}
+
+body.native-feel .producer-profile__visual {
+  min-height: 220px !important;
+}
+
+body.native-feel .producer-profile__hero h2 {
+  font-size: clamp(1.7rem, 1.25rem + 1vw, 2.25rem) !important;
+  line-height: 1.08 !important;
+}
+
+body.native-feel .producer-profile__hero-metrics,
+body.native-feel .producer-profile__chip-row,
+body.native-feel .producer-profile__actions {
+  gap: 11px !important;
+}
+
+body.native-feel :is(
+  .producer-profile__eyebrow,
+  .producer-profile__badge,
+  [class*="__badge"],
+  [class*="__tag"],
+  [class*="__pill"],
+  [class*="__chip"]
+) {
+  color: var(--nook-green-dark) !important;
+  background: rgba(232, 245, 233, 0.92) !important;
+  border: 2px solid rgba(103, 194, 163, 0.46) !important;
+  border-radius: 999px !important;
+  box-shadow: inset 0 -2px 0 rgba(76, 159, 133, 0.12) !important;
+  font-family: var(--font-cozy) !important;
+  font-weight: 800 !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+
+body.native-feel :is(
+  .is-alert,
+  .is-warn,
+  .is-warning,
+  [data-tone="alert"],
+  [data-tone="warning"]
+):not(button) {
+  color: #8b6422 !important;
+  background: rgba(244, 192, 95, 0.24) !important;
+  border-color: rgba(244, 192, 95, 0.72) !important;
+}
+
+body.native-feel :is(
+  .core-ui-button,
+  button,
+  .producer-profile__action,
+  [class*="__button"],
+  [class*="__action"]
+) {
+  min-height: 42px;
+  color: #fffdf7 !important;
+  background: var(--nook-green) !important;
+  border: 0 !important;
+  border-radius: 999px !important;
+  box-shadow: 0 8px 0 var(--nook-green-dark) !important;
+  font-family: var(--font-cozy) !important;
+  font-weight: 800 !important;
+  letter-spacing: 0 !important;
+  transition:
+    transform 90ms cubic-bezier(0.4, 0, 0.2, 1),
+    box-shadow 90ms cubic-bezier(0.4, 0, 0.2, 1),
+    filter 160ms ease !important;
+}
+
+body.native-feel :is(
+  button[data-tone="secondary"],
+  .producer-profile__action[data-tone="secondary"],
+  [class*="__button"][data-tone="secondary"],
+  [class*="__action"][data-tone="secondary"]
+) {
+  color: var(--nook-brown) !important;
+  background: var(--panel-cream-strong) !important;
+  border: 3px solid var(--border-wood) !important;
+  box-shadow: 0 6px 0 rgba(168, 132, 100, 0.28) !important;
+}
+
+body.native-feel :is(
+  button.is-danger,
+  button.is-blocked,
+  [class*="__button"].is-danger,
+  [class*="__button"].is-blocked,
+  [class*="__action"].is-danger,
+  [class*="__action"].is-blocked
+) {
+  color: #fffdf7 !important;
+  background: var(--warning-orange) !important;
+  box-shadow: 0 8px 0 var(--warning-orange-dark, #c99942) !important;
+}
+
+body.native-feel :is(
+  .core-ui-button,
+  button,
+  .producer-profile__action,
+  [class*="__button"],
+  [class*="__action"]
+):hover {
+  transform: translateY(-2px) !important;
+  filter: saturate(1.04) brightness(1.01);
+}
+
+body.native-feel :is(
+  .core-ui-button,
+  button,
+  .producer-profile__action,
+  [class*="__button"],
+  [class*="__action"]
+):active {
+  transform: translateY(8px) scale(0.985) !important;
+  box-shadow: 0 0 0 transparent !important;
+}
+
+body.native-feel :is(
+  input,
+  select,
+  textarea,
+  .producer-profile__input,
+  [class*="__input"],
+  [class*="__select"]
+) {
+  color: var(--nook-brown) !important;
+  background: #fffaf0 !important;
+  border: 3px solid var(--border-wood) !important;
+  border-radius: 22px !important;
+  box-shadow: inset 0 2px 0 rgba(107, 91, 75, 0.05) !important;
+}
+
+body.native-feel :is(
+  .producer-profile,
+  .operations-inbox,
+  .story-dashboard,
+  .achievement-collection,
+  .fanbase-analytics,
+  .contract-negotiation,
+  .facilities-manager,
+  .promotion-room,
+  .records-hall,
+  .recruit-graduation
+) {
+  color: var(--nook-brown) !important;
+}
+
+body.native-feel :is(
+  .producer-profile h2,
+  .producer-profile h3,
+  .producer-profile h4,
+  .operations-inbox h2,
+  .operations-inbox h3,
+  .story-dashboard h2,
+  .story-dashboard h3,
+  .achievement-collection h2,
+  .achievement-collection h3,
+  [class*="__title"],
+  [class*="__name"]
+) {
+  color: var(--nook-brown) !important;
+  font-family: var(--font-cozy) !important;
+  font-weight: 900 !important;
+  text-shadow: none !important;
+}
+
+body.native-feel :is(
+  .producer-profile p,
+  .producer-profile span,
+  .operations-inbox p,
+  .operations-inbox span,
+  .story-dashboard p,
+  .story-dashboard span,
+  [class*="__copy"],
+  [class*="__note"],
+  [class*="__meta"],
+  [class*="__label"]
+) {
+  color: var(--nook-brown-soft) !important;
+  text-shadow: none !important;
+}
+
+body.native-feel :is(
+  .producer-profile strong,
+  .producer-profile__metric strong,
+  .producer-profile__chip strong,
+  .producer-profile__facet strong,
+  .producer-profile__summary-card strong,
+  [class*="__value"],
+  [class*="__metric"] strong,
+  [class*="__stat"] strong
+) {
+  color: var(--nook-brown) !important;
+  text-shadow: none !important;
+}
+
+.global-ripple {
+  width: 28px !important;
+  height: 28px !important;
+  border: 5px solid rgba(103, 194, 163, 0.78) !important;
+  animation: cozyBigRipple 0.68s ease-out forwards !important;
+}
+
+@keyframes cozyTinyDots {
+  from {
+    background-position: 0 0, 15px 10px;
+  }
+  to {
+    background-position: 48px 48px, 63px 58px;
+  }
+}
+
+@keyframes cozyBigRipple {
+  to {
+    transform: scale(5);
+    opacity: 0;
+    border-width: 0;
+  }
+}
+
+/* Final UI hygiene pass: keep the cozy theme, but remove stacked frames and text collisions. */
+body.native-feel *,
+body.native-feel *::before,
+body.native-feel *::after {
+  letter-spacing: 0 !important;
+}
+
+body.native-feel :where(p, span, strong, h1, h2, h3, h4, label, button, input, select, textarea, small) {
+  overflow-wrap: anywhere;
+  word-break: normal;
+  line-height: 1.32;
+}
+
+body.native-feel :where(button, input, select, textarea, [class*="__chip"], [class*="__pill"], [class*="__badge"]) {
+  min-width: 0;
+}
+
+body.native-feel .core-ui-nested-surface,
+body.native-feel .apple-glass-3d .apple-glass-3d,
+body.native-feel .apple-glass-3d :is([class*="__panel"], [class*="__card"], [class*="__item"], [class*="__row"], [class*="__entry"], [class*="__summary"]) {
+  border-width: 1px !important;
+  border-radius: 18px !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+body.native-feel .apple-glass-3d {
+  transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+  transition: transform 120ms ease-out, box-shadow 160ms ease, filter 160ms ease;
+}
+
+body.native-feel .hover-glow:hover {
+  transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(-1px) !important;
+}
+
+body.native-feel :is(button.is-active, button[aria-pressed="true"], .is-active > button, [class*="__button"].is-active, [class*="__chip"].is-active, [class*="__tab"].is-active) {
+  color: #fffdf7 !important;
+  background: var(--nook-green-dark) !important;
+  box-shadow: 0 6px 0 rgba(49, 109, 89, 0.42) !important;
+  filter: none !important;
+}
+
+body.native-feel :is(.is-selected, .is-current, .is-focus, .is-center) {
+  outline-color: rgba(76, 159, 133, 0.54) !important;
+}
+
+body.native-feel :is(
+  [class*="scanline"],
+  [class*="glitch"],
+  [class*="digital"],
+  [class*="terminal"]
+) {
+  animation: none !important;
+  text-shadow: none !important;
+  background-image: none !important;
+}
+
+body.native-feel :is([class*="__empty"], [class*="__note"], [class*="__message"], [class*="__copy"]) {
+  color: var(--nook-brown-soft) !important;
+}
+
+body.native-feel button.member-mini-card {
+  color: var(--nook-brown) !important;
+  background: linear-gradient(135deg, rgba(255,253,247,0.98), rgba(255,248,232,0.95)) !important;
+  border: 1px solid rgba(168,132,100,0.24) !important;
+  border-radius: 18px !important;
+  box-shadow: 0 12px 24px rgba(107,91,75,0.1) !important;
+  padding: 16px !important;
+  text-align: left !important;
+}
+
+body.native-feel button.member-mini-card :is(.member-mini-card__name, .member-mini-card__metric-value) {
+  color: var(--nook-brown) !important;
+}
+
+body.native-feel button.member-mini-card :is(.member-mini-card__sub, .member-mini-card__metric-label) {
+  color: var(--nook-brown-soft) !important;
+}
+
+body.native-feel button.member-mini-card :is(.member-mini-card__chip, .member-mini-card__metric) {
+  color: var(--nook-brown) !important;
+  background: rgba(255,255,255,0.58) !important;
+  border-color: rgba(168,132,100,0.22) !important;
+  box-shadow: none !important;
+}
+
+body.native-feel :is(button.selection-panel__slot, button.selection-panel__member-card) {
+  color: var(--nook-brown) !important;
+  background: linear-gradient(180deg, rgba(255,255,255,.66), rgba(255,255,255,.42)), var(--panel-gradient, rgba(255,255,255,.36)) !important;
+  border: 1px solid rgba(168,132,100,0.24) !important;
+  border-radius: 18px !important;
+  box-shadow: 0 8px 18px rgba(107,91,75,0.1) !important;
+}
+
+/* Defect pass 2026-05-06: stop container rows being restyled as buttons,
+   keep action colors legible, and remove incidental motion. */
+body::after {
+  content: none !important;
+  display: none !important;
+  animation: none !important;
+}
+
+body.native-feel .float-anim,
+body.native-feel .core-ui-still,
+body.native-feel .sim-scene,
+body.native-feel .sim-scene *,
+body.native-feel .ui-attention-pulse {
+  animation: none !important;
+}
+
+body.native-feel :is(
+  .story-dashboard__actions,
+  .phrase3-shell__top-actions,
+  [class*="__actions"],
+  [class*="__entry-actions"],
+  [class*="__detail-actions"],
+  [class*="__toolbar-actions"],
+  [class*="__action-row"]
+) {
+  min-height: 0 !important;
+  padding: 0 !important;
+  color: inherit !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+body.native-feel :is(
+  button.is-active,
+  button.is-blocked,
+  button.is-danger,
+  button[data-tone="primary"],
+  button[data-tone="alert"],
+  .phrase3-shell__button:not([data-tone="secondary"]),
+  .story-dashboard__action:not([data-tone="secondary"]),
+  .weekly-operations-planner__button:not([data-tone="secondary"]),
+  .operations-inbox__button.is-primary,
+  [class*="__button"].is-accent,
+  [class*="__button"].is-blocked,
+  [class*="__action"].is-blocked
+) {
+  color: #fffdf7 !important;
+}
+
+body.native-feel :is(
+  .story-dashboard__grid article,
+  .story-dashboard__conditions-panel,
+  .story-dashboard__expectation-panel,
+  .story-dashboard__campaign-panel,
+  .story-dashboard__history-panel
+) {
+  overflow: visible !important;
+  padding: 24px !important;
+}
+
+body.native-feel .story-dashboard__card-head {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) auto !important;
+  align-items: start !important;
+  gap: 16px !important;
+  min-width: 0 !important;
+  margin: 0 0 18px !important;
+}
+
+body.native-feel .story-dashboard__card-head > div {
+  min-width: 0 !important;
+  display: grid !important;
+  gap: 6px !important;
+}
+
+body.native-feel .story-dashboard__card-head :is(h3, p) {
+  margin: 0 !important;
+  max-width: 100% !important;
+  overflow-wrap: anywhere !important;
+  line-height: 1.38 !important;
+}
+
+body.native-feel .story-dashboard__card-head .story-dashboard__pill {
+  align-self: start !important;
+  flex: 0 0 auto !important;
+  max-width: min(180px, 32vw) !important;
+  white-space: normal !important;
+  text-align: center !important;
+  line-height: 1.2 !important;
+}
+
+body.native-feel .phrase3-shell::before {
+  content: none !important;
+  display: none !important;
+  background: none !important;
+}
+
+body.native-feel .phrase3-shell {
+  background:
+    radial-gradient(circle at 12% 8%, rgba(255, 214, 151, 0.28), transparent 26%),
+    radial-gradient(circle at 88% 20%, rgba(140, 207, 186, 0.22), transparent 24%),
+    linear-gradient(135deg, #fffaf0 0%, #f7efe2 50%, #ecf6ef 100%) !important;
+}
+
+body.native-feel .phrase3-shell__sidebar {
+  background:
+    linear-gradient(180deg, rgba(255, 253, 247, 0.96), rgba(245, 237, 222, 0.9)),
+    radial-gradient(circle at top left, rgba(244, 192, 95, 0.18), transparent 30%) !important;
+  border-right-color: rgba(168, 132, 100, 0.22) !important;
+}
+
+body.native-feel :is(
+  .jobs-execution-page__button:not([data-tone="secondary"]),
+  .weekly-calendar__button:not([data-tone="secondary"]):not([data-tone="ghost"]),
+  .weekly-operations-planner__button:not([data-tone="secondary"]),
+  .member-directory-chip.is-active,
+  .member-directory-page-button:not(:disabled)
+) {
+  color: #fffdf7 !important;
+  text-shadow: none !important;
+}
+
+body.native-feel .member-directory-list {
+  padding-right: 172px !important;
+}
+
+body.native-feel .member-mini-card::after {
+  right: -150px !important;
+  width: 154px !important;
+  opacity: 0 !important;
+  transform: translateX(-34px) rotate(-1deg) !important;
+}
+
+body.native-feel .member-mini-card:hover,
+body.native-feel .member-mini-card:focus-visible {
+  transform: translateX(10px) rotate(-0.4deg) !important;
+}
+
+body.native-feel .member-mini-card:hover::after,
+body.native-feel .member-mini-card:focus-visible::after {
+  opacity: 1 !important;
+  transform: translateX(0) rotate(-1deg) !important;
+}
+
+body.native-feel :is(
+  .member-stat-card__stat-value.is-elite,
+  .member-stat-card__metric-value.is-elite,
+  .member-mini-card__metric-value.is-elite,
+  .member-stat-card__runtime-value.is-elite
+) {
+  color: #0f3b2e !important;
+  background: rgba(76, 159, 133, 0.24) !important;
+  box-shadow: inset 0 0 0 1px rgba(76, 159, 133, 0.4) !important;
+}
+
+body.native-feel :is(
+  .member-stat-card__stat-value.is-strong,
+  .member-stat-card__metric-value.is-strong,
+  .member-mini-card__metric-value.is-strong,
+  .member-stat-card__runtime-value.is-strong
+) {
+  color: #3f5f16 !important;
+  background: rgba(178, 205, 80, 0.28) !important;
+  box-shadow: inset 0 0 0 1px rgba(178, 205, 80, 0.4) !important;
+}
+
+body.native-feel :is(
+  .member-stat-card__stat-value.is-mid,
+  .member-stat-card__metric-value.is-mid,
+  .member-mini-card__metric-value.is-mid,
+  .member-stat-card__runtime-value.is-mid
+) {
+  color: #765a11 !important;
+  background: rgba(244, 192, 95, 0.3) !important;
+  box-shadow: inset 0 0 0 1px rgba(244, 192, 95, 0.42) !important;
+}
+
+body.native-feel :is(
+  .member-stat-card__stat-value.is-low,
+  .member-stat-card__metric-value.is-low,
+  .member-mini-card__metric-value.is-low,
+  .member-stat-card__runtime-value.is-low
+) {
+  color: #8b2d36 !important;
+  background: rgba(255, 112, 132, 0.22) !important;
+  box-shadow: inset 0 0 0 1px rgba(255, 112, 132, 0.38) !important;
+}
+
+@media (max-width: 820px) {
+  body.native-feel .member-directory-list {
+    padding-right: 2px !important;
+  }
+
+  body.native-feel .member-mini-card::after {
+    display: none !important;
+  }
+}
+
+/* Phrase 3 full-UI Nook sweep.
+   This pass is intentionally broad: it pulls every legacy module away from
+   neon/dark panels and keeps card-buttons from being flattened into command buttons. */
+:root {
+  --bg-dark-1: #f7efe2;
+  --bg-dark-2: #ecf6ef;
+  --bg-dark-3: #fffaf0;
+  --panel-bg: rgba(255, 253, 247, 0.94);
+  --panel-bg-strong: rgba(255, 253, 247, 0.98);
+  --panel-line: rgba(168, 132, 100, 0.26);
+  --panel-line-strong: rgba(168, 132, 100, 0.42);
+  --primary-neon: #67c2a3;
+  --primary-glow: rgba(103, 194, 163, 0.28);
+  --accent-cyan: #7ac1e4;
+  --accent-purple: #bca0dc;
+  --stat-excellent: #4c9f85;
+  --stat-warning: #b98127;
+  --stat-danger: #c85f66;
+  --text-main: #6b5b4b;
+  --text-sec: #9d8c7c;
+  --text-dim: rgba(107, 91, 75, 0.72);
+}
+
+html,
+body,
+body.native-feel {
+  color: var(--nook-brown) !important;
+  background-color: #e8f5e9 !important;
+  background-image:
+    radial-gradient(rgba(103, 194, 163, 0.2) 2.5px, transparent 3px),
+    radial-gradient(rgba(248, 168, 168, 0.12) 2px, transparent 2.5px) !important;
+  background-position: 0 0, 18px 14px !important;
+  background-size: 28px 28px, 34px 34px !important;
+  animation: coreNookDotsDrift 44s linear infinite !important;
+  font-family: var(--font-cozy) !important;
+}
+
+@keyframes coreNookDotsDrift {
+  from { background-position: 0 0, 18px 14px; }
+  to { background-position: 112px 112px, 130px 126px; }
+}
+
+body.native-feel :where(
+  .story-dashboard,
+  .operations-inbox,
+  .trend-intel-desk,
+  .fanbase-analytics,
+  .weekly-calendar,
+  .weekly-operations-planner,
+  .jobs-execution-page,
+  .live-replay-panel,
+  .training-center,
+  .medical-center,
+  .campaign-timeline,
+  .single-project-studio,
+  .goods-studio,
+  .chemistry-matrix,
+  .contract-negotiation,
+  .facilities-manager,
+  .staff-management,
+  .recruit-graduation,
+  .achievement-collection,
+  .records-hall,
+  .producer-profile,
+  .selection-panel,
+  .member-directory-shell,
+  .personality-panel
+) {
+  display: grid;
+  gap: 1rem;
+  color: var(--nook-brown) !important;
+  background: transparent !important;
+  text-shadow: none !important;
+}
+
+body.native-feel :where(
+  .apple-glass-3d,
+  [class*="__hero"],
+  [class*="__toolbar"],
+  [class*="__panel"],
+  [class*="__summary"],
+  [class*="__brief"],
+  [class*="__queue"],
+  [class*="__selection"],
+  [class*="__detail"],
+  [class*="__rail"],
+  [class*="__board"],
+  [class*="__desk"],
+  [class*="__shell"]
+) {
+  color: var(--nook-brown) !important;
+  background:
+    linear-gradient(135deg, rgba(255, 253, 247, 0.98), rgba(255, 250, 240, 0.96)) !important;
+  border: 4px solid var(--border-wood) !important;
+  border-radius: 28px !important;
+  box-shadow:
+    0 7px 0 rgba(168, 132, 100, 0.26),
+    0 14px 24px rgba(107, 91, 75, 0.08) !important;
+  text-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  transform: none !important;
+  overflow: visible;
+}
+
+body.native-feel :where(
+  .apple-glass-3d .apple-glass-3d,
+  .apple-glass-3d [class*="__panel"],
+  .apple-glass-3d [class*="__card"],
+  .apple-glass-3d [class*="__item"],
+  .apple-glass-3d [class*="__row"],
+  .apple-glass-3d [class*="__entry"],
+  .apple-glass-3d [class*="__summary"]
+) {
+  border-width: 3px !important;
+  border-radius: 18px !important;
+  box-shadow: 0 3px 0 rgba(168, 132, 100, 0.16) !important;
+}
+
+body.native-feel :where(.hover-glow:hover, .apple-glass-3d:hover) {
+  transform: translateY(-1px) !important;
+  filter: none !important;
+}
+
+body.native-feel :where(
+  h1, h2, h3, h4,
+  .core-ui-text-main,
+  [class*="__title"],
+  [class*="__name"],
+  [class*="__heading"],
+  [class*="__section-head"] strong
+) {
+  color: var(--nook-brown) !important;
+  font-family: var(--font-cozy) !important;
+  font-weight: 900 !important;
+  text-shadow: none !important;
+}
+
+body.native-feel :where(
+  p, small, label,
+  .core-ui-text-sec,
+  [class*="__copy"],
+  [class*="__note"],
+  [class*="__meta"],
+  [class*="__label"],
+  [class*="__eyebrow"],
+  [class*="__subtitle"]
+) {
+  color: var(--nook-brown-soft) !important;
+  text-shadow: none !important;
+}
+
+body.native-feel :where(
+  .core-ui-button,
+  button:not(.core-ui-card-button):not([class*="__card"]):not([class*="__item"]):not([class*="__entry"]):not([class*="__hitbox"]):not([class*="__slot"]),
+  [class*="__button"]:not([data-tone="secondary"]),
+  [class*="__action"]:not([data-tone="secondary"])
+) {
+  min-height: 42px !important;
+  color: #fffdf7 !important;
+  background: var(--nook-green) !important;
+  border: 0 !important;
+  border-radius: 18px !important;
+  box-shadow: 0 6px 0 var(--nook-green-dark) !important;
+  font-family: var(--font-cozy) !important;
+  font-weight: 900 !important;
+  text-shadow: none !important;
+}
+
+body.native-feel :where(
+  button[data-tone="secondary"],
+  [class*="__button"][data-tone="secondary"],
+  [class*="__action"][data-tone="secondary"],
+  button.is-ghost,
+  button[data-tone="ghost"]
+) {
+  color: var(--nook-brown) !important;
+  background: var(--panel-cream-strong) !important;
+  border: 3px solid var(--border-wood) !important;
+  border-radius: 18px !important;
+  box-shadow: 0 4px 0 rgba(168, 132, 100, 0.28) !important;
+}
+
+body.native-feel :where(
+  button.is-danger,
+  button.is-blocked,
+  button[data-tone="alert"],
+  [class*="__button"].is-danger,
+  [class*="__button"].is-blocked,
+  [class*="__action"].is-danger,
+  [class*="__action"].is-blocked
+) {
+  color: #fffdf7 !important;
+  background: var(--warning-orange) !important;
+  box-shadow: 0 6px 0 var(--warning-orange-dark) !important;
+}
+
+body.native-feel :where(
+  .core-ui-card-button,
+  .campaign-timeline__campaign-card,
+  .campaign-timeline__preset-card,
+  .jobs-execution-page__entry-card,
+  .live-replay-panel__event-card,
+  .operations-inbox__mail-item,
+  .producer-profile__background-card,
+  .contract-negotiation__member-card,
+  .selection-panel__slot,
+  .selection-panel__member-card,
+  .weekly-calendar__entry-hitbox,
+  .weekly-operations-planner__entry-hitbox,
+  .member-mini-card,
+  .staff-management__staff-card,
+  .staff-management__candidate-card,
+  .recruit-graduation__candidate-card
+) {
+  min-height: unset !important;
+  color: var(--nook-brown) !important;
+  background:
+    linear-gradient(135deg, rgba(255, 253, 247, 0.98), rgba(255, 250, 240, 0.94)) !important;
+  border: 3px solid var(--border-wood) !important;
+  border-radius: 20px !important;
+  box-shadow: 0 4px 0 rgba(168, 132, 100, 0.22) !important;
+  text-align: left !important;
+  text-shadow: none !important;
+}
+
+body.native-feel :where(
+  .core-ui-card-button:hover,
+  .campaign-timeline__campaign-card:hover,
+  .campaign-timeline__preset-card:hover,
+  .jobs-execution-page__entry-card:hover,
+  .live-replay-panel__event-card:hover,
+  .operations-inbox__mail-item:hover,
+  .producer-profile__background-card:hover,
+  .contract-negotiation__member-card:hover,
+  .selection-panel__slot:hover,
+  .selection-panel__member-card:hover,
+  .weekly-calendar__entry-hitbox:hover,
+  .weekly-operations-planner__entry-hitbox:hover,
+  .member-mini-card:hover
+) {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 0 rgba(168, 132, 100, 0.26) !important;
+}
+
+body.native-feel :where(
+  .core-ui-card-button.is-active,
+  .core-ui-card-button.is-selected,
+  .campaign-timeline__campaign-card.is-active,
+  .campaign-timeline__preset-card.is-active,
+  .jobs-execution-page__entry-card.is-active,
+  .live-replay-panel__event-card.is-active,
+  .operations-inbox__mail-item.is-active,
+  .producer-profile__background-card.is-active,
+  .contract-negotiation__member-card.is-selected,
+  .selection-panel__slot.is-active,
+  .selection-panel__member-card.is-selected,
+  .member-mini-card.is-active
+) {
+  color: var(--nook-brown) !important;
+  background:
+    linear-gradient(135deg, rgba(232, 245, 233, 0.98), rgba(240, 248, 252, 0.98)) !important;
+  border-color: var(--nook-green) !important;
+  box-shadow: 0 5px 0 rgba(103, 194, 163, 0.48) !important;
+}
+
+body.native-feel :where(
+  [class*="__tab"],
+  [class*="__tabs"] button,
+  [class*="__filter"] button,
+  .member-directory-chip,
+  .selection-panel__button.is-active
+) {
+  border-radius: 18px 18px 0 0 !important;
+  border: 3px solid var(--border-wood) !important;
+  color: var(--nook-brown) !important;
+  background: #eee6dc !important;
+  box-shadow: none !important;
+}
+
+body.native-feel :where(
+  [class*="__tab"].is-active,
+  [class*="__tabs"] button.is-active,
+  [class*="__filter"] button.is-active,
+  .member-directory-chip.is-active,
+  .selection-panel__button.is-active
+) {
+  color: var(--nook-green-dark) !important;
+  background: var(--panel-cream-strong) !important;
+  border-color: var(--nook-green) !important;
+  transform: translateY(-2px) !important;
+}
+
+body.native-feel :where(
+  [class*="__badge"],
+  [class*="__tag"],
+  [class*="__pill"],
+  [class*="__chip"]:not(.member-directory-chip)
+) {
+  color: var(--nook-green-dark) !important;
+  background: rgba(232, 245, 233, 0.92) !important;
+  border: 2px solid rgba(103, 194, 163, 0.46) !important;
+  border-radius: 999px !important;
+  box-shadow: inset 0 -2px 0 rgba(76, 159, 133, 0.12) !important;
+}
+
+body.native-feel :where(input, select, textarea, .core-ui-form, [class*="__input"], [class*="__select"]) {
+  min-height: 42px !important;
+  color: var(--nook-brown) !important;
+  background: #fffaf0 !important;
+  border: 3px solid var(--border-wood) !important;
+  border-radius: 18px !important;
+  box-shadow: inset 0 2px 0 rgba(107, 91, 75, 0.05) !important;
+  text-shadow: none !important;
+}
+
+body.native-feel :where(
+  [class*="__grid"],
+  [class*="__list"],
+  [class*="__row"],
+  [class*="__cards"]
+) {
+  min-width: 0;
+}
+
+body.native-feel :where(
+  .training-center__member-list,
+  .medical-center__member-list,
+  .contract-negotiation__member-list,
+  .staff-management__staff-list,
+  .staff-management__candidate-list,
+  .recruit-graduation__candidate-list
+) {
+  max-height: min(58vh, 620px);
+  overflow: auto;
+  padding-right: 0.4rem;
+  scrollbar-gutter: stable;
+}
+
+body.native-feel :where(
+  .training-center__member-card,
+  .medical-center__member-card,
+  .contract-negotiation__member-card,
+  .staff-management__staff-card,
+  .staff-management__candidate-card,
+  .recruit-graduation__candidate-card
+) {
+  border-radius: 18px !important;
+  border: 3px solid var(--border-wood) !important;
+  background: rgba(255, 253, 247, 0.96) !important;
+  box-shadow: 0 3px 0 rgba(168, 132, 100, 0.18) !important;
+}
+
+body.native-feel :where(
+  .is-success,
+  .is-good,
+  [data-tone="good"]
+):not(button) {
+  color: #256b54 !important;
+  border-color: rgba(103, 194, 163, 0.66) !important;
+  background: rgba(232, 245, 233, 0.74) !important;
+}
+
+body.native-feel :where(
+  .is-danger,
+  .is-critical,
+  [data-tone="danger"]
+):not(button) {
+  color: #8b2d36 !important;
+  border-color: rgba(248, 168, 168, 0.72) !important;
+  background: rgba(248, 168, 168, 0.18) !important;
+}
+
+body.native-feel :where(
+  .is-warning,
+  .is-warn,
+  [data-tone="warning"],
+  [data-tone="alert"]
+):not(button) {
+  color: #765a11 !important;
+  border-color: rgba(244, 192, 95, 0.72) !important;
+  background: rgba(244, 192, 95, 0.22) !important;
+}
+
+body.native-feel :where(canvas, svg) {
+  max-width: 100%;
+}
+
+body.native-feel :where(
+  [class*="radar"],
+  [class*="Radar"],
+  .chemistry-matrix__chart,
+  .chemistry-matrix__radar
+) {
+  overflow: visible !important;
+}
+
+body.native-feel :where(
+  [class*="scanline"],
+  [class*="glitch"],
+  [class*="digital"],
+  [class*="terminal"]
+),
+body.native-feel :where(.glitch-text)::before,
+body.native-feel :where(.glitch-text)::after {
+  content: none !important;
+  animation: none !important;
+  background: none !important;
+  text-shadow: none !important;
+}
+
+body.native-feel :where(p, span, strong, h1, h2, h3, h4, label, button, input, select, textarea, small) {
+  letter-spacing: 0 !important;
+  word-break: normal;
+  overflow-wrap: anywhere;
+}
+
+body.native-feel :where(
+  .phrase3-shell__metric strong,
+  [class*="__value"],
+  [class*="__amount"],
+  [class*="__currency"],
+  [class*="__number"]
+) {
+  overflow-wrap: normal !important;
+  word-break: keep-all !important;
+}
+
+@media (max-width: 900px) {
+  body.native-feel :where(
+    .training-center__member-list,
+    .medical-center__member-list,
+    .contract-negotiation__member-list,
+    .staff-management__staff-list,
+    .staff-management__candidate-list,
+    .recruit-graduation__candidate-list
+  ) {
+    max-height: none;
+  }
+}
+
+/* Final Nook UI sweep: keep later module rules from turning cards back into pills. */
+body.native-feel .phrase3-shell-root .phrase3-shell__nav button.is-active :where(
+  strong,
+  span,
+  small,
+  .phrase3-shell__nav-icon
+),
+body.native-feel .phrase3-shell-root :where(
+  .phrase3-shell__button:not([data-tone="secondary"]),
+  .phrase3-shell__button:not([data-tone="secondary"]) *,
+  button.is-active:not(.core-ui-card-button),
+  button.is-active:not(.core-ui-card-button) *,
+  button[aria-pressed="true"],
+  button[aria-pressed="true"] *
+) {
+  color: #fffdf7 !important;
+  text-shadow: none !important;
+}
+
+body.native-feel .phrase3-shell-root .phrase3-shell__metrics {
+  grid-template-columns: repeat(5, minmax(132px, 1fr)) !important;
+  gap: 0.58rem !important;
+  min-width: min(100%, 720px) !important;
+}
+
+body.native-feel .phrase3-shell-root .phrase3-shell__metric {
+  min-width: 132px !important;
+  padding-inline: 0.62rem !important;
+}
+
+body.native-feel .phrase3-shell-root .phrase3-shell__metric strong {
+  font-size: 0.86rem !important;
+  line-height: 1.12 !important;
+  white-space: nowrap !important;
+  overflow-wrap: normal !important;
+  word-break: keep-all !important;
+}
+
+body.native-feel :where(
+  .producer-profile__background-card,
+  .producer-profile__background-card.core-ui-card-button,
+  .fanbase-analytics__segment-card,
+  .fanbase-analytics__segment-card.core-ui-card-button,
+  .fanbase-analytics__overview-card,
+  .fanbase-analytics__insight-card,
+  .facilities-manager__facility-card,
+  .facilities-manager__facility-card.core-ui-card-button,
+  .facilities-manager__upgrade-card,
+  .facilities-manager__ledger-row,
+  .records-hall__record-card,
+  .achievement-collection__achievement-card
+) {
+  appearance: none !important;
+  min-height: unset !important;
+  height: auto !important;
+  padding: 0.9rem 1rem !important;
+  color: var(--nook-brown) !important;
+  background:
+    linear-gradient(135deg, rgba(255, 253, 247, 0.98), rgba(255, 250, 240, 0.94)) !important;
+  border: 3px solid var(--border-wood) !important;
+  border-radius: 20px !important;
+  box-shadow: 0 4px 0 rgba(168, 132, 100, 0.22) !important;
+  text-align: left !important;
+  text-shadow: none !important;
+  white-space: normal !important;
+  overflow: visible !important;
+}
+
+body.native-feel :where(
+  .producer-profile__background-card.is-active,
+  .producer-profile__background-card.is-selected,
+  .fanbase-analytics__segment-card.is-active,
+  .fanbase-analytics__segment-card.is-selected,
+  .facilities-manager__facility-card.is-active,
+  .facilities-manager__facility-card.is-selected
+) {
+  color: var(--nook-brown) !important;
+  background:
+    linear-gradient(135deg, rgba(232, 245, 233, 0.98), rgba(240, 248, 252, 0.98)) !important;
+  border-color: var(--nook-green) !important;
+  box-shadow: 0 5px 0 rgba(103, 194, 163, 0.48) !important;
+}
+
+body.native-feel :where(
+  .producer-profile__background-card *,
+  .fanbase-analytics__segment-card *,
+  .fanbase-analytics__overview-card *,
+  .fanbase-analytics__insight-card *,
+  .facilities-manager__facility-card *,
+  .facilities-manager__upgrade-card *,
+  .facilities-manager__ledger-row *,
+  .records-hall__record-card *,
+  .achievement-collection__achievement-card *
+) {
+  max-width: 100%;
+  color: inherit;
+  text-shadow: none !important;
+}
+
+body.native-feel :where(
+  .fanbase-analytics__section-head,
+  .facilities-manager__section-head,
+  .member-directory__section-head
+) {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) auto !important;
+  gap: 0.65rem !important;
+  align-items: start !important;
+  overflow: visible !important;
+}
+
+body.native-feel :where(
+  .fanbase-analytics__pill,
+  .facilities-manager__pill,
+  .member-directory-chip,
+  .phrase3-shell__blocker-chip
+) {
+  max-width: 100% !important;
+  min-width: fit-content !important;
+  padding-inline: 0.66rem !important;
+  white-space: nowrap !important;
+  overflow: visible !important;
+}
+
+body.native-feel :where(
+  .selection-panel__select,
+  .fanbase-analytics select,
+  .member-directory select,
+  .facilities-manager select
+) {
+  width: 100% !important;
+  min-width: 150px !important;
+  max-width: 100% !important;
+}
+
+body.native-feel :where(
+  .phrase3-shell__content,
+  .phrase3-shell__mount,
+  .fanbase-analytics-root,
+  .fanbase-analytics,
+  .fanbase-analytics__layout,
+  .promotion-room-root,
+  .promotion-room,
+  .promotion-room__layout,
+  .member-directory-shell,
+  .member-directory-body,
+  .facilities-manager-root,
+  .producer-profile-root,
+  .member-directory-root
+) {
+  min-width: 0 !important;
+  max-width: 100% !important;
+}
+
+body.native-feel :where(
+  .promotion-room-root,
+  .member-directory-root,
+  .member-directory-shell,
+  .fanbase-analytics-root
+) {
+  overflow-x: hidden !important;
+}
+
+body.native-feel :where(
+  .fanbase-analytics__grid,
+  .fanbase-analytics__segment-grid,
+  .facilities-manager__grid,
+  .facilities-manager__facility-grid,
+  .member-directory-grid,
+  .member-directory__grid
+) {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)) !important;
+}
+
+body.native-feel :where(
+  .weekly-calendar-root,
+  .weekly-calendar,
+  .weekly-calendar__layout,
+  .weekly-calendar__board
+) {
+  min-width: 0 !important;
+  max-width: 100% !important;
+  overflow-x: hidden !important;
+}
+
+body.native-feel .weekly-calendar__board-grid {
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 196px), 1fr)) !important;
+  overflow-x: hidden !important;
+}
+
+body.native-feel .fanbase-analytics-root .fanbase-analytics__segment-card {
+  min-height: 142px !important;
+  padding: 0.82rem !important;
+  border-radius: 20px !important;
+}
+
+body.native-feel .fanbase-analytics-root .fanbase-analytics__segment-card.is-selected,
+body.native-feel .fanbase-analytics-root .fanbase-analytics__segment-card:hover {
+  border-color: var(--dot, var(--nook-green)) !important;
+}
+
+body.native-feel .member-stat-card__stat {
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 12px !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+/* Readability sweep: no chopped words, no dark remnants, no clipped inner lists. */
+body.native-feel :where(
+  p,
+  small,
+  label,
+  span,
+  strong,
+  h1,
+  h2,
+  h3,
+  h4,
+  button,
+  input,
+  select,
+  textarea
+) {
+  letter-spacing: 0 !important;
+  word-break: normal !important;
+  overflow-wrap: break-word !important;
+  line-break: strict;
+}
+
+body.native-feel :where(
+  button,
+  [class*="__badge"],
+  [class*="__tag"],
+  [class*="__pill"],
+  [class*="__chip"]:not(.member-directory-chip),
+  .member-stat-card__group-title,
+  .member-stat-card__stat-label,
+  .phrase3-shell__metric strong,
+  .phrase3-shell__info-card strong
+) {
+  white-space: nowrap !important;
+  word-break: keep-all !important;
+  overflow-wrap: normal !important;
+}
+
+body.native-feel :where(
+  [class*="__copy"],
+  [class*="__note"],
+  [class*="__meta"],
+  [class*="__subtitle"],
+  [class*="__description"],
+  .phrase3-shell__pane-header p,
+  .promotion-room p,
+  .promotion-room small,
+  .promotion-room em
+) {
+  color: var(--nook-brown-soft, #8c7c6c) !important;
+  font-family: var(--font-cozy) !important;
+  font-weight: 760 !important;
+  line-height: 1.56 !important;
+}
+
+body.native-feel :where(
+  .training-center__member-list,
+  .medical-center__member-list,
+  .contract-negotiation__member-list,
+  .staff-management__staff-list,
+  .staff-management__candidate-list,
+  .staff-management__stack,
+  .recruit-graduation__candidate-list,
+  .recruit-graduation__stack
+) {
+  max-height: none !important;
+  overflow: visible !important;
+  padding-right: 0 !important;
+}
+
+body.native-feel :where(
+  .records-hall__hero,
+  .records-hall__nav,
+  .records-hall__monument,
+  .records-hall__panel,
+  .records-hall__stat,
+  .records-hall__single-row,
+  .records-hall__center-row,
+  .records-hall__award-row,
+  .records-hall__moment-row,
+  .records-hall__dynasty-row,
+  .records-hall__graduate-card,
+  .records-hall__empty,
+  .achievement-collection__hero,
+  .achievement-collection__progress,
+  .achievement-collection__toolbar,
+  .achievement-collection__item,
+  .achievement-collection__empty
+) {
+  color: var(--nook-brown, #6b5b4b) !important;
+  background: linear-gradient(135deg, rgba(255, 253, 247, 0.98), rgba(255, 250, 240, 0.96)) !important;
+  border-color: var(--border-wood, #d4c4b7) !important;
+  box-shadow: 0 5px 0 rgba(168, 132, 100, 0.22) !important;
+  text-shadow: none !important;
+}
+
+body.native-feel :where(.records-hall__seal) {
+  color: var(--nook-brown, #6b5b4b) !important;
+  background:
+    radial-gradient(circle at 50% 30%, rgba(255, 253, 247, 0.98), rgba(232, 245, 233, 0.92) 70%) !important;
+  border: 4px solid var(--border-wood, #d4c4b7) !important;
+  box-shadow: 0 6px 0 rgba(168, 132, 100, 0.22) !important;
+}
+
+body.native-feel :where(.records-hall__seal span, .records-hall__seal strong, .records-hall__seal small) {
+  color: var(--nook-brown, #6b5b4b) !important;
+}
+
+body.native-feel :where(.records-hall__spark) {
+  background:
+    linear-gradient(rgba(212, 196, 183, 0.28) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(212, 196, 183, 0.28) 1px, transparent 1px),
+    rgba(255, 253, 247, 0.86) !important;
+}
+
+body.native-feel :where(.records-hall__nav button) {
+  color: #fffdf7 !important;
+  background: var(--nook-green, #67c2a3) !important;
+  box-shadow: 0 6px 0 var(--nook-green-dark, #4a9e82) !important;
+  border-radius: 18px !important;
+  border: 0 !important;
+}
+
+body.native-feel :where(.records-hall__nav button.is-active) {
+  background: var(--sky-blue, #7ac1e4) !important;
+  box-shadow: 0 6px 0 var(--sky-blue-dark, #438fba) !important;
+}
+
+body.native-feel :where(.promotion-room__member-peek) {
+  display: none !important;
+}
+
+body.native-feel :where(
+  .phrase3-shell__pane,
+  .phrase3-shell__topbar,
+  .phrase3-shell__notice
+) {
+  padding-inline: max(1.1rem, 1.4vw) !important;
+}
+
+body.native-feel :where(
+  .phrase3-shell__mount,
+  .fanbase-analytics,
+  .trend-intel-desk,
+  .weekly-calendar,
+  .weekly-operations-planner,
+  .staff-management,
+  .recruit-graduation,
+  .achievement-collection,
+  .records-hall,
+  .member-stat-card
+) {
+  padding-inline: 0.25rem !important;
+}
+
+@media (max-width: 1220px) {
+  body.native-feel .phrase3-shell-root .phrase3-shell__metrics {
+    grid-template-columns: repeat(3, minmax(128px, 1fr)) !important;
+    min-width: 0 !important;
+  }
+}
+
+@media (max-width: 720px) {
+  body.native-feel .phrase3-shell-root .phrase3-shell__metrics,
+  body.native-feel :where(
+    .fanbase-analytics__section-head,
+    .facilities-manager__section-head,
+    .member-directory__section-head
+  ) {
+    grid-template-columns: 1fr !important;
+  }
+
+  body.native-feel :where(
+    .fanbase-analytics__pill,
+    .facilities-manager__pill,
+    .member-directory-chip,
+    .phrase3-shell__blocker-chip
+  ) {
+    min-width: 0 !important;
+    white-space: normal !important;
+  }
+}
+
+/* 2026-05-09 boundary and copy fix: no Englishy mono labels, no clipped side cards, no dark leftovers. */
+html {
+  overflow-x: hidden !important;
+}
+
+body.native-feel,
+body.native-feel *,
+body.native-feel *::before,
+body.native-feel *::after {
+  box-sizing: border-box !important;
+}
+
+body.native-feel :where(
+  .phrase3-shell__content,
+  .phrase3-shell__mount,
+  .phrase3-shell__pane,
+  .story-dashboard-root,
+  .operations-inbox-root,
+  .trend-intel-desk-root,
+  .fanbase-analytics-root,
+  .weekly-calendar-root,
+  .weekly-operations-planner-root,
+  .jobs-execution-page-root,
+  .live-replay-panel-root,
+  .training-center-root,
+  .medical-center-root,
+  .staff-management-root,
+  .contract-negotiation-root,
+  .facilities-manager-root,
+  .promotion-room-root,
+  .recruit-graduation-root,
+  .achievement-collection-root,
+  .records-hall-root,
+  .member-directory-root
+) {
+  max-width: 100% !important;
+  min-width: 0 !important;
+  overflow-x: clip !important;
+}
+
+body.native-feel :where(
+  .phrase3-shell__mount,
+  .trend-intel-desk,
+  .fanbase-analytics,
+  .weekly-calendar,
+  .weekly-operations-planner,
+  .staff-management,
+  .contract-negotiation,
+  .facilities-manager,
+  .promotion-room,
+  .recruit-graduation,
+  .achievement-collection,
+  .records-hall,
+  .member-directory-shell,
+  .member-stat-card
+) {
+  width: 100% !important;
+  padding-inline: clamp(0.8rem, 1.6vw, 1.35rem) !important;
+}
+
+body.native-feel :where(
+  p,
+  small,
+  label,
+  span,
+  strong,
+  h1,
+  h2,
+  h3,
+  h4,
+  button,
+  input,
+  select,
+  textarea
+) {
+  font-family: var(--font-cozy) !important;
+  letter-spacing: 0 !important;
+  line-break: auto !important;
+  word-break: normal !important;
+  overflow-wrap: normal !important;
+  text-transform: none !important;
+}
+
+body.native-feel :where(
+  button,
+  [class*="__badge"],
+  [class*="__tag"],
+  [class*="__pill"],
+  [class*="__chip"]:not(.member-directory-chip),
+  [class*="__tab"],
+  [class*="__label"],
+  [class*="__eyebrow"],
+  [class*="__stat-label"],
+  [class*="__metric-label"],
+  .member-stat-card__group-title,
+  .member-stat-card__stat-label,
+  .member-directory-label,
+  .member-directory-stat-label,
+  .phrase3-shell__metric strong
+) {
+  white-space: nowrap !important;
+  word-break: keep-all !important;
+  overflow-wrap: normal !important;
+}
+
+body.native-feel :where(
+  p,
+  [class*="__copy"],
+  [class*="__note"],
+  [class*="__description"],
+  [class*="__subtitle"]
+) {
+  color: var(--nook-brown-soft, #8c7c6c) !important;
+  font-weight: 760 !important;
+  line-height: 1.58 !important;
+}
+
+body.native-feel :where(
+  [class*="__badge"],
+  [class*="__tag"],
+  [class*="__pill"],
+  [class*="__chip"]:not(.member-directory-chip),
+  [class*="__eyebrow"],
+  .promotion-room__pager-count
+) {
+  min-height: 1.9rem !important;
+  align-items: center !important;
+  border-radius: 999px !important;
+}
+
+body.native-feel :where(
+  .facilities-manager__hero,
+  .facilities-manager__notice,
+  .facilities-manager__panel,
+  .achievement-collection__hero,
+  .achievement-collection__progress,
+  .achievement-collection__toolbar,
+  .achievement-collection__item,
+  .achievement-collection__empty,
+  .member-directory-header,
+  .member-directory-toolbar,
+  .member-directory-list-shell,
+  .member-directory-detail-shell
+) {
+  color: var(--nook-brown, #6b5b4b) !important;
+  background: linear-gradient(135deg, rgba(255, 253, 247, 0.99), rgba(255, 250, 240, 0.97)) !important;
+  border: 3px solid var(--border-wood, #d4c4b7) !important;
+  box-shadow: 0 5px 0 rgba(168, 132, 100, 0.2) !important;
+  text-shadow: none !important;
+}
+
+body.native-feel :where(
+  .member-directory-list,
+  .promotion-room__member-list,
+  .selection-panel__member-grid
+) {
+  padding-right: 0 !important;
+  overflow: visible !important;
+}
+
+body.native-feel .member-mini-card::after,
+body.native-feel .promotion-room__member-peek {
+  content: none !important;
+  display: none !important;
+}
+
+body.native-feel :where(
+  .member-mini-card:hover,
+  .member-mini-card:focus-visible,
+  .promotion-room__member-card:hover,
+  .promotion-room__member-card:focus-visible,
+  .selection-panel__member-card:hover,
+  .selection-panel__member-card:focus-visible
+) {
+  transform: none !important;
+}

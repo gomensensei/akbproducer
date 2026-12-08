@@ -1,0 +1,443 @@
+.fanbase-analytics-root {
+  width: 100%;
+}
+
+.fanbase-analytics {
+  display: grid;
+  gap: 1rem;
+  color: #f9f6ed;
+}
+
+.fanbase-analytics__hero,
+.fanbase-analytics__toolbar,
+.fanbase-analytics__panel {
+  border: 1px solid rgba(210, 232, 218, 0.14);
+  background:
+    radial-gradient(circle at 12% 0%, rgba(112, 214, 199, 0.15), transparent 34%),
+    radial-gradient(circle at 95% 18%, rgba(201, 167, 92, 0.14), transparent 36%),
+    linear-gradient(180deg, rgba(22, 29, 28, 0.94), rgba(13, 17, 20, 0.96));
+}
+
+.fanbase-analytics__hero {
+  display: grid;
+  gap: 1rem;
+  padding: 1.2rem;
+}
+
+.fanbase-analytics__hero h2,
+.fanbase-analytics__section-head h3 {
+  margin: 0;
+  font-family: "Segoe UI", "PingFang HK", sans-serif;
+  font-weight: 760;
+}
+
+.fanbase-analytics__hero p,
+.fanbase-analytics__toolbar p,
+.fanbase-analytics__section-head p,
+.fanbase-analytics__empty p,
+.fanbase-analytics__alert p,
+.fanbase-analytics__detail-card p {
+  margin: 0;
+  color: rgba(244, 240, 226, 0.72);
+  line-height: 1.5;
+}
+
+.fanbase-analytics__eyebrow {
+  display: inline-flex;
+  margin-bottom: 0.42rem;
+  color: #70d6c7;
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.fanbase-analytics__hero-grid,
+.fanbase-analytics__impact-grid,
+.fanbase-analytics__detail-metrics {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+}
+
+.fanbase-analytics__stat,
+.fanbase-analytics__mini-stat {
+  display: grid;
+  gap: 0.28rem;
+  padding: 0.78rem 0.86rem;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.052);
+  border: 1px solid rgba(236, 225, 190, 0.1);
+}
+
+.fanbase-analytics__stat span,
+.fanbase-analytics__mini-stat span,
+.fanbase-analytics__field span,
+.fanbase-analytics__detail-card span {
+  color: rgba(242, 235, 215, 0.68);
+  font-size: 0.78rem;
+}
+
+.fanbase-analytics__stat strong,
+.fanbase-analytics__mini-stat strong,
+.fanbase-analytics__detail-card strong {
+  color: #fffdf7;
+  font-size: 1rem;
+}
+
+.fanbase-analytics__mini-stat.is-good {
+  border-color: rgba(119, 210, 145, 0.28);
+  background: rgba(71, 142, 98, 0.12);
+}
+
+.fanbase-analytics__mini-stat.is-warning {
+  border-color: rgba(230, 190, 97, 0.3);
+  background: rgba(169, 131, 40, 0.14);
+}
+
+.fanbase-analytics__mini-stat.is-danger {
+  border-color: rgba(245, 114, 126, 0.32);
+  background: rgba(148, 53, 65, 0.18);
+}
+
+.fanbase-analytics__toolbar,
+.fanbase-analytics__panel {
+  padding: 1rem;
+  border-radius: 18px;
+}
+
+.fanbase-analytics__toolbar {
+  display: grid;
+  align-items: end;
+  gap: 0.75rem;
+  grid-template-columns: minmax(180px, 0.7fr) minmax(180px, 0.7fr) minmax(260px, 1.2fr);
+}
+
+.fanbase-analytics__field {
+  display: grid;
+  gap: 0.38rem;
+}
+
+.fanbase-analytics__select {
+  width: 100%;
+  border: 1px solid rgba(236, 225, 190, 0.15);
+  border-radius: 12px;
+  padding: 0.72rem 0.8rem;
+  background: rgba(11, 15, 16, 0.78);
+  color: #fffdf7;
+}
+
+.fanbase-analytics__layout {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: minmax(290px, 0.9fr) minmax(330px, 1.1fr) minmax(310px, 0.85fr);
+}
+
+.fanbase-analytics__wide {
+  grid-column: 1 / span 2;
+}
+
+.fanbase-analytics__panel,
+.fanbase-analytics__detail-card,
+.fanbase-analytics__alert,
+.fanbase-analytics__empty {
+  display: grid;
+  align-content: start;
+  gap: 0.85rem;
+}
+
+.fanbase-analytics__impact {
+  grid-row: span 2;
+  position: sticky;
+  top: 1rem;
+}
+
+.fanbase-analytics__section-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.8rem;
+}
+
+.fanbase-analytics__pill {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+  border-radius: 999px;
+  padding: 0.3rem 0.62rem;
+  background: rgba(112, 214, 199, 0.14);
+  color: #a8f0e6;
+  font-size: 0.76rem;
+}
+
+.fanbase-analytics__pie-wrap {
+  display: grid;
+  align-items: center;
+  gap: 1rem;
+  grid-template-columns: minmax(170px, 0.76fr) 1fr;
+}
+
+.fanbase-analytics__pie {
+  display: grid;
+  place-items: center;
+  width: min(220px, 100%);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--fanbase-pie, conic-gradient(#70d6c7 0% 100%));
+  box-shadow:
+    0 18px 38px rgba(0, 0, 0, 0.26),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+}
+
+.fanbase-analytics__pie > div {
+  display: grid;
+  place-items: center;
+  width: 48%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: rgba(15, 20, 21, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  text-align: center;
+}
+
+.fanbase-analytics__pie strong {
+  color: #fffdf7;
+  font-size: 1.25rem;
+}
+
+.fanbase-analytics__pie span {
+  color: rgba(242, 235, 215, 0.66);
+  font-size: 0.74rem;
+}
+
+.fanbase-analytics__legend,
+.fanbase-analytics__segment-grid,
+.fanbase-analytics__alert-stack,
+.fanbase-analytics__member-table {
+  display: grid;
+  gap: 0.68rem;
+}
+
+.fanbase-analytics__legend-row {
+  display: grid;
+  align-items: center;
+  gap: 0.62rem;
+  grid-template-columns: auto 1fr;
+  padding: 0.72rem;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid rgba(236, 225, 190, 0.09);
+}
+
+.fanbase-analytics__legend-row > span,
+.fanbase-analytics__segment-color {
+  width: 0.78rem;
+  height: 0.78rem;
+  border-radius: 999px;
+  background: var(--dot, #70d6c7);
+  box-shadow: 0 0 18px var(--dot, #70d6c7);
+}
+
+.fanbase-analytics__legend-row strong,
+.fanbase-analytics__member-main strong {
+  color: #fffdf7;
+}
+
+.fanbase-analytics__legend-row p,
+.fanbase-analytics__member-main span,
+.fanbase-analytics__segment-card small,
+.fanbase-analytics__segment-card em,
+.fanbase-analytics__member-score span {
+  margin: 0;
+  color: rgba(242, 235, 215, 0.66);
+  font-size: 0.78rem;
+  font-style: normal;
+}
+
+.fanbase-analytics__segment-grid {
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+}
+
+.fanbase-analytics__segment-card {
+  display: grid;
+  gap: 0.46rem;
+  min-height: 132px;
+  padding: 0.78rem;
+  border: 1px solid rgba(236, 225, 190, 0.1);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.044);
+  color: #fffdf7;
+  text-align: left;
+  cursor: pointer;
+}
+
+.fanbase-analytics__segment-card:hover,
+.fanbase-analytics__segment-card.is-selected {
+  border-color: rgba(112, 214, 199, 0.38);
+  background: rgba(112, 214, 199, 0.08);
+}
+
+.fanbase-analytics__segment-card.is-warning {
+  border-color: rgba(230, 190, 97, 0.24);
+}
+
+.fanbase-analytics__segment-card.is-danger {
+  border-color: rgba(245, 114, 126, 0.3);
+  background: rgba(148, 53, 65, 0.13);
+}
+
+.fanbase-analytics__bar {
+  overflow: hidden;
+  height: 0.46rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.fanbase-analytics__bar span {
+  display: block;
+  width: clamp(0%, var(--value, 0%), 100%);
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #70d6c7, #c9a75c);
+}
+
+.fanbase-analytics__button-row,
+.fanbase-analytics__nav-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.52rem;
+}
+
+.fanbase-analytics__button-row button,
+.fanbase-analytics__nav-row button {
+  border: 1px solid rgba(236, 225, 190, 0.14);
+  border-radius: 12px;
+  padding: 0.62rem 0.76rem;
+  background: rgba(255, 255, 255, 0.055);
+  color: #fffdf7;
+  cursor: pointer;
+}
+
+.fanbase-analytics__button-row button:hover,
+.fanbase-analytics__button-row button.is-active,
+.fanbase-analytics__nav-row button:hover {
+  background: rgba(112, 214, 199, 0.14);
+  border-color: rgba(112, 214, 199, 0.3);
+}
+
+.fanbase-analytics__member-row {
+  display: grid;
+  align-items: center;
+  gap: 0.72rem;
+  grid-template-columns: auto minmax(150px, 1fr) minmax(95px, 0.55fr) minmax(95px, 0.55fr) minmax(95px, 0.55fr);
+  padding: 0.76rem;
+  border-radius: 14px;
+  border: 1px solid rgba(236, 225, 190, 0.1);
+  background: rgba(255, 255, 255, 0.045);
+}
+
+.fanbase-analytics__member-row.is-warning {
+  border-color: rgba(230, 190, 97, 0.24);
+}
+
+.fanbase-analytics__member-row.is-danger {
+  border-color: rgba(245, 114, 126, 0.3);
+}
+
+.fanbase-analytics__rank {
+  display: grid;
+  place-items: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: 12px;
+  background: rgba(201, 167, 92, 0.16);
+  color: #ffe3a6;
+  font-weight: 800;
+}
+
+.fanbase-analytics__member-main,
+.fanbase-analytics__member-score,
+.fanbase-analytics__detail-card {
+  display: grid;
+  gap: 0.32rem;
+}
+
+.fanbase-analytics__member-score strong {
+  color: #fffdf7;
+}
+
+.fanbase-analytics__alert,
+.fanbase-analytics__detail-card,
+.fanbase-analytics__empty {
+  padding: 0.86rem;
+  border-radius: 14px;
+  border: 1px solid rgba(236, 225, 190, 0.1);
+  background: rgba(255, 255, 255, 0.045);
+}
+
+.fanbase-analytics__alert.is-good {
+  border-color: rgba(119, 210, 145, 0.28);
+  background: rgba(71, 142, 98, 0.12);
+}
+
+.fanbase-analytics__alert.is-warning {
+  border-color: rgba(230, 190, 97, 0.3);
+  background: rgba(169, 131, 40, 0.14);
+}
+
+.fanbase-analytics__alert.is-danger {
+  border-color: rgba(245, 114, 126, 0.32);
+  background: rgba(148, 53, 65, 0.18);
+}
+
+@media (max-width: 1160px) {
+  .fanbase-analytics__layout {
+    grid-template-columns: 1fr;
+  }
+
+  .fanbase-analytics__wide,
+  .fanbase-analytics__impact {
+    grid-column: auto;
+    grid-row: auto;
+    position: static;
+  }
+}
+
+@media (max-width: 780px) {
+  .fanbase-analytics__toolbar,
+  .fanbase-analytics__pie-wrap,
+  .fanbase-analytics__member-row {
+    grid-template-columns: 1fr;
+  }
+
+  .fanbase-analytics__section-head {
+    display: grid;
+  }
+
+  .fanbase-analytics__pie {
+    width: min(230px, 82vw);
+    justify-self: center;
+  }
+}
+
+body.native-feel .fanbase-analytics__segment-card.core-ui-card-button,
+body.native-feel .fanbase-analytics__segment-card {
+  min-height: 132px !important;
+  color: var(--nook-brown, #6b5b4b) !important;
+  background: linear-gradient(135deg, rgba(255, 253, 247, 0.98), rgba(255, 250, 240, 0.94)) !important;
+  border: 3px solid var(--border-wood, #d8c8ba) !important;
+  border-radius: 20px !important;
+  box-shadow: 0 4px 0 rgba(168, 132, 100, 0.22) !important;
+  text-align: left !important;
+}
+
+body.native-feel .fanbase-analytics__segment-card.is-selected,
+body.native-feel .fanbase-analytics__segment-card:hover {
+  background: linear-gradient(135deg, rgba(232, 245, 233, 0.98), rgba(240, 248, 252, 0.98)) !important;
+  border-color: var(--nook-green, #67c2a3) !important;
+  box-shadow: 0 5px 0 rgba(103, 194, 163, 0.48) !important;
+}
+
+body.native-feel .fanbase-analytics__segment-card :where(strong, span, small, em) {
+  color: inherit !important;
+  text-shadow: none !important;
+}

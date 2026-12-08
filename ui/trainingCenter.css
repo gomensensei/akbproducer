@@ -1,0 +1,262 @@
+.training-center-root,
+.training-center-root * {
+  box-sizing: border-box;
+}
+
+.training-center {
+  display: grid;
+  gap: 18px;
+}
+
+.training-center__hero,
+.training-center__toolbar,
+.training-center__rehearsal-board,
+.training-center__member-card,
+.training-center__rehearsal-card,
+.training-center__stat,
+.training-center__empty,
+.training-center__selection-chip {
+  border-radius: 24px;
+  border: 1px solid rgba(23, 31, 45, 0.08);
+  background: rgba(255, 255, 255, 0.84);
+  box-shadow: 0 18px 38px rgba(23, 31, 45, 0.08);
+}
+
+.training-center__hero,
+.training-center__toolbar,
+.training-center__rehearsal-board,
+.training-center__member-card,
+.training-center__rehearsal-card,
+.training-center__empty {
+  padding: 18px;
+}
+
+.training-center__eyebrow,
+.training-center__hero p,
+.training-center__field span,
+.training-center__note,
+.training-center__member-card p,
+.training-center__rehearsal-card p,
+.training-center__stat span,
+.training-center__empty p,
+.training-center__toggle span,
+.training-center__card-note,
+.training-center__selection-chip span,
+.training-center__copy-grid p {
+  margin: 0;
+  color: rgba(23, 31, 45, 0.68);
+  font: 500 0.88rem/1.55 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+.training-center__hero h2,
+.training-center__member-card h3,
+.training-center__section-head h3,
+.training-center__section-head h4,
+.training-center__empty strong,
+.training-center__selection-chip strong {
+  margin: 0;
+  color: #171f2d;
+}
+
+.training-center__eyebrow {
+  display: inline-flex;
+  width: fit-content;
+  padding: 7px 11px;
+  border-radius: 999px;
+  background: rgba(73, 115, 205, 0.14);
+  font: 700 0.72rem/1 "IBM Plex Mono", Consolas, monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.training-center__hero-grid,
+.training-center__toolbar-grid,
+.training-center__mini-grid,
+.training-center__plan-grid,
+.training-center__cards,
+.training-center__rehearsal-grid,
+.training-center__copy-grid {
+  display: grid;
+  gap: 12px;
+}
+
+.training-center__hero-grid,
+.training-center__mini-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.training-center__toolbar {
+  display: grid;
+  gap: 14px;
+}
+
+.training-center__toolbar-grid {
+  grid-template-columns: 1.2fr 240px;
+}
+
+.training-center__allocator {
+  display: grid;
+  gap: 14px;
+  padding: 16px;
+  border-radius: 22px;
+  border: 1px solid rgba(23, 31, 45, 0.08);
+  background: rgba(250, 250, 252, 0.9);
+}
+
+.training-center__section-head,
+.training-center__member-top,
+.training-center__toggle,
+.training-center__actions,
+.training-center__pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.training-center__section-head,
+.training-center__member-top {
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.training-center__field {
+  display: grid;
+  gap: 8px;
+}
+
+.training-center__input,
+.training-center__select {
+  min-height: 44px;
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 16px;
+  border: 1px solid rgba(23, 31, 45, 0.12);
+  background: rgba(250, 250, 252, 0.94);
+  color: #171f2d;
+  font: 600 0.94rem/1.2 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+.training-center__button {
+  appearance: none;
+  border: 0;
+  cursor: pointer;
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #365fb8, #2b9a7a);
+  color: #fff;
+  font: 700 0.84rem/1 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+  box-shadow: 0 14px 26px rgba(43, 154, 122, 0.18);
+  transition: transform 160ms ease, box-shadow 180ms ease, filter 180ms ease;
+}
+
+.training-center__button:hover {
+  transform: translateY(-2px);
+}
+
+.training-center__button:active {
+  transform: translateY(1px) scale(0.985);
+}
+
+.training-center__button[data-tone="secondary"] {
+  background: rgba(255, 255, 255, 0.96);
+  color: #171f2d;
+  border: 1px solid rgba(23, 31, 45, 0.12);
+  box-shadow: none;
+}
+
+.training-center__cards {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.training-center__rehearsal-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.training-center__member-card,
+.training-center__rehearsal-card {
+  display: grid;
+  gap: 14px;
+}
+
+.training-center__member-card.is-risk,
+.training-center__rehearsal-card.is-active {
+  background: linear-gradient(135deg, rgba(240, 246, 255, 0.94), rgba(255, 255, 255, 0.94));
+}
+
+.training-center__member-card.is-selected {
+  box-shadow: 0 0 0 2px rgba(73, 115, 205, 0.16), 0 18px 38px rgba(23, 31, 45, 0.08);
+}
+
+.training-center__pill {
+  display: inline-flex;
+  width: fit-content;
+  padding: 7px 10px;
+  border-radius: 999px;
+  background: rgba(23, 31, 45, 0.08);
+  color: #171f2d;
+  font: 700 0.72rem/1 "IBM Plex Mono", Consolas, monospace;
+}
+
+.training-center__pill.is-alert {
+  background: rgba(211, 63, 113, 0.12);
+}
+
+.training-center__stat,
+.training-center__selection-chip {
+  padding: 12px;
+}
+
+.training-center__selection-chip {
+  min-width: 110px;
+  text-align: center;
+}
+
+.training-center__selection-chip.is-alert {
+  background: linear-gradient(135deg, rgba(255, 244, 246, 0.96), rgba(255, 255, 255, 0.92));
+  border-color: rgba(211, 63, 113, 0.18);
+}
+
+.training-center__stat strong,
+.training-center__selection-chip strong {
+  display: block;
+  font: 800 1rem/1.1 "BIZ UDPGothic", "Yu Gothic", sans-serif;
+}
+
+.training-center__plan-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.training-center__copy-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 1180px) {
+  .training-center__hero-grid,
+  .training-center__toolbar-grid,
+  .training-center__cards,
+  .training-center__plan-grid,
+  .training-center__rehearsal-grid,
+  .training-center__copy-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .training-center__hero-grid,
+  .training-center__toolbar-grid,
+  .training-center__cards,
+  .training-center__mini-grid,
+  .training-center__plan-grid,
+  .training-center__rehearsal-grid,
+  .training-center__copy-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .training-center__member-top,
+  .training-center__toggle,
+  .training-center__actions,
+  .training-center__section-head {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

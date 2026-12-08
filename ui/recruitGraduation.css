@@ -1,0 +1,384 @@
+.recruit-graduation-root {
+  width: 100%;
+}
+
+.recruit-graduation {
+  display: grid;
+  gap: 1rem;
+  color: #f7f6f2;
+}
+
+.recruit-graduation__hero,
+.recruit-graduation__toolbar,
+.recruit-graduation__panel {
+  border: 1px solid rgba(221, 236, 225, 0.14);
+  background:
+    linear-gradient(180deg, rgba(20, 31, 28, 0.94), rgba(16, 17, 22, 0.94)),
+    radial-gradient(circle at top right, rgba(107, 181, 137, 0.16), transparent 44%);
+}
+
+.recruit-graduation__hero {
+  display: grid;
+  gap: 1rem;
+  padding: 1.2rem;
+}
+
+.recruit-graduation__hero h2,
+.recruit-graduation__section-head h3,
+.recruit-graduation__decision h4 {
+  margin: 0;
+  font-family: "Segoe UI", "PingFang HK", sans-serif;
+  font-weight: 700;
+}
+
+.recruit-graduation__hero p,
+.recruit-graduation__section-head p,
+.recruit-graduation__decision p,
+.recruit-graduation__toolbar p,
+.recruit-graduation__empty p,
+.recruit-graduation__ledger p {
+  margin: 0;
+  color: rgba(243, 246, 238, 0.74);
+  line-height: 1.5;
+}
+
+.recruit-graduation__eyebrow {
+  display: inline-flex;
+  margin-bottom: 0.4rem;
+  color: var(--nook-green-dark, #4a9e82);
+  font-size: 0.74rem;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.recruit-graduation__hero-grid,
+.recruit-graduation__detail-grid {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+}
+
+.recruit-graduation__stat,
+.recruit-graduation__mini-stat {
+  display: grid;
+  gap: 0.28rem;
+  padding: 0.75rem 0.85rem;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(214, 236, 218, 0.1);
+}
+
+.recruit-graduation__stat span,
+.recruit-graduation__mini-stat span {
+  color: rgba(231, 240, 226, 0.68);
+  font-size: 0.78rem;
+}
+
+.recruit-graduation__stat strong,
+.recruit-graduation__mini-stat strong {
+  color: #fffdf8;
+  font-size: 1rem;
+}
+
+.recruit-graduation__toolbar,
+.recruit-graduation__panel {
+  padding: 1rem;
+  border-radius: 18px;
+}
+
+.recruit-graduation__toolbar {
+  display: grid;
+  align-items: end;
+  gap: 0.75rem;
+  grid-template-columns: minmax(220px, 1fr) auto minmax(260px, 1.2fr);
+}
+
+.recruit-graduation__field {
+  display: grid;
+  gap: 0.38rem;
+}
+
+.recruit-graduation__field span {
+  color: rgba(231, 240, 226, 0.7);
+  font-size: 0.82rem;
+}
+
+.recruit-graduation__select {
+  width: 100%;
+  border: 1px solid rgba(214, 236, 218, 0.14);
+  border-radius: 12px;
+  padding: 0.72rem 0.8rem;
+  background: rgba(10, 16, 16, 0.76);
+  color: #fffdf8;
+}
+
+.recruit-graduation__layout {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1.15fr) minmax(320px, 0.9fr);
+}
+
+.recruit-graduation__panel {
+  display: grid;
+  align-content: start;
+  gap: 0.85rem;
+}
+
+.recruit-graduation__detail {
+  position: sticky;
+  top: 1rem;
+}
+
+.recruit-graduation__section-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.7rem;
+}
+
+.recruit-graduation__stack {
+  display: grid;
+  gap: 0.7rem;
+}
+
+.recruit-graduation__card,
+.recruit-graduation__decision,
+.recruit-graduation__ledger,
+.recruit-graduation__empty {
+  display: grid;
+  gap: 0.72rem;
+  padding: 0.9rem;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid rgba(214, 236, 218, 0.1);
+}
+
+.recruit-graduation__card.is-selected {
+  border-color: rgba(145, 228, 174, 0.4);
+  box-shadow: 0 0 0 1px rgba(145, 228, 174, 0.14) inset;
+}
+
+.recruit-graduation__card.is-critical {
+  background: rgba(151, 47, 58, 0.16);
+  border-color: rgba(255, 112, 122, 0.24);
+}
+
+.recruit-graduation__card.is-high {
+  background: rgba(161, 126, 46, 0.13);
+  border-color: rgba(248, 203, 103, 0.2);
+}
+
+.recruit-graduation__card-top,
+.recruit-graduation__split-row,
+.recruit-graduation__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.58rem;
+}
+
+.recruit-graduation__card-top {
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.recruit-graduation__card-top h4 {
+  margin: 0;
+  color: #fffdf8;
+}
+
+.recruit-graduation__card-top p {
+  margin: 0.18rem 0 0;
+  color: rgba(243, 246, 238, 0.72);
+}
+
+.recruit-graduation__badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.26rem 0.56rem;
+  border-radius: 999px;
+  background: rgba(155, 224, 180, 0.14);
+  color: #bff0cf;
+  font-size: 0.76rem;
+}
+
+.recruit-graduation__button {
+  border: 1px solid rgba(214, 236, 218, 0.16);
+  border-radius: 12px;
+  padding: 0.66rem 0.82rem;
+  background: rgba(255, 255, 255, 0.055);
+  color: #fffdf8;
+  cursor: pointer;
+}
+
+.recruit-graduation__button:hover:not(:disabled) {
+  background: rgba(155, 224, 180, 0.14);
+}
+
+.recruit-graduation__button:disabled {
+  opacity: 0.48;
+  cursor: not-allowed;
+}
+
+.recruit-graduation__button.is-accent {
+  background: linear-gradient(135deg, rgba(108, 202, 143, 0.28), rgba(60, 151, 128, 0.2));
+  border-color: rgba(155, 224, 180, 0.35);
+}
+
+.recruit-graduation__button.is-danger {
+  background: rgba(162, 47, 57, 0.24);
+  border-color: rgba(255, 112, 122, 0.3);
+}
+
+.recruit-graduation__empty strong,
+.recruit-graduation__ledger strong {
+  color: #fffdf8;
+}
+
+@media (max-width: 1180px) {
+  .recruit-graduation__layout,
+  .recruit-graduation__toolbar {
+    grid-template-columns: 1fr;
+  }
+
+  .recruit-graduation__detail {
+    position: static;
+  }
+}
+
+@media (max-width: 720px) {
+  .recruit-graduation__hero,
+  .recruit-graduation__toolbar,
+  .recruit-graduation__panel {
+    padding: 0.85rem;
+  }
+}
+
+/* Cozy light baseline for recruiting and graduation cards. */
+.recruit-graduation,
+.recruit-graduation * {
+  box-sizing: border-box;
+  min-width: 0;
+  letter-spacing: 0;
+  text-transform: none;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+.recruit-graduation {
+  color: var(--text-brown, #6b5b4b);
+  font-family: var(--font-cozy, "M PLUS Rounded 1c", "Zen Maru Gothic", "PingFang HK", sans-serif);
+}
+
+.recruit-graduation__hero,
+.recruit-graduation__toolbar,
+.recruit-graduation__panel,
+.recruit-graduation__stat,
+.recruit-graduation__mini-stat,
+.recruit-graduation__card,
+.recruit-graduation__decision,
+.recruit-graduation__ledger,
+.recruit-graduation__empty {
+  color: var(--text-brown, #6b5b4b);
+  border: 3px solid var(--border-wood, #d4c4b7);
+  background:
+    radial-gradient(circle at 96% 16%, rgba(103, 194, 163, 0.14) 0 12px, transparent 13px),
+    linear-gradient(135deg, rgba(255, 253, 247, 0.99), rgba(255, 250, 240, 0.97));
+  box-shadow: 0 5px 0 rgba(168, 132, 100, 0.2);
+}
+
+.recruit-graduation__hero,
+.recruit-graduation__toolbar,
+.recruit-graduation__panel {
+  border-radius: 24px;
+}
+
+.recruit-graduation__eyebrow,
+.recruit-graduation__stat span,
+.recruit-graduation__mini-stat span,
+.recruit-graduation__field span,
+.recruit-graduation__badge {
+  color: var(--nook-green-dark, #4a9e82);
+  font-family: var(--font-cozy, "M PLUS Rounded 1c", "Zen Maru Gothic", "PingFang HK", sans-serif);
+  font-weight: 900;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.recruit-graduation__hero h2,
+.recruit-graduation__section-head h3,
+.recruit-graduation__decision h4,
+.recruit-graduation__card-top h4,
+.recruit-graduation__stat strong,
+.recruit-graduation__mini-stat strong,
+.recruit-graduation__empty strong,
+.recruit-graduation__ledger strong {
+  color: var(--text-brown, #6b5b4b);
+  font-family: var(--font-cozy, "M PLUS Rounded 1c", "Zen Maru Gothic", "PingFang HK", sans-serif);
+  font-weight: 900;
+}
+
+.recruit-graduation__hero p,
+.recruit-graduation__section-head p,
+.recruit-graduation__decision p,
+.recruit-graduation__toolbar p,
+.recruit-graduation__empty p,
+.recruit-graduation__ledger p,
+.recruit-graduation__card-top p {
+  color: var(--text-soft, #9d8c7c);
+  font-family: var(--font-cozy, "M PLUS Rounded 1c", "Zen Maru Gothic", "PingFang HK", sans-serif);
+  font-weight: 760;
+  line-height: 1.56;
+}
+
+.recruit-graduation__select {
+  color: var(--text-brown, #6b5b4b);
+  background: #fffaf0;
+  border: 3px solid var(--border-wood, #d4c4b7);
+  border-radius: 18px;
+  font-family: var(--font-cozy, "M PLUS Rounded 1c", "Zen Maru Gothic", "PingFang HK", sans-serif);
+  font-weight: 800;
+}
+
+.recruit-graduation__badge {
+  min-height: 1.8rem;
+  border: 2px solid rgba(103, 194, 163, 0.38);
+  border-radius: 999px;
+  background: rgba(232, 245, 233, 0.92);
+}
+
+.recruit-graduation__card.is-selected {
+  border-color: var(--nook-green, #67c2a3);
+  box-shadow: 0 0 0 3px rgba(103, 194, 163, 0.14);
+}
+
+.recruit-graduation__card.is-critical {
+  background: linear-gradient(135deg, rgba(255, 248, 248, 0.99), rgba(255, 250, 240, 0.97));
+  border-color: rgba(248, 168, 168, 0.8);
+}
+
+.recruit-graduation__card.is-high {
+  background: linear-gradient(135deg, rgba(255, 250, 240, 0.99), rgba(255, 253, 247, 0.97));
+  border-color: rgba(244, 192, 95, 0.72);
+}
+
+.recruit-graduation__button {
+  color: var(--text-brown, #6b5b4b);
+  border: 3px solid var(--border-wood, #d4c4b7);
+  border-radius: 18px;
+  background: var(--panel-paper, #fbf4e8);
+  box-shadow: 0 4px 0 rgba(188, 168, 150, 0.3);
+  font-family: var(--font-cozy, "M PLUS Rounded 1c", "Zen Maru Gothic", "PingFang HK", sans-serif);
+  font-weight: 900;
+}
+
+.recruit-graduation__button.is-accent {
+  color: #fffdf7;
+  background: var(--nook-green, #67c2a3);
+  border-color: var(--nook-green, #67c2a3);
+  box-shadow: 0 5px 0 var(--nook-green-dark, #4a9e82);
+}
+
+.recruit-graduation__button.is-danger {
+  color: #8b2d36;
+  background: rgba(248, 168, 168, 0.2);
+  border-color: rgba(248, 168, 168, 0.72);
+}
